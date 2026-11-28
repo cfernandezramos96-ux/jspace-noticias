@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T17:31:19.114Z",
+  "actualizado": "2026-11-28T23:30:54.954Z",
   "posts": [
     {
       "externo": true,
@@ -1815,13 +1815,18 @@
       "carpeta": "noticias/2026-11-28-eminence-in-shadow-pelicula",
       "titular": "The Eminence in Shadow tendrá película en cines de Japón en mayo de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-11-28T23:30:00Z",
+      "hora": "2026-11-28T23:30:30.281Z",
       "programado": "2026-11-28T23:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-28-eminence-in-shadow-pelicula/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgTcFvpmtQQ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1889083652873765",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-11-29-sanemi-cumple",
