@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T14:01:08.628Z",
+  "actualizado": "2026-11-29T15:30:41.909Z",
   "posts": [
     {
       "externo": true,
@@ -1851,15 +1851,20 @@
       "carpeta": "noticias/2026-11-29-suzuka-cumple",
       "titular": "Feliz cumpleaños, SUZUKA",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-11-29T15:30:00.000Z",
+      "hora": "2026-11-29T15:30:14.636Z",
       "programado": "2026-11-29T15:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-29-suzuka-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgVJ7QICZPy/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1889859546129509",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-11-29-suisei-precure",
