@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T17:30:09.958Z",
+  "actualizado": "2026-11-29T17:31:47.256Z",
   "posts": [
     {
       "externo": true,
@@ -1870,16 +1870,21 @@
       "carpeta": "noticias/2026-11-29-suisei-precure",
       "titular": "Hoshimachi Suisei se une a Meitantei Precure! en una colaboración",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-11-29T17:30:00Z",
+      "hora": "2026-11-29T17:31:17.277Z",
       "programado": "2026-11-29T17:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-29-suisei-precure/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgVXxleD_bP/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1889974996117964",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-11-29-dengeki-daisy",
