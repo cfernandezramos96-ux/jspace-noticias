@@ -1,0 +1,23 @@
+{
+  "titular": "Hoshimachi Suisei se une a Meitantei Precure! en una colaboración",
+  "link": "https://www.thefirsttimes.jp/news/0000928008/",
+  "formato": "post",
+  "franja": "jmusic",
+  "temas": ["anime", "jmusic"],
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "suisei.jpg",
+      "encuadre": "72% 20%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Colaboración",
+      "titulo": "**Hoshimachi Suisei** se une a **Meitantei Precure!**",
+      "texto": "Cantará junto a Cure Answer y Cure Mystic en un especial en video."
+    },
+    { "tipo": "poster", "imagen": "colab.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

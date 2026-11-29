@@ -1,0 +1,22 @@
+{
+  "titular": "Dengeki Daisy se estrenará el 9 de enero con opening de Tani Yuuki",
+  "link": "https://animecorner.me/dengeki-daisy-anime-reveals-new-trailer-theme-songs-additional-cast/",
+  "formato": "post",
+  "franja": "anime",
+  "temas": ["anime", "jmusic"],
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "visual.jpg",
+      "encuadre": "50% 0%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**Dengeki Daisy** se estrenará el 9 de enero con opening de **Tani Yuuki**",
+      "texto": "Leina cantará el ending, «Aikotoba»."
+    },
+    { "tipo": "poster", "imagen": "escena.jpg" },
+    { "tipo": "cierre" }
+  ]
+}
