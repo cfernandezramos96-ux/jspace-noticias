@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T23:30:54.954Z",
+  "actualizado": "2026-11-29T13:13:19.678Z",
   "posts": [
     {
       "externo": true,
@@ -1854,6 +1854,36 @@
       "programado": "2026-11-29T15:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-29-suzuka-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-11-29-suisei-precure",
+      "titular": "Hoshimachi Suisei se une a Meitantei Precure! en una colaboración",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-11-29T17:30:00Z",
+      "programado": "2026-11-29T17:30:00Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-11-29-suisei-precure/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-11-29-dengeki-daisy",
+      "titular": "Dengeki Daisy se estrenará el 9 de enero con opening de Tani Yuuki",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-11-29T23:30:00Z",
+      "programado": "2026-11-29T23:30:00Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-11-29-dengeki-daisy/slide-01.jpg",
       "video": false
     },
     {
