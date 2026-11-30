@@ -8,6 +8,16 @@ instagram_manage_insights).
 su alcance viene en parte de la otra cuenta) y los reels de prueba (`tipo: VIDEO`; solo los ven no seguidores). Compara
 carruseles sin collab contra carruseles sin collab. No juzgues los posts con menos de un día.
 
+## 2026-11-30 · informe de la semana del 23 al 29 de noviembre (18 piezas)
+- **Lo que rindió:** efeméride de Ringo Sheena 99 de alcance (130 vistas); Sakamoto Days T2 28; Yuasa 21; Kindergarten WARS y
+  Frieren 16-19. Todo lo demás, 5-18. Semana sin collabs ni reels.
+- **Lo que no:** efemérides de personajes y seiyuus (Sanemi 6, SUZUKA 7, Nakai 8) y las del fin de semana en general; Suisei ×
+  Precure (5, con un día).
+- **Lectura (confianza baja, n=5 efemérides):** solo la de una cantante muy conocida despegó; el resto de efemérides, no.
+- **Decisiones:** probar collab con la noticia más grande de la semana; reel solo con video oficial; revisar efemérides de
+  personajes menores.
+- **Fijados:** Helian Evans × LADYBABY, reel de Hump Back, Nanase Aikawa (entra Nanase; sale Yoko Takahashi).
+
 ## 2026-11-23 · informe de la semana del 16 al 22 de noviembre (22 piezas)
 - **Lo que rindió:** reel de Skip and Loafer T2 341 de alcance; MUCC 30 años 82; Tite Kubo 33. Todo lo demás, 4-16.
 - **Lo que no:** resúmenes del domingo (8 y 4; tercera semana mala) y los carruseles de nombres grandes sin video ni collab.

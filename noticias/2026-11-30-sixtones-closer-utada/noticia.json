@@ -1,0 +1,30 @@
+{
+  "titular": "SixTONES lanza «Closer», una canción producida por Utada Hikaru",
+  "link": "https://barks.jp/news/1107466",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "grupo.jpg",
+      "encuadre": "50% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**SixTONES** lanza «Closer», producida por **Utada Hikaru**",
+      "texto": "Su primera canción para otro artista."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "grupo.jpg"
+    },
+    {
+      "tipo": "poster",
+      "imagen": "closer.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

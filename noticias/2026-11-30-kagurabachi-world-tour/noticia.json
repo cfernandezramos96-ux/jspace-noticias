@@ -1,0 +1,26 @@
+{
+  "titular": "Kagurabachi muestra 20 minutos de su anime y anuncia nuevas paradas de su gira mundial",
+  "link": "https://animecorner.me/the-level-of-enthusiasm-is-just-crazy-kagurabachi-anime-shares-production-details-at-afa-singapore-bangkok-world-tour-stop-announced/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "visual.jpg",
+      "encuadre": "14% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**Kagurabachi** proyecta 20 minutos y suma paradas a su gira",
+      "texto": "Bangkok el 14 de febrero y Tokio el 25 de marzo."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "evento.png"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
