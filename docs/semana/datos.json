@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T13:20:12.442Z",
+  "actualizado": "2026-11-30T14:00:48.465Z",
   "posts": [
     {
       "externo": true,
@@ -1905,16 +1905,21 @@
       "carpeta": "noticias/2026-11-30-eir-aoi-cumple",
       "titular": "Feliz cumpleaños, Eir Aoi",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-11-30T14:00:00.000Z",
+      "hora": "2026-11-30T14:00:18.072Z",
       "programado": "2026-11-30T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-30-eir-aoi-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgXkbMSjnd1/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1890944226021041",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-11-30-sixtones-closer-utada",
