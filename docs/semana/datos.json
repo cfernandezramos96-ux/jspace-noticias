@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T17:30:03.580Z",
+  "actualizado": "2026-11-30T17:31:56.456Z",
   "posts": [
     {
       "externo": true,
@@ -1925,13 +1925,18 @@
       "carpeta": "noticias/2026-11-30-sixtones-closer-utada",
       "titular": "SixTONES lanza «Closer», una canción producida por Utada Hikaru",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-11-30T17:30:00Z",
+      "hora": "2026-11-30T17:31:22.713Z",
       "programado": "2026-11-30T17:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-11-30-sixtones-closer-utada/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgX8k6Pl6oS/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1891154126000051",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-11-30-kagurabachi-world-tour",
