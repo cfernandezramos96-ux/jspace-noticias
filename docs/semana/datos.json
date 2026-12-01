@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T14:00:49.287Z",
+  "actualizado": "2026-12-01T17:31:17.796Z",
   "posts": [
     {
       "externo": true,
@@ -1973,13 +1973,18 @@
       "carpeta": "noticias/2026-12-01-one-ok-rock-fever",
       "titular": "ONE OK ROCK estrena el video en vivo de «Fever», filmado en el desierto de Los Ángeles",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-01T17:30:00Z",
+      "hora": "2026-12-01T17:30:40.219Z",
       "programado": "2026-12-01T17:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-01-one-ok-rock-fever/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgahSxQAC-D/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1892392512542879",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-01-seiya-cumple",
