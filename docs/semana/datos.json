@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T17:31:17.796Z",
+  "actualizado": "2026-12-01T20:00:53.057Z",
   "posts": [
     {
       "externo": true,
@@ -1990,15 +1990,20 @@
       "carpeta": "noticias/2026-12-01-seiya-cumple",
       "titular": "Feliz cumpleaños, Seiya de Pegaso",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-01T20:00:00.000Z",
+      "hora": "2026-12-01T20:00:17.184Z",
       "programado": "2026-12-01T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-01-seiya-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgayaxEmNCQ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1892516869197110",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-01-one-punch-man-s3-parte2",
