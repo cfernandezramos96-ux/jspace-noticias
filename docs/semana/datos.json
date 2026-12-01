@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T20:00:53.057Z",
+  "actualizado": "2026-12-01T23:30:54.861Z",
   "posts": [
     {
       "externo": true,
@@ -2009,13 +2009,18 @@
       "carpeta": "noticias/2026-12-01-one-punch-man-s3-parte2",
       "titular": "One Punch Man T3 parte 2 llegará el 9 de enero con opening de JAM Project",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-01T23:30:00Z",
+      "hora": "2026-12-01T23:30:29.482Z",
       "programado": "2026-12-01T23:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-01-one-punch-man-s3-parte2/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgbKeWYjTWH/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1892668172515313",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-02-inori-minase-cumple",
