@@ -1,0 +1,22 @@
+{
+  "titular": "One Punch Man T3 parte 2 llegará el 9 de enero con opening de JAM Project",
+  "link": "https://animecorner.me/one-punch-man-season-3-cour-2-second-trailer-previews-new-song-by-jam-project-january-9-premiere-date-revealed/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "feat.png",
+      "encuadre": "50% 40%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Temporada 3 · Parte 2",
+      "titulo": "**One Punch Man** regresa el 9 de enero con opening de **JAM Project**",
+      "texto": "Nuevo tráiler del enfrentamiento final."
+    },
+    { "tipo": "poster", "imagen": "visual.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

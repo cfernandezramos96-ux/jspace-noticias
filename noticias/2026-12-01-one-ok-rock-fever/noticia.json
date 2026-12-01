@@ -1,0 +1,31 @@
+{
+  "titular": "ONE OK ROCK estrena el video en vivo de «Fever», filmado en el desierto de Los Ángeles",
+  "link": "https://barks.jp/news/1107728",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "still2.jpg",
+      "encuadre": "55% 40%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo video",
+      "titulo": "**ONE OK ROCK** estrena «Fever» en vivo en pleno desierto",
+      "texto": "Filmado cerca de Los Ángeles."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "still1.jpg"
+    },
+    {
+      "tipo": "poster",
+      "imagen": "still3.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
