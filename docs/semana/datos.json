@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T19:40:04.175Z",
+  "actualizado": "2026-12-02T23:31:05.688Z",
   "posts": [
     {
       "externo": true,
@@ -2063,13 +2063,18 @@
       "carpeta": "noticias/2026-12-02-marriagetoxin-t2",
       "titular": "MARRIAGETOXIN temporada 2 llegará el 5 de enero con opening de muque feat. Eve",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-02T23:30:00.000Z",
+      "hora": "2026-12-02T23:30:30.370Z",
       "programado": "2026-12-02T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-02-marriagetoxin-t2/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgdvRPij3PD/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1893883265727137",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-02-one-piece-remake",
