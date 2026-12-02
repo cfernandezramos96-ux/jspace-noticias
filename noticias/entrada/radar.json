@@ -1,7 +1,5 @@
 {
   "vistos": {
-    "01839a4a52": "2026-11-25T13:57:41.651Z",
-    "673ec02f03": "2026-11-25T17:28:59.437Z",
     "867ee1a671": "2026-11-27T13:58:05.201Z",
     "b06a59ee68": "2026-11-28T09:32:29.656Z",
     "3be5959216": "2026-11-28T09:32:29.657Z",
@@ -18,21 +16,15 @@
     "d79060a681": "2026-11-30T14:01:26.124Z",
     "ebbe054cc4": "2026-11-30T15:43:43.229Z",
     "7a1a7d850e": "2026-11-30T19:47:16.516Z",
-    "f81f105966": "2026-12-01T14:48:28.698Z"
+    "f81f105966": "2026-12-01T14:48:28.698Z",
+    "a2f734be7a": "2026-12-02T18:34:17.021Z",
+    "0f18c98869": "2026-12-02T18:34:17.022Z",
+    "1e814f2aff": "2026-12-02T18:34:17.022Z",
+    "19612880dd": "2026-12-02T18:34:17.022Z",
+    "60ddaff37f": "2026-12-02T18:34:17.022Z",
+    "626864894b": "2026-12-02T18:34:17.022Z"
   },
   "pendientes": {
-    "d79060a681": {
-      "titulo": "Netflix to Stream 4 Evangelion Anime Films Worldwide From December 18",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-30/netflix-to-stream-4-evangelion-anime-films-worldwide-from-december-18/.244331",
-      "fuente": "Anime News Network",
-      "fecha": "2026-11-30T14:01:26.124Z"
-    },
-    "ebbe054cc4": {
-      "titulo": "Official髭男dism×ポケモン30周年！スペシャルMVで描くポケモンと一緒に過ごす日々（コメントあり） - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObW5RZjlCcVQyVzZXMGgxTlE0b24yME5KOGVLOS1OaGdzZFlXb21oLS1tUVE3dTFxXzNZWElmVDJHTjh0Rl8zcnQ5dlg?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-11-30T15:43:43.229Z"
-    },
     "7a1a7d850e": {
       "titulo": "【Ado】『Adoの歌ってみたアルバムその2』クロスフェード - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbnA4NVhkS2Q1aktNaGN1eDRYTTlTWEFUQkhrbUxPZDlDTkZhVWxtbmRQYmdiM2xoTWZnend0eTdIckdpZV91SXBkYmEwYzB5ejNSRjM1UTExNGE3a3N1WDZhMkRxT0U3?oc=5",
@@ -44,8 +36,26 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5X2ROVHdtYWhNZngwV3ZzNDV4cXFrMnpxOUhaaTYtZk84aTRKX2VYa3I5bjFtV0Zxd3R0aEVYMUhHdzJZLWVSbGFLSG1haEhHeFJiRVFTdnlqaXB1d0YxSnFJQlgzQWF6?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-01T14:48:28.699Z"
+    },
+    "a2f734be7a": {
+      "titulo": "The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-02T18:34:17.022Z"
+    },
+    "19612880dd": {
+      "titulo": "【今年一番聴かれた曲は？】Spotifyの2026年ランキング発表！ミセス、米津玄師、M!LK、back number、嵐、Adoらが上位に - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wMlVFbHJ6ajFGMWlPRm10bXJlRnU3czdnY0RrWTk3Y1hCQnlOUU8yMDRoSFowaFBnY2hYU201OGJzc1dVbENrQm03WUo?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-02T18:34:17.692Z"
+    },
+    "60ddaff37f": {
+      "titulo": "LiSAの“LOUD”な生き方──15周年ベストアルバムに刻まれた戦いの歴史 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SMUx3ZU5teTBsYkdlMGw0OHlnZGZZUWNueXRqMnliM3gxLVV6ZjRfeHlyTWhiSC0wWFFRTENTTl9seS1zSzhzMHFrN19rZw?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-02T18:34:18.385Z"
     }
   },
   "dia": "2026-12-02",
-  "avisos": 0
+  "avisos": 3
 }
