@@ -1,0 +1,27 @@
+{
+  "titular": "MARRIAGETOXIN temporada 2 llegará el 5 de enero con opening de muque feat. Eve",
+  "link": "https://animecorner.me/marriagetoxin-season-2-reveals-main-trailer-theme-song-artists/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "visual.jpg",
+      "encuadre": "50% 15%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Temporada 2 · 5 de enero",
+      "titulo": "**MARRIAGETOXIN** vuelve el 5 de enero con opening de **Eve**",
+      "texto": "Nuevo tráiler y canciones de la segunda temporada."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "feat.png"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

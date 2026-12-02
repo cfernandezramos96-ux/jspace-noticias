@@ -1,0 +1,27 @@
+{
+  "titular": "L'Arc-en-Ciel lanza «Sōtenshoku», su primer sencillo en casi dos años",
+  "link": "https://barks.jp/news/1107854",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "jacket.jpg",
+      "encuadre": "50% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo sencillo · 35 años",
+      "titulo": "**L'Arc-en-Ciel** lanza «Sōtenshoku», su primer sencillo en casi dos años",
+      "texto": "Su videoclip ya salió hoy en Japón."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "artista.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
