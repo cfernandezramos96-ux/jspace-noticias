@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T23:30:54.861Z",
+  "actualizado": "2026-12-02T13:15:26.463Z",
   "posts": [
     {
       "externo": true,
@@ -2035,6 +2035,30 @@
       "programado": "2026-12-02T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-02-inori-minase-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-02-larc-sotenshoku",
+      "titular": "L'Arc-en-Ciel lanza «Sōtenshoku», su primer sencillo en casi dos años",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-02T17:30:00.000Z",
+      "programado": "2026-12-02T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-02-larc-sotenshoku/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-02-marriagetoxin-t2",
+      "titular": "MARRIAGETOXIN temporada 2 llegará el 5 de enero con opening de muque feat. Eve",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-02T23:30:00.000Z",
+      "programado": "2026-12-02T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-02-marriagetoxin-t2/slide-01.jpg",
       "video": false
     },
     {
