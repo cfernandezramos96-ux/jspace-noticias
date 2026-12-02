@@ -1,0 +1,31 @@
+{
+  "titular": "LiSA lanza «LiSA BEST -LOUD-», su primer álbum recopilatorio en casi ocho años",
+  "link": "https://www.thefirsttimes.jp/news/0000892198/",
+  "formato": "post",
+  "franja": "extra",
+  "tema": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada.jpg",
+      "encuadre": "33% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**LiSA** celebra 15 años con un nuevo recopilatorio",
+      "texto": "«LiSA BEST -LOUD-» llega hoy, 2 de diciembre."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "jacket1.jpg"
+    },
+    {
+      "tipo": "poster",
+      "imagen": "jacket2.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

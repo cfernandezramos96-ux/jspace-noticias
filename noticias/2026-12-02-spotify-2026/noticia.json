@@ -1,0 +1,40 @@
+{
+  "titular": "Spotify revela el Wrapped 2026 de Japón: «IRIS OUT» de Yonezu Kenshi, la más escuchada",
+  "link": "https://spincoaster.com/news/spotify-japan-ranking-2026",
+  "formato": "carrusel",
+  "franja": "extra",
+  "tema": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "art.jpg",
+      "encuadre": "50% 40%",
+      "posicion": "arriba",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Spotify · Ranking 2026",
+      "titulo": "**IRIS OUT** fue la canción más escuchada en Japón",
+      "texto": "El ranking japonés del año de Spotify, ya disponible."
+    },
+    {
+      "tipo": "dato",
+      "antes": "La canción más escuchada de Japón en 2026",
+      "dato": "IRIS OUT",
+      "texto": "Yonezu Kenshi, tema de «Chainsaw Man: la película – Reze». Le siguieron «Suki Sugite Metsu!», de M!LK, y «lulu.», de Mrs. GREEN APPLE."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Los **artistas** del año",
+      "subtitulo": "Más reproducidos en Japón",
+      "texto": "**1.** Mrs. GREEN APPLE (4.º año seguido)\n**2.** back number\n**3.** Yonezu Kenshi\n**4.** RADWIMPS\n**5.** ARASHI"
+    },
+    {
+      "tipo": "poster",
+      "imagen": "ranking.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

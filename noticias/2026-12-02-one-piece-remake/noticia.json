@@ -1,0 +1,16 @@
+{
+  "titular": "The One Piece, el remake de Netflix, llegará el 4 de febrero con más voces originales",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
+  "formato": "post",
+  "franja": "extra",
+  "tema": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "luffy.jpg", "encuadre": "50% 50%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
+      "etiqueta": "Nuevo tráiler · 4 de febrero",
+      "titulo": "**The One Piece** llegará a Netflix el 4 de febrero",
+      "texto": "Con las voces originales de los Sombrero de Paja." },
+    { "tipo": "poster", "imagen": "visual.jpg" },
+    { "tipo": "cierre" }
+  ]
+}
