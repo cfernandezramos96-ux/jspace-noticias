@@ -1,0 +1,15 @@
+{
+  "titular": "Kusunoki-san wa Kōkō Debut ni Shippai shite iru tendrá anime en abril de 2027",
+  "link": "https://animecorner.me/kusunokis-flunking-her-high-school-glow-up-anime-unveils-key-visual-additional-cast/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "feat.jpg", "encuadre": "100% 15%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
+      "etiqueta": "Anime · Abril 2027",
+      "titulo": "**Kusunoki's Flunking Her High School Glow-Up** llegará en abril",
+      "texto": "Nuevo visual y reparto del anime del manga de Mitsuki Mii." },
+    { "tipo": "poster", "imagen": "kv.png" },
+    { "tipo": "cierre" }
+  ]
+}
