@@ -48,3 +48,4 @@ sección, y haz commit junto con la corrección. Si ya estaba, refuérzala con �
 - **Efemérides: el protagonista centrado en la slide** (cara en el centro horizontal), medido sobre la foto original, no a ojo (Kazuo, 25 nov 2026; Megumin descentrada).
 - **Efemérides: la bajada dice el rol** («Compositor de Studio Ghibli», «Guitarrista de X JAPAN»); en aniversarios el director va en el título («Paprika, de Satoshi Kon, cumple 20 años») (Kazuo, 25 nov 2026).
 - **Efemérides sin foto buena no se arman**: `"estado": "falta imagen"` y el bot le pide la foto a Kazuo 2 días antes. Las portadas de DVD de BABYMETAL no sirven (poca calidad estética) (Kazuo, 25 nov 2026).
+- **No usar «firma/firman» para decir que alguien hace la canción o el opening** (suena rarísimo): usa «pone el tema», «presenta», «canta», «hace el opening» (Kazuo, 3 dic 2026).

@@ -1,5 +1,5 @@
 {
-  "titular": "King Gnu firma «Ningen Misui», el tema de la película Leviathan",
+  "titular": "King Gnu pone «Ningen Misui» como tema de la película Leviathan",
   "link": "https://natalie.mu/music/news/700896",
   "formato": "post",
   "franja": "extra",
@@ -9,7 +9,7 @@
   "slides": [
     { "tipo": "portada", "imagen": "portada.jpg", "encuadre": "50% 50%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
       "etiqueta": "Nuevo tema · Película",
-      "titulo": "**King Gnu** firma el tema de **Leviathan**",
+      "titulo": "**King Gnu** pone el tema de **Leviathan**",
       "texto": "Estreno el 11 de febrero de 2027." },
     { "tipo": "poster", "imagen": "yt.jpg" },
     { "tipo": "cierre" }
