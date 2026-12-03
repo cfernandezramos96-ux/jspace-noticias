@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T17:31:12.881Z",
+  "actualizado": "2026-12-03T20:05:06.211Z",
   "posts": [
     {
       "externo": true,
@@ -2119,15 +2119,20 @@
       "carpeta": "noticias/2026-12-02-spotify-2026",
       "titular": "Spotify revela el Wrapped 2026 de Japón: «IRIS OUT» de Yonezu Kenshi, la más escuchada",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-03T20:00:00.000Z",
+      "hora": "2026-12-03T20:04:40.024Z",
       "programado": "2026-12-03T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-02-spotify-2026/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgf8gI4FBJd/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1894911218957675",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-03-kusunoki-anime",
