@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T02:04:41.366Z",
+  "actualizado": "2026-12-03T09:03:32.619Z",
   "posts": [
     {
       "externo": true,
@@ -2149,6 +2149,21 @@
       "programado": "2026-12-04T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-04-megumin-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-03-leviathan-king-gnu",
+      "titular": "King Gnu firma «Ningen Misui», el tema de la película Leviathan",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-05T02:00:00.000Z",
+      "programado": "2026-12-05T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-03-leviathan-king-gnu/slide-01.jpg",
       "video": false
     },
     {
