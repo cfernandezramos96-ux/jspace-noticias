@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T15:55:34.560Z",
+  "actualizado": "2026-12-03T17:31:12.881Z",
   "posts": [
     {
       "externo": true,
@@ -2099,16 +2099,21 @@
       "carpeta": "noticias/2026-12-03-mgo-zer0-grav1ty",
       "titular": "Suisei y TAKU INOUE hacen el opening de Mera×Death como Midnight Grand Orchestra",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic",
         "anime"
       ],
-      "hora": "2026-12-03T17:30:00.000Z",
+      "hora": "2026-12-03T17:30:35.897Z",
       "programado": "2026-12-03T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-03-mgo-zer0-grav1ty/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgfq35Aj4Ph/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1894785395636924",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-02-spotify-2026",
