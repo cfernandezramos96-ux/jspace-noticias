@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T09:03:32.619Z",
+  "actualizado": "2026-12-03T13:17:00.688Z",
   "posts": [
     {
       "externo": true,
@@ -2096,6 +2096,21 @@
       "historia": false
     },
     {
+      "carpeta": "noticias/2026-12-03-mgo-zer0-grav1ty",
+      "titular": "Suisei y TAKU INOUE firman el opening de Mera×Death como Midnight Grand Orchestra",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-03T17:30:00.000Z",
+      "programado": "2026-12-03T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-03-mgo-zer0-grav1ty/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-02-spotify-2026",
       "titular": "Spotify revela el Wrapped 2026 de Japón: «IRIS OUT» de Yonezu Kenshi, la más escuchada",
       "franja": "extra",
@@ -2107,6 +2122,18 @@
       "programado": "2026-12-03T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-02-spotify-2026/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-03-kusunoki-anime",
+      "titular": "Kusunoki-san wa Kōkō Debut ni Shippai shite iru tendrá anime en abril de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-03T23:30:00.000Z",
+      "programado": "2026-12-03T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-03-kusunoki-anime/slide-01.jpg",
       "video": false
     },
     {
