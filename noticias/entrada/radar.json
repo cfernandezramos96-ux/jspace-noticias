@@ -22,7 +22,9 @@
     "1e814f2aff": "2026-12-02T18:34:17.022Z",
     "19612880dd": "2026-12-02T18:34:17.022Z",
     "60ddaff37f": "2026-12-02T18:34:17.022Z",
-    "626864894b": "2026-12-02T18:34:17.022Z"
+    "626864894b": "2026-12-02T18:34:17.022Z",
+    "7c8eadedcd": "2026-12-03T07:06:04.304Z",
+    "4fb5d73be2": "2026-12-03T07:06:04.304Z"
   },
   "pendientes": {
     "f81f105966": {
@@ -48,8 +50,14 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SMUx3ZU5teTBsYkdlMGw0OHlnZGZZUWNueXRqMnliM3gxLVV6ZjRfeHlyTWhiSC0wWFFRTENTTl9seS1zSzhzMHFrN19rZw?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-02T18:34:18.385Z"
+    },
+    "7c8eadedcd": {
+      "titulo": "Live-Action Leviathan Film's Trailer Previews King Gnu Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-03/live-action-leviathan-film-trailer-previews-king-gnu-theme-song/.244427",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-03T07:06:04.304Z"
     }
   },
-  "dia": "2026-12-02",
-  "avisos": 3
+  "dia": "2026-12-03",
+  "avisos": 1
 }
