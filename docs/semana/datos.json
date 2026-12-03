@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T20:05:06.211Z",
+  "actualizado": "2026-12-03T23:30:57.528Z",
   "posts": [
     {
       "externo": true,
@@ -2138,13 +2138,18 @@
       "carpeta": "noticias/2026-12-03-kusunoki-anime",
       "titular": "Kusunoki-san wa Kōkō Debut ni Shippai shite iru tendrá anime en abril de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-03T23:30:00.000Z",
+      "hora": "2026-12-03T23:30:32.099Z",
       "programado": "2026-12-03T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-03-kusunoki-anime/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DggUEThCYju/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1895054378943359",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-02-lisa-best-loud",
