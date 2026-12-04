@@ -1,0 +1,15 @@
+{
+  "titular": "Seraph of the End termina tras 14 años; su tomo final llegará en febrero de 2027",
+  "link": "https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "vol.jpg", "encuadre": "50% 20%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
+      "etiqueta": "Manga · Final",
+      "titulo": "**Seraph of the End**\nllega a su final",
+      "texto": "Su tomo 37 y último llegará el 4 de febrero de 2027." },
+    { "tipo": "poster", "imagen": "feat.png" },
+    { "tipo": "cierre" }
+  ]
+}

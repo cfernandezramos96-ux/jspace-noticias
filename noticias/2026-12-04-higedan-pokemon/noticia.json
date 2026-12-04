@@ -1,0 +1,31 @@
+{
+  "titular": "Official HIGE DANdism estrena «Evergreen» por los 30 años de Pokémon",
+  "link": "https://realsound.jp/2026/11/post-2592715.html",
+  "formato": "post",
+  "franja": "jmusic",
+  "temas": [
+    "anime",
+    "jmusic"
+  ],
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "kv-sp.jpg",
+      "encuadre": "50% 0%",
+      "posicion": "abajo",
+      "sombra": 0.8,
+      "tema": "claro",
+      "etiqueta": "Pokémon · 30 años",
+      "titulo": "**HIGE DANdism** estrena «Evergreen»",
+      "texto": "El tema del video por los 30 años de Pokémon, dirigido por Naoko Yamada."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "kv.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
