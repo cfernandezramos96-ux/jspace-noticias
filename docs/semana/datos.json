@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T13:13:46.786Z",
+  "actualizado": "2026-12-04T14:00:46.712Z",
   "posts": [
     {
       "externo": true,
@@ -2174,15 +2174,20 @@
       "carpeta": "noticias/2026-12-04-asuka-cumple",
       "titular": "Feliz cumpleaños, Asuka Langley",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-04T14:00:00.000Z",
+      "hora": "2026-12-04T14:00:16.762Z",
       "programado": "2026-12-04T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-04-asuka-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgh3mndH8l0/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1895763742205756",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-04-megumin-cumple",
