@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T22:30:19.971Z",
+  "actualizado": "2026-12-04T23:31:00.740Z",
   "posts": [
     {
       "externo": true,
@@ -2212,13 +2212,18 @@
       "carpeta": "noticias/2026-12-04-seraph-fin",
       "titular": "Seraph of the End termina tras 14 años; su tomo final llegará en febrero de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-04T23:30:00.000Z",
+      "hora": "2026-12-04T23:30:32.016Z",
       "programado": "2026-12-04T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-04-seraph-fin/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgi43R6m-Jp/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1896266952155435",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-03-leviathan-king-gnu",
