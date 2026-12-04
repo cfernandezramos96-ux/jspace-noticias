@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T02:01:55.263Z",
+  "actualizado": "2026-12-04T13:13:46.786Z",
   "posts": [
     {
       "externo": true,
@@ -2196,6 +2196,18 @@
       "programado": "2026-12-04T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-04-megumin-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-04-seraph-fin",
+      "titular": "Seraph of the End termina tras 14 años; su tomo final llegará en febrero de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-04T23:30:00.000Z",
+      "programado": "2026-12-04T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-04-seraph-fin/slide-01.jpg",
       "video": false
     },
     {
