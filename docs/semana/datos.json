@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T14:00:46.712Z",
+  "actualizado": "2026-12-04T20:00:56.576Z",
   "posts": [
     {
       "externo": true,
@@ -2193,15 +2193,20 @@
       "carpeta": "noticias/2026-12-04-megumin-cumple",
       "titular": "Feliz cumpleaños, Megumin",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-04T20:00:00.000Z",
+      "hora": "2026-12-04T20:00:21.059Z",
       "programado": "2026-12-04T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-04-megumin-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgigzWIGAnM/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1896106928838104",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-04-seraph-fin",
