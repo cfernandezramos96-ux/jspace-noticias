@@ -1,8 +1,5 @@
 {
   "vistos": {
-    "b06a59ee68": "2026-11-28T09:32:29.656Z",
-    "3be5959216": "2026-11-28T09:32:29.657Z",
-    "9d9b92ceb3": "2026-11-28T09:32:29.657Z",
     "b238d97f6c": "2026-11-28T11:29:32.350Z",
     "a193ecc0b6": "2026-11-28T11:29:32.350Z",
     "1d9508eb10": "2026-11-28T11:29:32.350Z",
@@ -25,15 +22,10 @@
     "7c8eadedcd": "2026-12-03T07:06:04.304Z",
     "4fb5d73be2": "2026-12-03T07:06:04.304Z",
     "69d018605e": "2026-12-04T17:26:57.136Z",
-    "dad84b794a": "2026-12-04T17:26:57.136Z"
+    "dad84b794a": "2026-12-04T17:26:57.136Z",
+    "96a7aec811": "2026-12-05T11:10:53.408Z"
   },
   "pendientes": {
-    "7c8eadedcd": {
-      "titulo": "Live-Action Leviathan Film's Trailer Previews King Gnu Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/live-action-leviathan-film-trailer-previews-king-gnu-theme-song/.244427",
-      "fuente": "Anime News Network",
-      "fecha": "2026-12-03T07:06:04.304Z"
-    },
     "69d018605e": {
       "titulo": "「チェンソーマン レゼ篇」生演奏上映イベント、デンジやレゼのグッズイラスト公開 - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lVDZ3QmVpSUhwbDZXUS1ZTGx0bUN3aHM2RW16bWFTeGFBSFBJS1dySDZkWVJaS21SMTFMR3YwZE9FS2NoNThEbEJRUHY?oc=5",
@@ -45,8 +37,14 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83Z3VsWWJrYUhnVzVhRXNLcHBXM3ZhaWVnaG1Kc2Q1bHdoeHYwOXNxQmpKZU52SjNDdW1PeGtrLUNacUYySVdjSUY2Z1E?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-04T17:26:57.684Z"
+    },
+    "96a7aec811": {
+      "titulo": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開（動画あり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-05T11:10:53.409Z"
     }
   },
-  "dia": "2026-12-04",
-  "avisos": 2
+  "dia": "2026-12-05",
+  "avisos": 1
 }
