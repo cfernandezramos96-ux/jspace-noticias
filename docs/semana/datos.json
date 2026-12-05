@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T17:31:58.335Z",
+  "actualizado": "2026-12-05T23:31:02.306Z",
   "posts": [
     {
       "externo": true,
@@ -2285,13 +2285,18 @@
       "carpeta": "noticias/2026-12-05-kusuriya-pelicula",
       "titular": "La película de The Apothecary Diaries llegará el 11 de diciembre con su tráiler final",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-05T23:30:00.000Z",
+      "hora": "2026-12-05T23:30:30.608Z",
       "programado": "2026-12-05T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-05-kusuriya-pelicula/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgldqHHnToQ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1897499452032185",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-06-joe-hisaishi-cumple",
