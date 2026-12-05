@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T02:01:30.858Z",
+  "actualizado": "2026-12-05T13:13:05.428Z",
   "posts": [
     {
       "externo": true,
@@ -2257,6 +2257,30 @@
       "programado": "2026-12-05T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-05-lelouch-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-05-ryokushoku-15th",
+      "titular": "Ryokuoushoku Shakai celebrará sus 15 años con dos noches en el Saitama Super Arena",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-05T17:30:00.000Z",
+      "programado": "2026-12-05T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-05-ryokushoku-15th/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-05-kusuriya-pelicula",
+      "titular": "La película de The Apothecary Diaries llegará el 11 de diciembre con su tráiler final",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-05T23:30:00.000Z",
+      "programado": "2026-12-05T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-05-kusuriya-pelicula/slide-01.jpg",
       "video": false
     },
     {
