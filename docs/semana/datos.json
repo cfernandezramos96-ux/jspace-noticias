@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T13:13:05.428Z",
+  "actualizado": "2026-12-05T14:00:47.971Z",
   "posts": [
     {
       "externo": true,
@@ -2249,15 +2249,20 @@
       "carpeta": "noticias/2026-12-05-lelouch-cumple",
       "titular": "Feliz cumpleaños, Lelouch Lamperouge",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-05T14:00:00.000Z",
+      "hora": "2026-12-05T14:00:16.329Z",
       "programado": "2026-12-05T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-05-lelouch-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgkcZZXDK6x/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1896984342083696",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-05-ryokushoku-15th",
