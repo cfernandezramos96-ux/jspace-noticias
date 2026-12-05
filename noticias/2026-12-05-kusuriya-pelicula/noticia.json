@@ -1,0 +1,15 @@
+{
+  "titular": "La película de The Apothecary Diaries llegará el 11 de diciembre con su tráiler final",
+  "link": "https://animecorner.me/the-apothecary-diaries-movie-final-trailer-revealed-gosho-aoyama-and-21-other-artists-join-illustration-project/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "kv.jpg", "encuadre": "50% 20%", "posicion": "abajo", "sombra": 0.8, "tema": "oscuro",
+      "etiqueta": "Película",
+      "titulo": "**The Apothecary Diaries** estrena su película el **11 de diciembre**",
+      "texto": "Ya hay tráiler final, con tema de Kenshi Yonezu." },
+    { "tipo": "poster", "imagen": "aoyama.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

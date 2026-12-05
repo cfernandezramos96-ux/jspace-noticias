@@ -1,0 +1,15 @@
+{
+  "titular": "Ryokuoushoku Shakai celebrará sus 15 años con dos noches en el Saitama Super Arena",
+  "link": "https://barks.jp/news/1108617",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "live.jpg", "caber": true, "encuadre": "50% 30%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
+      "etiqueta": "15 años",
+      "titulo": "**Ryokuoushoku Shakai** celebrará sus 15 años en **Saitama**",
+      "texto": "Dos noches: 3 y 4 de julio de 2027." },
+    { "tipo": "poster", "imagen": "promo.jpg" },
+    { "tipo": "cierre" }
+  ]
+}
