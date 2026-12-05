@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T16:30:28.674Z",
+  "actualizado": "2026-12-05T17:31:58.335Z",
   "posts": [
     {
       "externo": true,
@@ -2268,13 +2268,18 @@
       "carpeta": "noticias/2026-12-05-ryokushoku-15th",
       "titular": "Ryokuoushoku Shakai celebrará sus 15 años con dos noches en el Saitama Super Arena",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-05T17:30:00.000Z",
+      "hora": "2026-12-05T17:30:30.600Z",
       "programado": "2026-12-05T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-05-ryokushoku-15th/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgk0dE0nM1s/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1897200448728752",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-05-kusuriya-pelicula",
