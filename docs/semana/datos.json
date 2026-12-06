@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T23:31:02.306Z",
+  "actualizado": "2026-12-06T13:12:32.186Z",
   "posts": [
     {
       "externo": true,
@@ -2325,6 +2325,30 @@
       "programado": "2026-12-06T15:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-06-masami-kurumada-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-06-nao-toyama-best",
+      "titular": "Nao Toyama celebra 10 años de carrera con su primer álbum de grandes éxitos",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-06T17:30:00.000Z",
+      "programado": "2026-12-06T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-06-nao-toyama-best/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-06-takopi-pelicula",
+      "titular": "La película de Takopi's Original Sin regala sus primeros 13 minutos en YouTube",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-06T23:30:00.000Z",
+      "programado": "2026-12-06T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-06-takopi-pelicula/slide-01.jpg",
       "video": false
     },
     {
