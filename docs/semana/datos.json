@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T15:30:41.499Z",
+  "actualizado": "2026-12-06T17:31:02.158Z",
   "posts": [
     {
       "externo": true,
@@ -2341,13 +2341,18 @@
       "carpeta": "noticias/2026-12-06-nao-toyama-best",
       "titular": "Nao Toyama celebra 10 años de carrera con su primer álbum de grandes éxitos",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-06T17:30:00.000Z",
+      "hora": "2026-12-06T17:30:38.845Z",
       "programado": "2026-12-06T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-06-nao-toyama-best/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgnZQF4DDFe/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1898514918597305",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-06-takopi-pelicula",
