@@ -1,6 +1,5 @@
 {
   "vistos": {
-    "833d1e739a": "2026-11-29T11:32:25.363Z",
     "d79060a681": "2026-11-30T14:01:26.124Z",
     "ebbe054cc4": "2026-11-30T15:43:43.229Z",
     "7a1a7d850e": "2026-11-30T19:47:16.516Z",
@@ -15,7 +14,10 @@
     "4fb5d73be2": "2026-12-03T07:06:04.304Z",
     "69d018605e": "2026-12-04T17:26:57.136Z",
     "dad84b794a": "2026-12-04T17:26:57.136Z",
-    "96a7aec811": "2026-12-05T11:10:53.408Z"
+    "96a7aec811": "2026-12-05T11:10:53.408Z",
+    "db0293fffa": "2026-12-06T13:57:02.378Z",
+    "851f8e4bf5": "2026-12-06T13:57:02.378Z",
+    "91a6a9af70": "2026-12-06T13:57:02.378Z"
   },
   "pendientes": {
     "69d018605e": {
@@ -35,8 +37,20 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-05T11:10:53.409Z"
+    },
+    "db0293fffa": {
+      "titulo": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-06T13:57:02.379Z"
+    },
+    "91a6a9af70": {
+      "titulo": "川崎チネチッタの映画フェス、今回は全部アニメ！新海誠監督作や京アニ作品を上映 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qLVlDLWhaTGNMMlVmLWU5cGx6OXV0UVVLR2FlaUJEY1VqZDY1N1NCT05YQVRoa0lXSjhlMGkzOC1DT2pPMVQ2cFBYbw?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-06T13:57:02.987Z"
     }
   },
-  "dia": "2026-12-05",
-  "avisos": 1
+  "dia": "2026-12-06",
+  "avisos": 2
 }
