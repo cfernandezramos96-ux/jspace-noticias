@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T13:12:53.293Z",
+  "actualizado": "2026-12-06T14:00:47.333Z",
   "posts": [
     {
       "externo": true,
@@ -2302,16 +2302,21 @@
       "carpeta": "noticias/2026-12-06-joe-hisaishi-cumple",
       "titular": "Feliz cumpleaños, Joe Hisaishi",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-06T14:00:00.000Z",
+      "hora": "2026-12-06T14:00:15.327Z",
       "programado": "2026-12-06T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-06-joe-hisaishi-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgnBMQWHx04/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1898291168619680",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-06-masami-kurumada-cumple",
