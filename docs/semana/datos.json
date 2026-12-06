@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T17:31:02.158Z",
+  "actualizado": "2026-12-06T23:31:07.470Z",
   "posts": [
     {
       "externo": true,
@@ -2358,13 +2358,18 @@
       "carpeta": "noticias/2026-12-06-takopi-pelicula",
       "titular": "La película de Takopi's Original Sin regala sus primeros 13 minutos en YouTube",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-06T23:30:00.000Z",
+      "hora": "2026-12-06T23:30:38.549Z",
       "programado": "2026-12-06T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-06-takopi-pelicula/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgoCdPcjMhr/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1898804001901730",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-07-satoru-gojo-cumple",
