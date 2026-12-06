@@ -1,0 +1,15 @@
+{
+  "titular": "Nao Toyama celebra 10 años de carrera con su primer álbum de grandes éxitos",
+  "link": "https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "foto.jpg", "encuadre": "36% 50%", "posicion": "abajo", "sombra": 0.8, "tema": "oscuro",
+      "etiqueta": "10 años cantando",
+      "titulo": "**Nao Toyama** celebra 10 años con su primer álbum de éxitos",
+      "texto": "Llegará el 11 de marzo de 2027, el día de su cumpleaños." },
+    { "tipo": "poster", "imagen": "portada-disco.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

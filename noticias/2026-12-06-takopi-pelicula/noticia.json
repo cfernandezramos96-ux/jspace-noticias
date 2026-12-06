@@ -1,0 +1,15 @@
+{
+  "titular": "La película de Takopi's Original Sin regala sus primeros 13 minutos en YouTube",
+  "link": "https://animecorner.me/takopis-original-sin-movie-reveals-second-key-visual-first-13-minutes-available-on-youtube/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "kv.jpg", "encuadre": "50% 0%", "posicion": "abajo", "sombra": 0.9, "tema": "oscuro",
+      "etiqueta": "Película",
+      "titulo": "**Takopi's Original Sin** libera **13 minutos** de su película",
+      "texto": "Ya puedes verlos gratis en YouTube." },
+    { "tipo": "poster", "imagen": "frame.jpg" },
+    { "tipo": "cierre" }
+  ]
+}
