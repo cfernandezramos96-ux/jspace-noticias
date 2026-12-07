@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T23:31:07.470Z",
+  "actualizado": "2026-12-07T13:15:33.963Z",
   "posts": [
     {
       "externo": true,
@@ -2386,6 +2386,21 @@
       "video": false
     },
     {
+      "carpeta": "noticias/2026-12-07-doraemon-backnumber",
+      "titular": "back number pone el tema de la nueva película de Doraemon",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-07T17:30:00.000Z",
+      "programado": "2026-12-07T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-07-doraemon-backnumber/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-07-shonenknife-aniversario",
       "titular": "Se cumple un año del debut de Shonen Knife en Colombia",
       "franja": "extra",
@@ -2400,6 +2415,18 @@
       ],
       "portada": "noticias/2026-12-07-shonenknife-aniversario/slide-01.jpg",
       "video": true
+    },
+    {
+      "carpeta": "noticias/2026-12-07-true-saint-anime",
+      "titular": "La santa verdadera desterrada tendrá anime el 10 de enero con opening de H△G",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-07T23:30:00.000Z",
+      "programado": "2026-12-07T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-07-true-saint-anime/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
