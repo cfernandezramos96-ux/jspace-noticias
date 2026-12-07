@@ -1,0 +1,17 @@
+{
+ "titular": "ano estrena el MV de «Love ni Dive» con imágenes de su concierto en Corea",
+ "link": "https://www.billboard-japan.com/d_news/detail/168160",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo":"portada","imagen":"portada.jpg","encuadre":"48% 40%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Nuevo MV",
+   "titulo":"**ano** estrena el MV de «Love ni Dive»",
+   "texto":"Incluye imágenes de su primer concierto en Corea."},
+  {"tipo":"poster","imagen":"mv.jpg"},
+  {"tipo":"historia","imagen":"portada-single.jpg","encuadre":"50% 50%",
+   "texto":"La canción se lanzó el **5 de septiembre** y su MV fue dirigido por **Cyran**",
+   "nota":"ano | 7 de diciembre de 2026"},
+  {"tipo":"cierre"}
+ ]
+}
