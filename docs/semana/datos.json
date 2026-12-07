@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T14:42:13.691Z",
+  "actualizado": "2026-12-07T17:32:09.833Z",
   "posts": [
     {
       "externo": true,
@@ -2394,16 +2394,21 @@
       "carpeta": "noticias/2026-12-07-doraemon-backnumber",
       "titular": "back number pone el tema de la nueva película de Doraemon",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-07T17:30:00.000Z",
+      "hora": "2026-12-07T17:30:51.334Z",
       "programado": "2026-12-07T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-07-doraemon-backnumber/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgp-FvlDHQT/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1899746861807444",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-07-shonenknife-aniversario",
