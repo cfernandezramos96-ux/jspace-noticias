@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T17:32:09.833Z",
+  "actualizado": "2026-12-07T21:58:42.936Z",
   "posts": [
     {
       "externo": true,
@@ -2414,17 +2414,22 @@
       "carpeta": "noticias/2026-12-07-shonenknife-aniversario",
       "titular": "Se cumple un año del debut de Shonen Knife en Colombia",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-07T20:00:00.000Z",
+      "hora": "2026-12-07T20:05:36.117Z",
       "programado": "2026-12-07T20:00:00.000Z",
       "colaboradores": [
         "elkazuotv"
       ],
       "portada": "noticias/2026-12-07-shonenknife-aniversario/slide-01.jpg",
-      "video": true
+      "video": true,
+      "ig": "https://www.instagram.com/p/DgqPyYQk0DN/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1899893541792776",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-07-true-saint-anime",
