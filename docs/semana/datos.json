@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T22:23:42.128Z",
+  "actualizado": "2026-12-07T23:31:01.683Z",
   "posts": [
     {
       "externo": true,
@@ -2435,13 +2435,18 @@
       "carpeta": "noticias/2026-12-07-true-saint-anime",
       "titular": "La santa verdadera desterrada tendrá anime el 10 de enero con opening de H△G",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-07T23:30:00.000Z",
+      "hora": "2026-12-07T23:30:29.394Z",
       "programado": "2026-12-07T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-07-true-saint-anime/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgqnPm2DXCo/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1900085191773611",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-07-ano-labo-dive",
