@@ -1,0 +1,1 @@
+Listo, parcero: el video del segundo slide arrancaba con el marco vacío (el primer fotograma salía sin imagen) y por eso no se veía. Ya lo arreglé y rehice el reel de ano; te mando el preview nuevo con todo.

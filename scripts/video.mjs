@@ -16,7 +16,7 @@ const W = V ? 760 : 944, H = V ? 960 : 530, R = 20, OX = V ? 160 : 68, OY = V ? 
 const marca = join(resolve(carpeta), '..', '..', 'plantilla', 'marca', 'jspace-marca-agua.png');
 const MARCA = S.marca_agua !== false && existsSync(marca);
 const mascara = `geq=lum='if(gt(abs(W/2-X),W/2-${R})*gt(abs(H/2-Y),H/2-${R})*gt(hypot(abs(W/2-X)-(W/2-${R}),abs(H/2-Y)-(H/2-${R})),${R}),0,255)':cb=128:cr=128`;
-const filtro = `[1:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},setsar=1,format=yuva420p[v];` +
+const filtro = `[1:v]fps=30,setpts=PTS-STARTPTS,scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},setsar=1,format=yuva420p[v];` +
   `color=c=white:s=${W}x${H},format=gray,${mascara}[m];[v][m]alphamerge[vm];[0:v][vm]overlay=${OX}:${OY}:shortest=1[b];` +
   (MARCA ? `[2:v]scale=170:-1,format=rgba,colorchannelmixer=aa=0.85[w];[b][w]overlay=${OX + W - 190}:${OY + 28},format=yuv420p[o]` : `[b]format=yuv420p[o]`);
 execFileSync('ffmpeg', ['-y', '-v', 'error', '-loop', '1', '-framerate', '30', '-i', marco, '-i', clip, ...(MARCA ? ['-i', marca] : []), '-t', seg,
