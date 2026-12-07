@@ -1,0 +1,15 @@
+{
+  "titular": "La santa verdadera desterrada tendrá anime el 10 de enero con opening de H△G",
+  "link": "https://animecorner.me/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-key-visual-main-trailer-additional-cast-theme-songs/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    { "tipo": "portada", "imagen": "f.png", "encuadre": "68% 50%", "posicion": "abajo", "sombra": 0.9, "tema": "oscuro",
+      "etiqueta": "Estreno · Enero 2027",
+      "titulo": "**Shin no Seijo** llegará el **10 de enero** con tráiler y temas musicales",
+      "texto": "El opening estará a cargo de H△G." },
+    { "tipo": "poster", "imagen": "kv.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

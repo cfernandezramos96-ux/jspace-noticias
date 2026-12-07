@@ -8,6 +8,14 @@ instagram_manage_insights).
 su alcance viene en parte de la otra cuenta) y los reels de prueba (`tipo: VIDEO`; solo los ven no seguidores). Compara
 carruseles sin collab contra carruseles sin collab. No juzgues los posts con menos de un día.
 
+## 2026-12-07 · informe de la semana del 30 de noviembre al 6 de diciembre (25 piezas)
+- **Lo que rindió:** King Gnu × Leviathan 24 de alcance; Joe Hisaishi 17; One Punch Man, ONE OK ROCK y Eir Aoi 16. Todo lo demás, 6-15.
+- **Lo que no:** efemérides de personajes (Lelouch 6, Megumin 6, Asuka 11). Semana sin collabs ni reels: mediana 13.
+- **Lectura (confianza media):** sin collab ni video, el nombre grande no cambia el alcance; las efemérides de músicos y compositores
+  conocidos superan a las de personajes.
+- **Decisiones:** collab con la noticia más grande; reel solo con video oficial; efemérides de músicos y autores primero.
+- **Fijados:** Helian Evans × LADYBABY, reel de Hump Back, reel de Skip and Loafer T2 (entra Skip and Loafer; sale Nanase Aikawa).
+
 ## 2026-11-30 · informe de la semana del 23 al 29 de noviembre (18 piezas)
 - **Lo que rindió:** efeméride de Ringo Sheena 99 de alcance (130 vistas); Sakamoto Days T2 28; Yuasa 21; Kindergarten WARS y
   Frieren 16-19. Todo lo demás, 5-18. Semana sin collabs ni reels.
