@@ -1,0 +1,33 @@
+{
+  "titular": "Pink Lady vuelve al Kōhaku por sus 50 años de carrera",
+  "link": "https://www.thefirsttimes.jp/news/0000934257/",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "b.jpg",
+      "encuadre": "41% 30%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "claro",
+      "etiqueta": "Kōhaku 2026",
+      "titulo": "**Pink Lady** vuelve al Kōhaku por sus 50 años de carrera",
+      "texto": "Mie y Kei se presentarán juntas el 31 de diciembre."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "b.jpg"
+    },
+    {
+      "tipo": "dato",
+      "antes": "Con esta, el dúo suma",
+      "dato": "5",
+      "texto": "apariciones en el Kōhaku: 1977, 1989, 1990, 2000 y 2026. Debutaron en 1976 con «Pepper Keibu»."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

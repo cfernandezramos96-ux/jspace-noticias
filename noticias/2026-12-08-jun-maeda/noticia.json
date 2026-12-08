@@ -1,0 +1,39 @@
+{
+  "titular": "Muere Jun Maeda, creador de Clannad y Angel Beats!, a los 51 años",
+  "link": "https://www.famitsu.com/article/202612/96591",
+  "formato": "post",
+  "franja": "anime",
+  "temas": [
+    "anime",
+    "jmusic"
+  ],
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "maeda.jpg",
+      "encuadre": "50% 20%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Último adiós",
+      "titulo": "Muere **Jun Maeda**, creador de Clannad y Angel Beats!",
+      "texto": "Falleció el 28 de noviembre, a los 51 años."
+    },
+    {
+      "tipo": "historia",
+      "imagen": "obras.jpg",
+      "encuadre": "50% 30%",
+      "texto": "Desde **Key** escribió y compuso **Kanon, Air y Clannad**, historias que hicieron llorar a toda una generación"
+    },
+    {
+      "tipo": "dato",
+      "antes": "En octubre reveló un cáncer de garganta y siguió creando con cuidados paliativos. Tenía",
+      "dato": "51",
+      "texto": "años. Su funeral fue íntimo, solo con sus familiares."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
