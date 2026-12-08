@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T22:25:31.663Z",
+  "actualizado": "2026-12-08T22:28:37.472Z",
   "posts": [
     {
       "externo": true,
@@ -2499,6 +2499,20 @@
       "programado": "2026-12-08T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-08-jun-maeda/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-08-pokemon-wild-card",
+      "titular": "Pokémon: Wild Card llegará en el verano de 2027 y transcurrirá en el Japón real",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-09T02:00:00.000Z",
+      "programado": "2026-12-09T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-08-pokemon-wild-card/slide-01.jpg",
       "video": false
     },
     {
