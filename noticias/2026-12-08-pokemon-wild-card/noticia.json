@@ -1,0 +1,26 @@
+{
+  "titular": "Pokémon: Wild Card llegará en el verano de 2027 y transcurrirá en el Japón real",
+  "link": "https://animecorner.me/pokemon-wild-card-movie-by-cloverworks-reveals-second-teaser-trailer-summer-2027-release/",
+  "formato": "post",
+  "franja": "extra",
+  "tema": "anime",
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "ac-teaser.png",
+      "encuadre": "50% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "etiqueta": "Película · Verano 2027",
+      "titulo": "**Pokémon: Wild Card**\nllegará en el verano de 2027",
+      "texto": "Su segundo teaser la sitúa en la Fukuoka real."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "poster1.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
