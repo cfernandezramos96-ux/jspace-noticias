@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:31:01.683Z",
+  "actualizado": "2026-12-08T00:07:11.873Z",
   "posts": [
     {
       "externo": true,
@@ -2452,17 +2452,22 @@
       "carpeta": "noticias/2026-12-07-ano-labo-dive",
       "titular": "ano estrena el MV de «Love ni Dive» con imágenes de su concierto en Corea",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-08T02:00:00.000Z",
+      "hora": "2026-12-08T00:05:56.209Z",
       "programado": "2026-12-08T02:00:00.000Z",
       "colaboradores": [
         "anofanclub.latam"
       ],
       "portada": "noticias/2026-12-07-ano-labo-dive/slide-01.jpg",
-      "video": true
+      "video": true,
+      "ig": "https://www.instagram.com/p/DgqrSKjFUOr/",
+      "fb": "https://www.facebook.com/reel/1031256930022347/",
+      "fb_tipo": "reel",
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
