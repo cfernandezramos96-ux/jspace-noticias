@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T17:30:09.782Z",
+  "actualizado": "2026-12-08T17:32:50.126Z",
   "posts": [
     {
       "externo": true,
@@ -2473,13 +2473,18 @@
       "carpeta": "noticias/2026-12-08-pinklady-kohaku",
       "titular": "Pink Lady vuelve al Kōhaku por sus 50 años de carrera",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-08T17:30:00.000Z",
+      "hora": "2026-12-08T17:31:56.225Z",
       "programado": "2026-12-08T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-08-pinklady-kohaku/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgsi_wVmKOM/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1901063845009079",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-08-jun-maeda",
