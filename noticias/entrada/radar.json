@@ -1,6 +1,5 @@
 {
   "vistos": {
-    "f81f105966": "2026-12-01T14:48:28.698Z",
     "a2f734be7a": "2026-12-02T18:34:17.021Z",
     "0f18c98869": "2026-12-02T18:34:17.022Z",
     "1e814f2aff": "2026-12-02T18:34:17.022Z",
@@ -21,21 +20,13 @@
     "1287b81c3f": "2026-12-07T03:48:30.998Z",
     "b22cad6916": "2026-12-07T03:48:30.998Z",
     "2acaddab09": "2026-12-07T16:16:11.211Z",
-    "b02cfc1639": "2026-12-08T05:26:21.207Z"
+    "b02cfc1639": "2026-12-08T05:26:21.207Z",
+    "b44517d172": "2026-12-08T19:04:05.455Z",
+    "f196a3f912": "2026-12-08T19:04:05.455Z",
+    "e5e4adbf28": "2026-12-08T19:04:05.455Z",
+    "84a795d571": "2026-12-08T19:04:05.455Z"
   },
   "pendientes": {
-    "db0293fffa": {
-      "titulo": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
-      "fuente": "Anime News Network",
-      "fecha": "2026-12-06T13:57:02.379Z"
-    },
-    "91a6a9af70": {
-      "titulo": "川崎チネチッタの映画フェス、今回は全部アニメ！新海誠監督作や京アニ作品を上映 - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qLVlDLWhaTGNMMlVmLWU5cGx6OXV0UVVLR2FlaUJEY1VqZDY1N1NCT05YQVRoa0lXSjhlMGkzOC1DT2pPMVQ2cFBYbw?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-12-06T13:57:02.987Z"
-    },
     "f8b5b08a11": {
       "titulo": "Crunchyroll to Stream SPY x FAMILY Season 4 in 2027, Reveals Teaser Trailer",
       "link": "https://animecorner.me/crunchyroll-to-stream-spy-x-family-season-4-in-2027-reveals-teaser-trailer/",
@@ -71,8 +62,26 @@
       "link": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
       "fuente": "Anime News Network",
       "fecha": "2026-12-08T05:26:21.207Z"
+    },
+    "b44517d172": {
+      "titulo": "Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-08T19:04:05.456Z"
+    },
+    "f196a3f912": {
+      "titulo": "Pokémon: Wild Card Anime Film's 2nd Teaser Confirms Real World Setting, Summer 2027 Opening",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-08T19:04:05.896Z"
+    },
+    "84a795d571": {
+      "titulo": "「ポケモン：ワイルドカード」の舞台は現実世界、福岡でバトルする最新映像公開（動画あり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4MERYRVdkYmVITVFZTkUzMlNOdW9YOVR6TnYwUllDeDFOY0FOSHY3ZlA4UnFJdWotRFliMFFKOGpCU3phYWpOZkdhbEY?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-08T19:04:06.292Z"
     }
   },
   "dia": "2026-12-08",
-  "avisos": 1
+  "avisos": 4
 }
