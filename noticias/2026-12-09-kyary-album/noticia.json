@@ -1,0 +1,35 @@
+{
+  "titular": "Kyary Pamyu Pamyu anuncia «Harajuku no Mother», su primer álbum en cinco años",
+  "link": "https://realsound.jp/2026/12/post-2607868.html",
+  "formato": "carrusel",
+  "franja": "extra",
+  "tema": "jmusic",
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada-album.jpg",
+      "encuadre": "50% 30%",
+      "posicion": "abajo",
+      "sombra": 0.8,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo álbum",
+      "titulo": "**Kyary Pamyu Pamyu** lanza álbum tras cinco años",
+      "texto": "«Harajuku no Mother» llegará el 29 de enero."
+    },
+    {
+      "tipo": "historia",
+      "imagen": "kyary.jpg",
+      "encuadre": "50% 20%",
+      "texto": "**«CHAIR»**, el primer adelanto, ya está disponible en todo el mundo desde este **9 de diciembre**"
+    },
+    {
+      "tipo": "dato",
+      "antes": "El álbum reunirá",
+      "dato": "11",
+      "texto": "canciones, todas producidas por Yasutaka Nakata. El CD saldrá el 24 de febrero."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
