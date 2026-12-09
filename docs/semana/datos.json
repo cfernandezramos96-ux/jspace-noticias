@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T20:01:23.071Z",
+  "actualizado": "2026-12-09T23:32:03.970Z",
   "posts": [
     {
       "externo": true,
@@ -2565,13 +2565,18 @@
       "carpeta": "noticias/2026-12-09-shirobako-live",
       "titular": "Shirobako tendrá una película live action en la primavera de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-09T23:30:00.000Z",
+      "hora": "2026-12-09T23:30:55.093Z",
       "programado": "2026-12-09T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-09-shirobako-live/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dgvw4C8F0mm/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1902696094845854",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
