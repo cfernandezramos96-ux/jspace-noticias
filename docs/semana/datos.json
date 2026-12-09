@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T04:57:49.398Z",
+  "actualizado": "2026-12-09T13:13:58.720Z",
   "posts": [
     {
       "externo": true,
@@ -2526,6 +2526,18 @@
       "historia": false
     },
     {
+      "carpeta": "noticias/2026-12-09-godiego-first-take",
+      "titular": "Godiego vuelve a THE FIRST TAKE con «Monkey Magic» en vivo",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-09T17:30:00.000Z",
+      "programado": "2026-12-09T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-09-godiego-first-take/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-09-kyary-album",
       "titular": "Kyary Pamyu Pamyu anuncia «Harajuku no Mother», su primer álbum en cinco años",
       "franja": "extra",
@@ -2537,6 +2549,18 @@
       "programado": "2026-12-09T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-09-kyary-album/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-09-shirobako-live",
+      "titular": "Shirobako tendrá una película de acción real en la primavera de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-09T23:30:00.000Z",
+      "programado": "2026-12-09T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-09-shirobako-live/slide-01.jpg",
       "video": false
     },
     {
