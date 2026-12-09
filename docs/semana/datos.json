@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T04:55:52.880Z",
+  "actualizado": "2026-12-09T04:57:26.887Z",
   "posts": [
     {
       "externo": true,
@@ -2524,6 +2524,20 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-09-kyary-album",
+      "titular": "Kyary Pamyu Pamyu anuncia «Harajuku no Mother», su primer álbum en cinco años",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-09T20:00:00.000Z",
+      "programado": "2026-12-09T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-09-kyary-album/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
