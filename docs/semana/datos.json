@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T02:01:00.442Z",
+  "actualizado": "2026-12-09T04:55:52.880Z",
   "posts": [
     {
       "externo": true,
@@ -2487,21 +2487,6 @@
       "historia": false
     },
     {
-      "carpeta": "noticias/2026-12-08-jun-maeda",
-      "titular": "Muere Jun Maeda, creador de Clannad y Angel Beats!, a los 51 años",
-      "franja": "anime",
-      "estado": "aprobado",
-      "temas": [
-        "anime",
-        "jmusic"
-      ],
-      "hora": "2026-12-08T23:30:00.000Z",
-      "programado": "2026-12-08T23:30:00.000Z",
-      "colaboradores": [],
-      "portada": "noticias/2026-12-08-jun-maeda/slide-01.jpg",
-      "video": false
-    },
-    {
       "carpeta": "noticias/2026-12-08-pokemon-wild-card",
       "titular": "Pokémon: Wild Card llegará en el verano de 2027 y transcurrirá en el Japón real",
       "franja": "extra",
@@ -2516,6 +2501,26 @@
       "video": false,
       "ig": "https://www.instagram.com/p/DgtdNc6lyzO/",
       "fb": "https://www.facebook.com/100053164456324/posts/1901517408297056",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-08-jun-maeda",
+      "titular": "Muere Jun Maeda, creador de Clannad y Angel Beats!, a los 51 años",
+      "franja": "anime",
+      "estado": "publicado",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-09T04:55:14.493Z",
+      "programado": "2026-12-08T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-08-jun-maeda/slide-01.jpg",
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgtxMlvl-fm/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1901685224946941",
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
