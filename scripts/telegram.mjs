@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, renameSync, unlinkSync, statSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { esComando, atiende } from './kazuotv-cal.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = join(RAIZ, 'noticias', 'entrada');
@@ -178,6 +179,14 @@ for (const u of updates) {
     const id = sobreQue(m) || ultimoPreview();
     if (id) await decide(accion, id, quien, chat, m.message_id);
     else await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: 'No tengo ningún post pendiente para eso.' });
+    continue;
+  }
+  // calendario de ElKazuoTV (solo Kazuo, por privado): /semana, /hoy, /grabado 3, /calendario… (scripts/kazuotv-cal.mjs)
+  if (privado && chat === KAZUO && esComando(texto)) {
+    let r;
+    try { r = atiende(texto); } catch (e) { r = { text: `⚠️ No pude leer el calendario: ${String(e.message).slice(0, 120)}` }; }
+    await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, ...r });
+    movimiento = true;
     continue;
   }
   if (/^\/(start|ayuda|help)/.test(texto)) {
