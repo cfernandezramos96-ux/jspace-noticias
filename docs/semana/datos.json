@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T17:03:44.292Z",
+  "actualizado": "2026-12-09T17:31:15.113Z",
   "posts": [
     {
       "externo": true,
@@ -2529,13 +2529,18 @@
       "carpeta": "noticias/2026-12-09-godiego-first-take",
       "titular": "Godiego vuelve a THE FIRST TAKE con «Monkey Magic» en vivo",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-09T17:30:00.000Z",
+      "hora": "2026-12-09T17:30:46.428Z",
       "programado": "2026-12-09T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-09-godiego-first-take/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgvHq1XFw_G/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1902401434875320",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-09-kyary-album",
