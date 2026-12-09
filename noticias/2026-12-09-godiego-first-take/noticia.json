@@ -1,0 +1,28 @@
+{
+  "titular": "Godiego vuelve a THE FIRST TAKE con «Monkey Magic» en vivo",
+  "link": "https://www.thefirsttimes.jp/news/0000934550/",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada.jpg",
+      "encuadre": "50% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "etiqueta": "50 años de Godiego",
+      "titulo": "**Godiego** interpreta «Monkey Magic» en THE FIRST TAKE",
+      "texto": "La canción de «Saiyuki», con banda en vivo."
+    },
+    {
+      "tipo": "dato",
+      "antes": "Su anterior aparición, con «Galaxy Express 999», superó en cinco días los",
+      "dato": "5 millones",
+      "texto": "de reproducciones. Godiego celebra en 2026 sus 50 años desde el debut, en 1976."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

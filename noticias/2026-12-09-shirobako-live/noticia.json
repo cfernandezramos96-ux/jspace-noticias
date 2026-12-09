@@ -1,0 +1,32 @@
+{
+  "titular": "Shirobako tendrá una película de acción real en la primavera de 2027",
+  "link": "https://eiga.com/news/20261209/12",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "kv.png",
+      "encuadre": "50% 0%",
+      "posicion": "abajo",
+      "tema": "claro",
+      "sombra": 1,
+      "titulo": "**Shirobako** tendrá película de acción real en 2027",
+      "texto": "P.A. Works supervisará toda la producción."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "aoi.jpg"
+    },
+    {
+      "tipo": "dato",
+      "antes": "El guion será de",
+      "dato": "Yokote",
+      "texto": "Michiko Yokote, la guionista del anime original. Dirigirá Atsuhiro Yamada, de «AWAKE»."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
