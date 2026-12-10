@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T23:32:03.970Z",
+  "actualizado": "2026-12-10T13:13:39.615Z",
   "posts": [
     {
       "externo": true,
@@ -2577,6 +2577,33 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-10-yonezu-haru-ga-tomoru",
+      "titular": "Kenshi Yonezu dibuja a Maomao para «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-10T17:30:00.000Z",
+      "programado": "2026-12-10T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-10-yonezu-haru-ga-tomoru/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-10-jojo-15-aniversario",
+      "titular": "El anime de JoJo anuncia su proyecto del 15.º aniversario para 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-10T23:30:00.000Z",
+      "programado": "2026-12-10T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-10-jojo-15-aniversario/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
