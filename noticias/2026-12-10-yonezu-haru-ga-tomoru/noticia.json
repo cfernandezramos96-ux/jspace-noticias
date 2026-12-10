@@ -1,0 +1,36 @@
+{
+  "titular": "Kenshi Yonezu dibuja a Maomao para «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
+  "link": "https://www.thefirsttimes.jp/news/0000935652/",
+  "formato": "post",
+  "franja": "jmusic",
+  "temas": [
+    "jmusic",
+    "anime"
+  ],
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "jacket.jpg",
+      "encuadre": "50% 40%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**Kenshi Yonezu** dibuja a Maomao para su nuevo tema",
+      "texto": "«Haru ga Tomori» llegará el 14 de diciembre."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "poster.jpg"
+    },
+    {
+      "tipo": "dato",
+      "antes": "La película se estrenará en Japón el",
+      "dato": "11 dic",
+      "texto": "«Haru ga Tomori» es su tema, escrito e interpretado por Yonezu. La portada la ilustró él mismo."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

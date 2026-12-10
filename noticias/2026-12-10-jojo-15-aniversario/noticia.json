@@ -1,0 +1,33 @@
+{
+  "titular": "El anime de JoJo anuncia su proyecto del 15.º aniversario para 2027",
+  "link": "https://animecorner.me/jojos-bizarre-adventure-anime-announces-15th-anniversary-project-for-2027-reveals-trailer-and-logo/",
+  "formato": "post",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada.jpg",
+      "encuadre": "50% 0%",
+      "posicion": "abajo",
+      "tema": "claro",
+      "sombra": 1,
+      "etiqueta": "Aniversario · 2027",
+      "titulo": "El anime de **JoJo** celebrará sus 15 años en 2027",
+      "texto": "Ya hay logo, teaser y web oficial del proyecto."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "yt-maxresdefault.jpg"
+    },
+    {
+      "tipo": "dato",
+      "antes": "El anime de david production se estrenó en",
+      "dato": "2012",
+      "texto": "El 5 de octubre de 2012. En 2027 también se cumplirán 40 años del manga de Hirohiko Araki."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
