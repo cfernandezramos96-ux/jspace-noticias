@@ -1,7 +1,5 @@
 {
   "vistos": {
-    "7c8eadedcd": "2026-12-03T07:06:04.304Z",
-    "4fb5d73be2": "2026-12-03T07:06:04.304Z",
     "69d018605e": "2026-12-04T17:26:57.136Z",
     "dad84b794a": "2026-12-04T17:26:57.136Z",
     "96a7aec811": "2026-12-05T11:10:53.408Z",
@@ -19,15 +17,11 @@
     "f196a3f912": "2026-12-08T19:04:05.455Z",
     "e5e4adbf28": "2026-12-08T19:04:05.455Z",
     "84a795d571": "2026-12-08T19:04:05.455Z",
-    "f7b230fcc3": "2026-12-09T05:03:33.297Z"
+    "f7b230fcc3": "2026-12-09T05:03:33.297Z",
+    "7bae454a5f": "2026-12-10T10:49:56.548Z",
+    "dc1d59bebd": "2026-12-10T10:49:56.548Z"
   },
   "pendientes": {
-    "b02cfc1639": {
-      "titulo": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
-      "fuente": "Anime News Network",
-      "fecha": "2026-12-08T05:26:21.207Z"
-    },
     "b44517d172": {
       "titulo": "Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys",
       "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
@@ -51,8 +45,20 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfOXdzWkQwZFJEUE5sVjRrNFlNZmVSRHpXYXdjd2YtWmNkX2VrbmtSTmNwMmlvb3hlZ1A0Z1dHV05oVElzZ2NTRU5pNmk?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-09T05:03:33.298Z"
+    },
+    "7bae454a5f": {
+      "titulo": "Kenshi Yonezu Personally Draws Maomao for His The Apothecary Diaries Movie Theme Song",
+      "link": "https://animecorner.me/kenshi-yonezu-personally-draws-maomao-for-his-the-apothecary-diaries-movie-theme-song/",
+      "fuente": "Anime Corner",
+      "fecha": "2026-12-10T10:49:56.549Z"
+    },
+    "dc1d59bebd": {
+      "titulo": "米津玄師が猫猫を描いた！劇場版「薬屋のひとりごと」主題歌「春が灯り」ジャケット公開 本日からTikTokでショート版先行配信 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHM2MwSzZ5cElRMkF1aHI2YTNJU0trbVI2VGNfbGE0a25mdG5hb05HQTE3XzJYdjFJb3E5QVkwT2duZEZ5b0dKZHltWkE?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-10T10:49:57.151Z"
     }
   },
-  "dia": "2026-12-09",
-  "avisos": 1
+  "dia": "2026-12-10",
+  "avisos": 2
 }
