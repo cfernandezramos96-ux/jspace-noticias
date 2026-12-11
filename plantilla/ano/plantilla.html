@@ -49,7 +49,7 @@ body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var
 .fila{display:flex;gap:44px;align-items:flex-start;width:100%}
 .col{display:flex;flex-direction:column;align-items:flex-start;gap:20px;flex:1;min-width:0}
 .pie{position:absolute;left:72px;bottom:48px;display:flex;gap:16px;z-index:10}
-.pie .t{font-size:18px;letter-spacing:.1em;padding:.3em .7em}
+.pie .t{font-size:20px;letter-spacing:.1em;padding:.3em .7em}
 .t .hl{color:var(--rojo)}
 .t.p .hl,.t.ne .hl{color:var(--papel)}
 /* REGLA: la cinta y la grapa nunca tapan texto: todo texto del flujo va por encima */
@@ -63,6 +63,11 @@ body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var
 .centro .fila{justify-content:center}
 .num{position:absolute;left:350px;top:80px;font-size:20px;letter-spacing:.1em}
 .video{position:absolute;inset:0;overflow:hidden}
+
+/* fondo: cuadrícula de cuaderno celeste + grano de fotocopia (Kazuo eligió la C, 11 dic 2026; apagada: falta el OK del grupo) */
+.pieza[class*="fondo-"]::before{content:"";position:absolute;inset:0;pointer-events:none}
+.pieza[class*="fondo-"]::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3C/svg%3E");opacity:.1;mix-blend-mode:screen;z-index:30}
+.pieza.fondo-c::before{background:linear-gradient(rgba(110,198,240,.16) 2px,transparent 2px) 0 0/54px 54px,linear-gradient(90deg,rgba(110,198,240,.16) 1.5px,transparent 1.5px) 0 0/54px 54px;-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
 </style>
 </head>
 <body>
@@ -104,7 +109,7 @@ const pie = () => h('div', 'pie', '<span class="t">@anofanclub.latam</span><span
 const par = (x) => Array.isArray(x) ? x : [x, x]; // [es, pt]; un solo texto sirve para los dos (nombres propios)
 // REGLA (Kazuo, 11 dic 2026): todo texto pequeño (etiquetas, párrafos, listas, notas) va en pareja ES | PT LADO A
 // LADO, nunca uno debajo del otro. Los titulares grandes (Anton) sí van uno debajo del otro.
-const etiquetas = (x) => { if (!x) return null; const f = fila(T(par(x)[0], 'ce u', 22), T(par(x)[1], 'p u br', 22)); f.style.gap = '18px'; return f; };
+const etiquetas = (x) => { if (!x) return null; const f = fila(T(par(x)[0], 'ce u', 24), T(par(x)[1], 'p u br', 24)); f.style.gap = '18px'; return f; };
 function DUO(a, b, tam, opt = {}) {
   const ancho = opt.ancho || 936, c = Math.floor((ancho - 24) / 2);
   const e = h('div', `duo${opt.espejo ? ' espejo' : ''}`, '', `width:${ancho}px;margin-left:${opt.off || 0}px`);
@@ -129,7 +134,7 @@ const TIPOS = {
     if (!f) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 160, { min: 80, rojo: !d.fecha }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 64, { off: 38 }));
-    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 23));
+    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 26));
     capa.append(fl, pie());
   },
   // portada de carrusel
@@ -141,7 +146,7 @@ const TIPOS = {
     fl.append(d.imagen ? fila(lado, FOTO(d, 500, 480, base)) : lado);
     if (!d.imagen) fl.classList.add('centro');
     fl.append(P(par(d.titulo)[0], '', 100, { min: 60, rojo: true }), P(par(d.titulo)[1], 'p br', 100, { min: 60, off: 28 }));
-    if (d.mini) fl.append(DUO(par(d.mini)[0], par(d.mini)[1], 24));
+    if (d.mini) fl.append(DUO(par(d.mini)[0], par(d.mini)[1], 26));
     fl.append(fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)));
     capa.append(fl, pie());
   },
@@ -156,7 +161,7 @@ const TIPOS = {
     if (!f) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 130, { min: 70, rojo: true }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 56, { off: 38 }));
-    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 23, { cls: '' }));
+    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 26, { cls: '' }));
     capa.append(fl, pie());
   },
   // la imagen oficial ENTERA (portada del álbum, afiche o anuncio): sin recortar, centrada, con su pie ES | PT.
@@ -170,7 +175,7 @@ const TIPOS = {
     const k = Math.min(maxW / d._ancho, maxH / d._alto);
     fl.append(FOTO({ ...d, encuadre: 'center' }, Math.round(d._ancho * k), Math.round(d._alto * k), base));
     if (d.titulo) fl.append(P(d.titulo, '', 90, { min: 50 }));
-    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 22, { cls: '' }));
+    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 25, { cls: '' }));
     capa.append(fl, pie());
   },
   // cierre: pregunta o llamado + lista para guardar, comentar y seguir
@@ -184,7 +189,7 @@ const TIPOS = {
     pt.forEach((x, j) => fl.append(P(x, `p ac${j ? '' : ' br'}`, 88, { off: j ? 38 : 0 })));
     const lista = d.lista || [['guarda este post', 'salve este post'], ['comenta qué opinas', 'comente o que achou'], ['síguenos: @anofanclub.latam', 'siga a gente: @anofanclub.latam']];
     const l = h('div', 'col', '', 'gap:14px;margin-top:18px');
-    lista.forEach(([a, b], j) => l.append(DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 22, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0, espejo: true })));
+    lista.forEach(([a, b], j) => l.append(DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 24, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0, espejo: true })));
     fl.append(l);
     capa.append(fl, pie());
   },
@@ -225,6 +230,7 @@ window.arma = async (n, base) => {
   slides.forEach((d, i) => {
     const [sec, capa] = pieza(`slide-${String(i + 1).padStart(2, '0')}`, 'post');
     sec.dataset.limite = 1350 - 110; // el pie
+    if (n.fondo) sec.classList.add('fondo-' + n.fondo); // la cuadrícula ("fondo": "c") queda apagada hasta que el grupo la apruebe (Kazuo, 11 dic 2026)
     (TIPOS[d.tipo] || TIPOS.dato)(d, base, capa, i, slides.length);
   });
   if (n.reel) REEL(n.reel, base);
@@ -236,11 +242,33 @@ window.arma = async (n, base) => {
     while (e.offsetWidth > max && t > min) { t -= 2; e.style.fontSize = t + 'px'; }
     if (e.offsetWidth > max) { e.style.whiteSpace = 'normal'; e.style.width = max + 'px'; e.style.lineHeight = e.classList.contains('w') ? '1.02' : '1.35'; }
   }
-  // 1b. sin imagen al lado: el bloque también se centra en vertical entre su tope y el pie (no queda hueco abajo)
-  for (const fl of document.querySelectorAll('.post .flujo.centro')) {
-    if (fl.querySelector('[data-foto]')) continue;
-    const top = parseFloat(fl.style.top), libre = 1240 - top - fl.offsetHeight;
-    if (libre > 40) fl.style.top = Math.round(top + libre / 2) + 'px';
+  // 1b. EQUILIBRIO (Kazuo, 11 dic 2026: «a veces dejamos mucho espacio o muy poco»). Zona útil: del tope del bloque
+  // al pie (1240). Si sobra espacio: (a) la foto crece hasta llenarlo, sin pasar el ancho libre de su fila ni ×1,5;
+  // (b) los huecos entre bloques se abren un poco (máx. +14 px); (c) lo que quede se reparte arriba y abajo por igual.
+  const FONDO = 1240;
+  for (const fl of document.querySelectorAll('.post .flujo')) {
+    const top = parseFloat(fl.style.top), libre = () => FONDO - top - fl.offsetHeight;
+    const f = fl.querySelector('[data-foto]');
+    if (f && libre() > 50) {
+      const fil = f.parentElement, otra = fil.classList.contains('fila') ? [...fil.children].find((x) => x !== f) : null;
+      const sobraAncho = () => otra ? otra.offsetWidth - Math.max(0, ...[...otra.children].map((x) => x.offsetWidth)) : 936 - f.offsetWidth;
+      const w0 = parseFloat(f.style.width), h0 = parseFloat(f.style.height);
+      let k = 1;
+      while (k < 1.5) {
+        const n = k + 0.02;
+        f.style.width = Math.round(w0 * n) + 'px'; f.style.height = Math.round(h0 * n) + 'px';
+        if (libre() < 40 || sobraAncho() < 0) { f.style.width = Math.round(w0 * k) + 'px'; f.style.height = Math.round(h0 * k) + 'px'; break; }
+        k = n;
+      }
+    }
+    // si no cabe, la foto se achica primero (hasta ×0,7) antes de avisar que algo se sale
+    if (f && libre() < 0) {
+      const w0 = parseFloat(f.style.width), h0 = parseFloat(f.style.height);
+      for (let k = 0.98; k >= 0.7 && libre() < 0; k -= 0.02) { f.style.width = Math.round(w0 * k) + 'px'; f.style.height = Math.round(h0 * k) + 'px'; }
+    }
+    const hijos = fl.children.length;
+    if (libre() > 40 && hijos > 1) fl.style.gap = (parseFloat(getComputedStyle(fl).gap) + Math.min(14, Math.floor((libre() - 40) / (hijos - 1)))) + 'px';
+    if (libre() > 30) fl.style.top = Math.round(top + libre() / 2) + 'px';
   }
   // 2. bordes de papel rasgado
   const recorta = (el, amp) => {
@@ -265,7 +293,7 @@ window.arma = async (n, base) => {
     if (tx) { const r = tx.getBoundingClientRect(); capa.append(h('div', 'grapa', '', `left:${Math.min(r.right - o.left - 120, 900)}px;top:${r.top - o.top - 10}px`)); }
     const ro = sec.querySelector('[data-rojo]');
     if (ro) { const r = ro.getBoundingClientRect(); sec.insertAdjacentHTML('beforeend', `<svg class="rojo" style="left:${r.left - o.left + 18}px;top:${r.bottom - o.top - 14}px;width:${Math.min(r.width * .7, 560)}px;height:30px"><use href="#sub"/></svg>`); }
-    sec.querySelectorAll('.duo').forEach((e) => { if (e.offsetHeight > 280) AVISOS.push(`${sec.id}: el texto «${e.textContent.trim().slice(0, 40)}» es demasiado largo para ir en dos columnas (máx. ~140 caracteres por idioma)`); });
+    sec.querySelectorAll('.duo').forEach((e) => { if (e.offsetHeight > 300) AVISOS.push(`${sec.id}: el texto «${e.textContent.trim().slice(0, 40)}» es demasiado largo para ir en dos columnas (máx. ~140 caracteres por idioma)`); });
     const lim = +sec.dataset.limite;
     for (const e of sec.querySelectorAll('.flujo > *, .flujo .w, .flujo .t')) {
       const r = e.getBoundingClientRect();
