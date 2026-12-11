@@ -240,6 +240,106 @@
    "descripcion": "en un set con buzo celeste, sujeto a la izquierda",
    "encuadre": "28% 40%",
    "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-vestido-blanco.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1200x1799",
+   "orientacion": "vertical",
+   "descripcion": "foto de artista, vestido blanco con flor, fondo azul, cuerpo entero",
+   "encuadre": "50% 15%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "descargas-retrato-rosa.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1200x1500",
+   "orientacion": "vertical",
+   "descripcion": "retrato con la mano en la cara, blusa rosa, fondo gris",
+   "encuadre": "50% 30%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "descargas-live-rojo-vertical.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1080x1440",
+   "orientacion": "vertical",
+   "descripcion": "en vivo en festival, saltando con micrófono, luz roja",
+   "encuadre": "45% 15%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "descargas-live-guitarra-vertical.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1170x1560",
+   "orientacion": "vertical",
+   "descripcion": "en vivo con guitarra, perfil, luz roja (la foto corta la coronilla: no para portada a sangre)",
+   "encuadre": "55% 10%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-radio-fresa.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1108x1477",
+   "orientacion": "vertical",
+   "descripcion": "en el estudio de radio, buzo rosa con fresa, cuerpo entero",
+   "encuadre": "70% 20%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "descargas-radio-ann.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1785x1190",
+   "orientacion": "horizontal",
+   "descripcion": "en la cabina de «All Night Nippon», con audífonos",
+   "encuadre": "45% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-cantando-oscuro.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1951x1179",
+   "orientacion": "horizontal",
+   "descripcion": "cantando con micrófono, fondo oscuro",
+   "encuadre": "50% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-neon.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "2048x1162",
+   "orientacion": "horizontal",
+   "descripcion": "visual con luces de neón, cara a la izquierda",
+   "encuadre": "20% 50%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-picaresque.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "2400x2400",
+   "orientacion": "cuadrada",
+   "descripcion": "visual de «Picaresque Hero», primer plano mitad collage",
+   "encuadre": "50% 50%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "descargas-maximum-the-hormone.jpg",
+   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
+   "año": null,
+   "tamaño": "1080x1034",
+   "orientacion": "cuadrada",
+   "descripcion": "foto de gira con Maximum the Hormone (grupo, ano al centro)",
+   "encuadre": "50% 40%",
+   "portada_sangre": false
   }
  ]
 }
