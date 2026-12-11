@@ -20,6 +20,7 @@ sección, y haz commit junto con la corrección. Si ya estaba, refuérzala con �
 - **Logo de JSpace arriba** en la portada cuando la foto lo permite (Don, Nanase Aikawa).
 - **Sé propositivo con el diseño**: varía la disposición según las imágenes, como en Otoboke Beaver (Kazuo, 3 nov).
 
+- **Composición equilibrada, ni mucho ni poco espacio** (Kazuo, 11 dic 2026; la misma regla del fanclub): la plantilla ya lo hace sola. Si sobra espacio, la tarjeta de foto crece (tope ×1,5) o el texto y la cifra crecen un poco, y lo que quede se reparte arriba y abajo; si falta, la foto se achica hasta ×0,7. `render.mjs` falla con aviso (sale 3) si un texto pisa una foto en tarjeta o una burbuja, se sale por un lado, baja del pie o queda por debajo de 26 px. Si salta, acorta el texto o cambia la imagen; nunca lo saltes.
 - **Texto de portada siempre legible sobre la foto**: si el texto cae sobre una zona clara, acorta el título (máx. 3 renglones), usa sombra 1 y revisa el subtítulo y «Desliza» (Kazuo, Chainsaw Man, 4 nov 2026).
 
 ## Textos

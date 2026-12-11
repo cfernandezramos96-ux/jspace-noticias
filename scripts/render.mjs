@@ -24,7 +24,7 @@ const chrome = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Applica
   'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe'].filter(Boolean).find((p) => existsSync(p));
 const nav = await chromium.launch({ executablePath: chrome, args: ['--force-color-profile=srgb', '--font-render-hinting=none', '--hide-scrollbars'] });
 const base = pathToFileURL(carpeta).href + '/';
-const salidas = [];
+const salidas = [], avisos = [];
 for (let i = 0; i < slides.length; i++) {
   // una página por slide: los initScript se acumulan si se reutiliza
   const pag = await nav.newPage({ viewport: { width: 1080, height: ALTO } });
@@ -35,6 +35,9 @@ for (let i = 0; i < slides.length; i++) {
   // imágenes que no cargaron = error (mejor parar que publicar un hueco negro)
   const rotas = await pag.evaluate(() => [...document.images].filter((im) => !im.naturalWidth).map((im) => im.getAttribute('src')));
   if (rotas.length) { console.error(`slide ${i + 1}: no cargó ${rotas.join(', ')}`); process.exit(2); }
+  // chequeos de la plantilla (texto que pisa una foto, se sale, baja del pie o queda ilegible): se juntan y, después de
+  // dibujar la hoja (para poder verla), el render falla con la lista (Kazuo, 11 dic 2026)
+  for (const a of await pag.evaluate(() => window.AVISOS || [])) avisos.push(`slide ${i + 1}: ${a}`);
   const out = join(carpeta, `slide-${String(i + 1).padStart(2, '0')}.jpg`);
   await pag.screenshot({ path: out, type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: ALTO } });
   salidas.push(out);
@@ -53,3 +56,4 @@ await hoja.waitForLoadState('load');
 await hoja.screenshot({ path: join(carpeta, 'hoja.png'), fullPage: true });
 await nav.close();
 console.log(JSON.stringify({ carpeta, slides: salidas.length, alto: ALTO, hoja: join(carpeta, 'hoja.png') }));
+if (avisos.length) { console.error('⚠️ La composición no pasa (acorta el texto o cambia la imagen y vuelve a renderizar):\n' + avisos.join('\n')); process.exit(3); }

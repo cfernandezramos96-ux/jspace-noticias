@@ -66,7 +66,7 @@
     const claro = Q.classList.contains('claro'), hk = Math.round(alto * 0.655);
     const fila = el('div', 'abs', { left: '0', top: top + 'px', width: W + 'px', height: alto + 'px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: Math.round(alto * 0.38) + 'px' });
     const k = document.createElement('img'); k.src = `marca/kazuo-logo-${claro ? 'negro' : 'blanco'}.svg`; Object.assign(k.style, { height: hk + 'px', width: Math.round(hk * 216.3 / 32.15) + 'px' });
-    const x = document.createElement('div'); x.className = 'black'; x.textContent = '×'; Object.assign(x.style, { fontSize: Math.round(alto * 0.69) + 'px', lineHeight: '1', color: claro ? 'var(--negro)' : 'var(--blanco)', marginTop: '-4px' });
+    const x = document.createElement('div'); x.className = 'black'; x.textContent = '×'; x.dataset.chico = 1; Object.assign(x.style, { fontSize: Math.round(alto * 0.69) + 'px', lineHeight: '1', color: claro ? 'var(--negro)' : 'var(--blanco)', marginTop: '-4px' });
     const j = document.createElement('img'); j.src = LOGO; Object.assign(j.style, { height: alto + 'px', width: Math.round(alto * LOGO_R) + 'px' });
     fila.append(k, x, j);
     return fila;
@@ -103,6 +103,36 @@
     let y = top != null ? top : bottom - alto(bl);
     for (const [b, gap] of bl) { y += gap; b.style.top = y + 'px'; y += b.offsetHeight; }
     return y;
+  }
+  // EQUILIBRIO (Kazuo, 11 dic 2026; la misma regla de la plantilla del fanclub: «a veces dejamos mucho espacio o muy
+  // poco»). bl = [[elemento, hueco], …] apilado entre top y fondo. Si sobra espacio: (a) la foto (data-prop) crece hasta
+  // llenarlo, sin pasar 900 de ancho, su data-maxh ni ×1,5; sin foto, el texto con data-crece (tamaño máximo) crece de
+  // a 2 px; (b) los huecos se abren un poco (máx. +14 px); (c) lo que quede se reparte arriba y abajo por igual. Si no
+  // cabe, la foto se achica primero (hasta ×0,7) antes de que salte el aviso de que algo se sale.
+  function equilibra(bl, top, fondo) {
+    const libre = () => fondo - top - alto(bl);
+    const f = bl.map(([b]) => b).find((b) => b.dataset.prop);
+    if (f) {
+      const w0 = parseFloat(f.style.width), h0 = parseFloat(f.style.height), maxH = +f.dataset.maxh || 9999;
+      const tam = (k) => { f.style.width = Math.round(w0 * k) + 'px'; f.style.height = Math.round(h0 * k) + 'px'; };
+      if (libre() > 50) for (let k = 1; k < 1.5;) { const n = k + 0.02; tam(n); if (libre() < 40 || w0 * n > 900 || h0 * n > maxH) { tam(k); break; } k = n; }
+      if (libre() < 0) for (let k = 0.98; k >= 0.7 && libre() < 0; k -= 0.02) tam(k);
+      f.style.left = Math.round(540 - parseFloat(f.style.width) / 2) + 'px';
+    } else {
+      const tx = bl.map(([b]) => b).filter((b) => b.dataset.crece);
+      for (let otra = true; otra && libre() > 160;) {
+        otra = false;
+        for (const e of tx) {
+          const fs = parseFloat(e.style.fontSize); if (fs >= +e.dataset.crece) continue;
+          e.style.fontSize = (fs + 2) + 'px';
+          if (e.scrollWidth > e.clientWidth + 1 || libre() < 120) { e.style.fontSize = fs + 'px'; e.dataset.crece = fs; } else otra = true;
+        }
+      }
+      tx.forEach(juntaRojo);
+    }
+    const n = bl.length, extra = libre() > 40 && n > 1 ? Math.min(14, Math.floor((libre() - 40) / (n - 1))) : 0;
+    bl.forEach((p, i) => { if (i) p[1] += extra; });
+    return apila(bl, { top: top + Math.max(0, Math.round(libre() / 2)) });
   }
   const esperaImgs = () => Promise.all([...Q.querySelectorAll('img')].map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })));
 
@@ -164,7 +194,7 @@
     const T = el('div', 'abs black centro', { lineHeight: '1.0' }, rico(S.titulo)); encaja(T, S.tamano || 86, 260, 52); bl.push([T, 8]);
     if (S.subtitulo) { const e = el('div', 'abs black centro', { lineHeight: '1.15', opacity: '.92' }); e.innerHTML = rico(S.subtitulo); encaja(e, 36, 90, 26); bl.push([e, 14]); }
     // «Autor de **Bleach**, **Burn the Witch** y **Klub**»: máximo 3 obras en texto (Kazuo, 25 nov 2026)
-    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.25', opacity: '.95' }); e.innerHTML = rico(S.texto); encaja(e, 32, 84, 24); bl.push([e, 12]); }
+    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.25', opacity: '.95' }); e.innerHTML = rico(S.texto); encaja(e, 32, 84, 26); bl.push([e, 12]); }
     const arribaTexto = H - 56 - alto(bl);
     apila(bl, { bottom: H - 56 });
     if (fotoApaisada) fotoApaisada.style.top = (S.arriba != null ? S.arriba : Math.max(0, Math.round((arribaTexto + 40 - Number(fotoApaisada.dataset.h)) / 2))) + 'px';
@@ -178,7 +208,7 @@
       ANG.forEach((a, k) => {
         const r = a * Math.PI / 180;
         const x = Math.max(d / 2 + 24, Math.min(W - d / 2 - 24, hx + R * Math.cos(r))), y = Math.max(d / 2 + 24, Math.min(arribaTexto - d / 2 - 10, hy - R * Math.sin(r)));
-        const c = el('div', 'abs', { left: (x - d / 2) + 'px', top: (y - d / 2) + 'px', width: d + 'px', height: d + 'px', borderRadius: '50%', overflow: 'hidden', border: '7px solid #fff', boxShadow: '0 0 0 5px var(--rojo), 0 24px 50px -16px rgba(0,0,0,.85)', background: '#111' });
+        const c = el('div', 'abs burbuja', { left: (x - d / 2) + 'px', top: (y - d / 2) + 'px', width: d + 'px', height: d + 'px', borderRadius: '50%', overflow: 'hidden', border: '7px solid #fff', boxShadow: '0 0 0 5px var(--rojo), 0 24px 50px -16px rgba(0,0,0,.85)', background: '#111' }); c.dataset.foto = 1;
         const im2 = document.createElement('img'); im2.src = src(obras[k].imagen); Object.assign(im2.style, { width: '100%', height: '100%', objectFit: 'cover', objectPosition: obras[k].encuadre || '50% 30%' }); c.appendChild(im2);
       });
     }
@@ -203,7 +233,7 @@
       bl.push([fila, 0]);
     }
     const T = el('div', 'abs black centro', { lineHeight: '1.08' }, rico(S.texto)); encaja(T, S.tamano || 54, 330, 34); bl.push([T, bl.length ? 34 : 0]);
-    if (S.nota) { const e = el('div', 'abs medium centro', { fontSize: '26px', opacity: '.85' }, '· ' + rico(S.nota) + ' ·'); bl.push([e, 16]); }
+    if (S.nota) { const e = el('div', 'abs medium centro', { fontSize: '26px', opacity: '.85' }, '· ' + rico(S.nota) + ' ·'); e.dataset.chico = 1; bl.push([e, 16]); }
     apila(bl, { bottom: H - 150 });
     logo(44, H - 44 - 60);
   } else if (tipo === 'semanal') {
@@ -223,7 +253,7 @@
     rayos();
     const imgs = (S.imagenes || []).slice(0, 8), cols = 2, filas = Math.ceil(imgs.length / cols), gap = 14;
     const top = 150, alto = H - top - 190, w = (900 - gap) / 2, h = (alto - gap * (filas - 1)) / filas;
-    imgs.forEach((f, i) => { const c = el('div', 'foto', { left: (90 + (i % cols) * (w + gap)) + 'px', top: (top + Math.floor(i / cols) * (h + gap)) + 'px', width: w + 'px', height: h + 'px', borderRadius: '14px' });
+    imgs.forEach((f, i) => { const sola = i === imgs.length - 1 && i % cols === 0; const c = el('div', 'foto', { left: (sola ? 540 - w / 2 : 90 + (i % cols) * (w + gap)) + 'px', top: (top + Math.floor(i / cols) * (h + gap)) + 'px', width: w + 'px', height: h + 'px', borderRadius: '14px' });
       const im = document.createElement('img'); im.src = src(f); c.appendChild(im); });
     cabecera();
     el('div', 'abs black centro', { top: (H - 150) + 'px', fontSize: '40px' }, rico(S.texto || '¿Cuál fue tu **favorita**?'));
@@ -239,41 +269,32 @@
     if (S.tema === 'claro') Q.classList.add('claro'); else rayos();
     cabecera();
     const bl = [];
-    let arriba = 160;
-    if (S.imagen && S.imagen_arriba) {
-      const prop = S.proporcion || 4 / 3; let h = S.alto_imagen || 600; const w = Math.min(900, Math.round(h * prop)); h = Math.round(w / prop);
-      const c = el('div', 'foto tarjeta', { left: (540 - w / 2) + 'px', top: '150px', width: w + 'px', height: h + 'px' });
-      const im = document.createElement('img'); im.src = src(S.imagen); im.style.objectPosition = S.encuadre || '50% 40%'; c.appendChild(im);
-      arriba = 150 + h + 44;
+    // la tarjeta va dentro del bloque (arriba o debajo del texto) y equilibra() decide su tamaño final
+    let card = null;
+    if (S.imagen) {
+      const prop = S.proporcion || 4 / 3; let h = S.imagen_arriba ? (S.alto_imagen || 600) : 500; const w = Math.min(900, Math.round(h * prop)); h = Math.round(w / prop);
+      card = el('div', 'foto tarjeta', { left: (540 - w / 2) + 'px', width: w + 'px', height: h + 'px' });
+      card.dataset.prop = prop; card.dataset.foto = 1; card.dataset.maxh = S.imagen_arriba ? Math.round((S.alto_imagen || 600) * 1.25) : 700;
+      const im = document.createElement('img'); im.src = src(S.imagen); im.style.objectPosition = S.encuadre || '50% 40%'; card.appendChild(im);
+      if (S.imagen_arriba) bl.push([card, 0]);
     }
-    const T = el('div', 'abs black centro', { lineHeight: '1.0' }, rico(S.titulo)); encaja(T, S.tamano || 84, 280, 48); bl.push([T, 0]);
+    const T = el('div', 'abs black centro', { lineHeight: '1.0' }, rico(S.titulo)); encaja(T, S.tamano || 84, 280, 48); bl.push([T, bl.length ? 44 : 0]);
     bl.push([el('div', 'sep'), 18]);
-    if (S.subtitulo) { const e = el('div', 'abs black centro', { lineHeight: '1.08' }); e.innerHTML = rico(S.subtitulo); encaja(e, 46, 200, 30); bl.push([e, 22]); }
-    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.3' }); e.innerHTML = rico(S.texto); encaja(e, S.imagen ? 36 : 44, S.imagen ? 270 : 640, 28); bl.push([e, 22]); }
-    const y = apila(bl, { top: arriba });
-    if (S.imagen_arriba) {
-      // el texto queda centrado en el espacio que deja la tarjeta
-      const d = Math.max(0, (H - 90 - y) / 2);
-      bl.forEach(([b]) => (b.style.top = (parseFloat(b.style.top) + d) + 'px'));
-    } else if (S.imagen) {
-      const top = y + 36; let h = Math.min(700, H - 110 - top); const w = Math.min(900, Math.round(h * (S.proporcion || 4 / 3))); if (S.proporcion) h = Math.min(h, Math.round(w / S.proporcion));
-      const c = el('div', 'foto tarjeta', { left: (540 - w / 2) + 'px', top: top + 'px', width: w + 'px', height: h + 'px' });
-      const im = document.createElement('img'); im.src = src(S.imagen); im.style.objectPosition = S.encuadre || '50% 40%'; c.appendChild(im);
-    } else {
-      // sin imagen: el bloque va centrado en vertical
-      const d = Math.max(0, (H - (y - 160)) / 2 - 160 - 20);
-      bl.forEach(([b]) => (b.style.top = (parseFloat(b.style.top) + d) + 'px'));
-    }
+    if (S.subtitulo) { const e = el('div', 'abs black centro', { lineHeight: '1.08' }); e.innerHTML = rico(S.subtitulo); encaja(e, 46, 200, 30); if (!S.imagen) e.dataset.crece = 56; bl.push([e, 22]); }
+    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.3' }); e.innerHTML = rico(S.texto); encaja(e, S.imagen ? 36 : 44, S.imagen ? 270 : 640, 28); if (!S.imagen) e.dataset.crece = 56; bl.push([e, 22]); }
+    if (card && !S.imagen_arriba) bl.push([card, 36]);
+    // entre la cabecera (termina en 108) y el pie (empieza en ~1270)
+    equilibra(bl, 150, H - 110);
     pie(S.tema === 'claro');
   } else if (tipo === 'dato') {
     // una cifra o palabra gigante en rojo + texto (mesa 2, solo texto)
     rayos(); cabecera();
     const bl = [];
-    if (S.antes) { const e = el('div', 'abs black centro', { lineHeight: '1.05' }); e.innerHTML = rico(S.antes); encaja(e, 48, 160, 30); bl.push([e, 0]); }
-    const G = el('div', 'abs black centro r', { lineHeight: '0.95', whiteSpace: 'nowrap' }, rico(S.dato)); encaja(G, S.tamano || 240, 320, 90); bl.push([G, bl.length ? 18 : 0]);
+    if (S.antes) { const e = el('div', 'abs black centro', { lineHeight: '1.05' }); e.innerHTML = rico(S.antes); encaja(e, 48, 160, 30); e.dataset.crece = 56; bl.push([e, 0]); }
+    const G = el('div', 'abs black centro r', { lineHeight: '0.95', whiteSpace: 'nowrap' }, rico(S.dato)); encaja(G, S.tamano || 240, 320, 90); G.dataset.crece = Math.round((S.tamano || 240) * 1.25); bl.push([G, bl.length ? 18 : 0]);
     bl.push([el('div', 'sep'), 24]);
-    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.3' }); e.innerHTML = rico(S.texto); encaja(e, 42, 380, 28); bl.push([e, 24]); }
-    apila(bl, { top: Math.round((H - alto(bl)) / 2) + 10 });
+    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.3' }); e.innerHTML = rico(S.texto); encaja(e, 42, 380, 28); e.dataset.crece = 50; bl.push([e, 24]); }
+    equilibra(bl, 130, H - 110);
     pie(false);
   } else if (tipo === 'video') {
     // marco del «tráiler en tarjeta»: key visual oscurecido, titular y un hueco 16:9 (x68 y568 944×530) donde
@@ -284,15 +305,15 @@
     const bl = [[logo(64), 0]];
     if (S.etiqueta) bl.push([el('div', 'abs black centro', { fontSize: '30px', letterSpacing: '.06em', color: 'var(--rojo)' }, rico(S.etiqueta)), 16]);
     const T = el('div', 'abs black centro', { lineHeight: '1.0' }, rico(S.titulo)); encaja(T, S.tamano || 84, 250, 48); bl.push([T, 14]);
-    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.25' }); e.innerHTML = rico(S.texto); encaja(e, 32, 90, 24); bl.push([e, 14]); }
+    if (S.texto) { const e = el('div', 'abs medium centro', { lineHeight: '1.25' }); e.innerHTML = rico(S.texto); encaja(e, 32, 90, 26); bl.push([e, 14]); }
     apila(bl, { top: 40 });
     if (S.vertical) {
       // clip vertical (9:16): tarjeta 760×960 (x160 y290); video.mjs lo recorta a ese hueco
       el('div', 'abs tarjeta', { left: '152px', top: '282px', width: '760px', height: '960px', boxSizing: 'content-box' });
-      if (S.creditos) el('div', 'abs medium centro', { top: '1276px', fontSize: '22px', opacity: '.7' }, rico(S.creditos));
+      if (S.creditos) el('div', 'abs medium centro', { top: '1276px', fontSize: '22px', opacity: '.7' }, rico(S.creditos)).dataset.chico = 1;
     } else {
     el('div', 'abs tarjeta', { left: '60px', top: '560px', width: '944px', height: '530px', boxSizing: 'content-box' });
-    if (S.creditos) el('div', 'abs medium centro', { top: '1124px', fontSize: '22px', opacity: '.7' }, rico(S.creditos));
+    if (S.creditos) el('div', 'abs medium centro', { top: '1124px', fontSize: '22px', opacity: '.7' }, rico(S.creditos)).dataset.chico = 1;
     el('div', 'abs black centro', { top: '1170px', fontSize: '28px', color: 'var(--rojo)' }, '@jspaceco_');
     }
   } else if (tipo === 'reel') {
@@ -313,6 +334,7 @@
     if (X) encaja(X, 32, 230, 29);
     // créditos del video (copyright), chiquitos debajo de la tarjeta
     const C = S.creditos ? el('div', 'abs medium centro', { fontSize: '24px', opacity: '.75', lineHeight: '1.25' }, rico(S.creditos)) : null;
+    if (C) C.dataset.chico = 1;
     const alturaC = C ? C.offsetHeight + 18 : 0;
     const abajo = H - 280 - (X ? X.offsetHeight + 36 : 0) - alturaC; // FB tapa ~280 px abajo (leyenda y botones)
     const prop = S.proporcion || 16 / 9, maxW = prop < 1 ? 900 : 1000;
@@ -345,6 +367,20 @@
     apila(bl, { top: Math.round((H - alto(bl)) / 2) });
   }
   await document.fonts.ready; await esperaImgs();
+  // CHEQUEOS (Kazuo, 11 dic 2026; los mismos de la plantilla del fanclub): render.mjs falla con aviso si un texto pisa
+  // una foto enmarcada (tarjeta, burbuja), se sale por un lado, baja del límite del pie o queda ilegible en el celular
+  // (menos de 26 px). Las fotos a sangre (portada, historia, efeméride) llevan el texto encima a propósito.
+  const LIM = { texto: H - 96, dato: H - 96, reel: H - 280 }[tipo] || H - 36;
+  const fotos = [...Q.querySelectorAll('[data-foto]')].map((f) => f.getBoundingClientRect());
+  window.AVISOS = [];
+  for (const e of Q.querySelectorAll('.black, .medium')) {
+    const txt = e.textContent.trim(); if (!txt || e.dataset.chico) continue;
+    const rg = document.createRange(); rg.selectNodeContents(e); const r = rg.getBoundingClientRect(), nom = `«${txt.slice(0, 40)}»`;
+    if (fotos.some((f) => r.left < f.right - 6 && r.right > f.left + 6 && r.top < f.bottom - 6 && r.bottom > f.top + 6)) AVISOS.push(`${nom} pisa la foto`);
+    if (r.right > W - 30 || r.left < 30) AVISOS.push(`${nom} se sale por la ${r.left < 30 ? 'izquierda' : 'derecha'}`);
+    if (r.bottom > LIM + 4) AVISOS.push(`${nom} baja hasta ${Math.round(r.bottom)} px (límite ${LIM})`);
+    const fs = parseFloat(getComputedStyle(e).fontSize); if (fs < 26) AVISOS.push(`${nom} queda en ${fs} px: ilegible en el celular`);
+  }
   window.__listo = true;
 })();
 </script>
