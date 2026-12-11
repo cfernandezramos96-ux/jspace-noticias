@@ -35,6 +35,17 @@ dos: úsalo solo para nombres propios (títulos de canciones, bandas). Portugué
 palabra por palabra: «lança em», «clipe», «show», «fã-clube», «a ano» (con artículo). Español neutro latino. Tono de
 fan informado: cercano, sin exageraciones ni emojis en las slides.
 
+## Reglas de gráfica (Kazuo, 11 dic 2026: nada mal graficado)
+- **Textos pequeños en ES | PT lado a lado**, nunca uno debajo del otro: etiquetas, párrafos, listas del cierre y notas
+  del reel. La plantilla ya los pone en dos columnas; tú solo cuida el largo.
+- **Largo máximo:** párrafo `texto` ≤ 140 caracteres por idioma (dos columnas de ~5 líneas); `mini` y cada ítem de
+  `lista` ≤ 30; etiquetas ≤ 18; `titulo` 1-3 palabras (≤ 16 caracteres; si no, la plantilla lo achica).
+- Los titulares grandes (Anton) sí van uno debajo del otro: español arriba, portugués (con bandera) abajo.
+- Las cintas y grapas nunca tapan texto (la plantilla pone el texto por encima).
+- `ano-render.mjs` termina con código 3 si algo se sale de la zona segura (pie, derecha, interfaz del reel) o si un
+  párrafo es demasiado largo para las dos columnas: acorta y repite. Nunca mandes un preview con código 3.
+- Mira `hoja.png` con Read antes de mandar: nada pisado, nada cortado, caras completas.
+
 ## noticia.json
 ```json
 {
