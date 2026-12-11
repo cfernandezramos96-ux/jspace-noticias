@@ -46,6 +46,12 @@ fan informado: cercano, sin exageraciones ni emojis en las slides.
   párrafo es demasiado largo para las dos columnas: acorta y repite. Nunca mandes un preview con código 3.
 - Mira `hoja.png` con Read antes de mandar: nada pisado, nada cortado, caras completas.
 
+- **Sin imagen al lado, todo centrado** (en horizontal y en vertical): lo hace la plantilla sola.
+- **Colaboraciones, participaciones en discos (tributos, compilados), lanzamientos y anuncios con arte oficial →
+  carrusel**, no post (Kazuo, 11 dic 2026): `portada` (foto de ano + titular) → `imagen` (la portada del álbum o el
+  anuncio oficial, ENTERO, sin recortar) → `dato`(s) con los detalles (quién arregla, fecha, tracklist) → `cierre`.
+- En titulares grandes no uses « »: la plantilla los cambia por “ ”.
+
 ## noticia.json
 ```json
 {
@@ -68,6 +74,8 @@ Tipos de slide:
 - `portada`: `imagen`, `etiqueta`, `grande` (cifra o palabra corta, opcional), `mini` [es, pt], `titulo` [es, pt].
 - `dato`: `fecha` (o cifra) grande, `imagen`, `etiqueta`, `titulo`, `subtitulo` opcional, `texto` [es, pt] de 1-3
   líneas. `**palabra**` resalta (rojo en español, blanco en portugués).
+- `imagen`: la imagen oficial entera (álbum, afiche, anuncio) centrada y sin recortar; `etiqueta`, `titulo` opcional y
+  `texto` [es, pt] corto (≤ 100 caracteres).
 - `cierre`: `titulo` [es, pt] con « / » para partir renglones («¿CUÁL ESPERAS / MÁS?»), `lista` de 3 pares [es, pt].
   Por defecto: «ÚNETE AL / FANCLUB», guarda, comenta, síguenos.
 - Fotos: `"tinte": true` para fotos en vivo o de prensa de ano (blanco y negro con celeste, el estilo del fanclub);

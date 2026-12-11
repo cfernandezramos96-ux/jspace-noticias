@@ -55,6 +55,11 @@ body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var
 /* REGLA: la cinta y la grapa nunca tapan texto: todo texto del flujo va por encima */
 .flujo .w,.flujo .t{position:relative;z-index:20}
 .duo{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;justify-items:start;align-items:start}
+/* sin imagen al lado, todo va centrado (Kazuo, 11 dic 2026: no dejar el hueco a la derecha) */
+.centro{align-items:center}
+.centro > *,.centro .col > *{margin-left:0 !important}
+.centro .col{align-items:center}
+.centro .fila{justify-content:center}
 .num{position:absolute;left:350px;top:80px;font-size:20px;letter-spacing:.1em}
 .video{position:absolute;inset:0;overflow:hidden}
 </style>
@@ -73,8 +78,9 @@ const marca = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span
 let giro = 0; const rot = () => [-2, 1.5, -1.2, 1.8, -1.6, 1][giro++ % 6];
 // palabra recortada que se achica hasta caber en max px; si ni al mínimo cabe, baja de renglón
 function P(texto, cls, tam, opt = {}) {
+  texto = String(texto ?? '').replace(/«/g, '“').replace(/»/g, '”');
   const e = h('div', `w ${cls || ''}`, esc(texto), `font-size:${tam}px;transform:rotate(${opt.rot ?? rot()}deg);margin-left:${opt.off || 0}px`);
-  e.dataset.max = opt.max || 936; e.dataset.min = opt.min || Math.round(tam * 0.5);
+  e.dataset.max = (opt.max || 936) - (opt.off || 0) - 20; e.dataset.min = opt.min || Math.round(tam * 0.5); // 20 px de margen por el giro
   if (opt.rojo) e.dataset.rojo = 1;
   return e;
 }
@@ -119,6 +125,7 @@ const TIPOS = {
     const lado = col(grande(d.fecha, 150, 300), d.cuando ? T(par(d.cuando).join(' · '), 'bl u', 22) : null);
     const f = d.imagen ? FOTO(d, d.forma === 'vertical' ? 420 : 520, 520, base) : null;
     fl.append(f ? fila(f, lado) : lado);
+    if (!f) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 160, { min: 80, rojo: !d.fecha }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 64, { off: 38 }));
     if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 23));
@@ -131,6 +138,7 @@ const TIPOS = {
     const et = etiquetas(d.etiqueta); if (et) fl.append(et);
     const lado = col(grande(d.grande, 300, 380));
     fl.append(d.imagen ? fila(lado, FOTO(d, 500, 480, base)) : lado);
+    if (!d.imagen) fl.classList.add('centro');
     fl.append(P(par(d.titulo)[0], '', 100, { min: 60, rojo: true }), P(par(d.titulo)[1], 'p br', 100, { min: 60, off: 28 }));
     if (d.mini) fl.append(DUO(par(d.mini)[0], par(d.mini)[1], 24));
     fl.append(fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)));
@@ -144,15 +152,30 @@ const TIPOS = {
     const lado = col(grande(d.fecha, 180, 500), etiquetas(d.etiqueta));
     const f = d.imagen ? FOTO(d, d.forma === 'vertical' ? 350 : 390, d.forma === 'vertical' ? 466 : 390, base) : null;
     fl.append(f ? fila(lado, f) : lado);
+    if (!f) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 130, { min: 70, rojo: true }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 56, { off: 38 }));
     if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 23, { cls: '' }));
     capa.append(fl, pie());
   },
+  // la imagen oficial ENTERA (portada del álbum, afiche o anuncio): sin recortar, centrada, con su pie ES | PT.
+  // Para colaboraciones, discos y anuncios va como 2.ª slide del carrusel (Kazuo, 11 dic 2026)
+  imagen(d, base, capa, i, total) {
+    capa.append(logo(153, 60, 22), T(`${String(i + 1).padStart(2, '0')}/${String(total).padStart(2, '0')}`, 'ce num', 20, { rot: 0 }));
+    capa.lastChild.style.position = 'absolute';
+    const fl = h('div', 'flujo centro', '', 'top:190px');
+    const et = etiquetas(d.etiqueta); if (et) fl.append(et);
+    const maxW = 900, maxH = (d.texto ? 640 : 800) - (d.titulo ? 110 : 0);
+    const k = Math.min(maxW / d._ancho, maxH / d._alto);
+    fl.append(FOTO({ ...d, encuadre: 'center' }, Math.round(d._ancho * k), Math.round(d._alto * k), base));
+    if (d.titulo) fl.append(P(d.titulo, '', 90, { min: 50 }));
+    if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 22, { cls: '' }));
+    capa.append(fl, pie());
+  },
   // cierre: pregunta o llamado + lista para guardar, comentar y seguir
   cierre(d, base, capa) {
     capa.append(logo(248, 60, 34));
-    const fl = h('div', 'flujo', '', 'top:290px;gap:12px');
+    const fl = h('div', 'flujo centro', '', 'top:290px;gap:12px');
     const es = d.titulo ? par(d.titulo)[0].split(' / ') : ['ÚNETE AL', 'FANCLUB'];
     const pt = d.titulo ? par(d.titulo)[1].split(' / ') : ['ENTRE NO', 'FÃ-CLUBE'];
     es.forEach((x, j) => fl.append(P(x, j ? 'bl' : 'ac', 88, { off: j ? 38 : 0, rojo: j === es.length - 1 })));
@@ -195,6 +218,8 @@ function REEL(r, base) {
 // ===== armado =====
 window.arma = async (n, base) => {
   const slides = n.slides || [];
+  // el tamaño real de las imágenes que van enteras
+  await Promise.all(slides.filter((d) => d.tipo === 'imagen').map((d) => new Promise((ok) => { const im = new Image(); im.onload = () => { d._ancho = im.naturalWidth; d._alto = im.naturalHeight; ok(); }; im.onerror = () => { d._ancho = d._alto = 1; ok(); }; im.src = base + d.imagen; })));
   slides.forEach((d, i) => {
     const [sec, capa] = pieza(`slide-${String(i + 1).padStart(2, '0')}`, 'post');
     sec.dataset.limite = 1350 - 110; // el pie
@@ -208,6 +233,12 @@ window.arma = async (n, base) => {
     let t = parseFloat(e.style.fontSize); const max = +e.dataset.max, min = +e.dataset.min;
     while (e.offsetWidth > max && t > min) { t -= 2; e.style.fontSize = t + 'px'; }
     if (e.offsetWidth > max) { e.style.whiteSpace = 'normal'; e.style.width = max + 'px'; e.style.lineHeight = e.classList.contains('w') ? '1.02' : '1.35'; }
+  }
+  // 1b. sin imagen al lado: el bloque también se centra en vertical entre su tope y el pie (no queda hueco abajo)
+  for (const fl of document.querySelectorAll('.post .flujo.centro')) {
+    if (fl.querySelector('[data-foto]')) continue;
+    const top = parseFloat(fl.style.top), libre = 1240 - top - fl.offsetHeight;
+    if (libre > 40) fl.style.top = Math.round(top + libre / 2) + 'px';
   }
   // 2. bordes de papel rasgado
   const recorta = (el, amp) => {
