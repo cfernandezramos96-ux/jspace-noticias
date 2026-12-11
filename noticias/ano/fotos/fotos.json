@@ -287,7 +287,7 @@
    "año": null,
    "tamaño": "1108x1477",
    "orientacion": "vertical",
-   "descripcion": "en el estudio de radio, buzo rosa con fresa, cuerpo entero",
+   "descripcion": "en el estudio de su programa de radio, buzo rosa con fresa, cuerpo entero (Kazuo la quiere mucho)",
    "encuadre": "70% 20%",
    "portada_sangre": true
   },
@@ -297,7 +297,7 @@
    "año": null,
    "tamaño": "1785x1190",
    "orientacion": "horizontal",
-   "descripcion": "en la cabina de «All Night Nippon», con audífonos",
+   "descripcion": "en la cabina de «All Night Nippon», con audífonos (quizás algo más antigua; Kazuo: igual sirve)",
    "encuadre": "45% 30%",
    "portada_sangre": false
   },
@@ -329,16 +329,6 @@
    "orientacion": "cuadrada",
    "descripcion": "visual de «Picaresque Hero», primer plano mitad collage",
    "encuadre": "50% 50%",
-   "portada_sangre": false
-  },
-  {
-   "archivo": "descargas-maximum-the-hormone.jpg",
-   "fuente": "Descargas de Kazuo (imagen de X/Instagram, origen sin anotar)",
-   "año": null,
-   "tamaño": "1080x1034",
-   "orientacion": "cuadrada",
-   "descripcion": "foto de gira con Maximum the Hormone (grupo, ano al centro)",
-   "encuadre": "50% 40%",
    "portada_sangre": false
   }
  ]
