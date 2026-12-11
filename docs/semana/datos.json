@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T06:10:27.163Z",
+  "actualizado": "2026-12-11T06:12:12.088Z",
   "posts": [
     {
       "externo": true,
@@ -2602,13 +2602,18 @@
       "carpeta": "noticias/2026-12-10-jojo-15-aniversario",
       "titular": "El anime de JoJo anuncia su proyecto del 15.º aniversario para 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-10T23:30:00.000Z",
+      "hora": "2026-12-11T06:11:44.067Z",
       "programado": "2026-12-10T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-10-jojo-15-aniversario/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DgzDi4alsDy/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1904206804694783",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
