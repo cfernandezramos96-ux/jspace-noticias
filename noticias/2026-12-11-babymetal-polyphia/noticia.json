@@ -1,0 +1,28 @@
+{
+  "titular": "BABYMETAL: Polyphia publica el video del solo de guitarra de «Sunset Kiss», nominada al Grammy",
+  "link": "https://www.grammy.com/songs/sunset-kiss/",
+  "formato": "post",
+  "franja": "extra",
+  "tema": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada.jpg",
+      "encuadre": "50% 0%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nominada al Grammy",
+      "titulo": "Polyphia muestra el **solo de guitarra** de «Sunset Kiss»",
+      "texto": "El tema de BABYMETAL compite en los Grammy."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "album.jpg"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
