@@ -57,6 +57,7 @@ body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var
 .duo{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;justify-items:start;align-items:start}
 /* sin imagen al lado, todo va centrado (Kazuo, 11 dic 2026: no dejar el hueco a la derecha) */
 .centro{align-items:center}
+.duo.espejo > :first-child{justify-self:end}
 .centro > *,.centro .col > *{margin-left:0 !important}
 .centro .col{align-items:center}
 .centro .fila{justify-content:center}
@@ -106,7 +107,7 @@ const par = (x) => Array.isArray(x) ? x : [x, x]; // [es, pt]; un solo texto sir
 const etiquetas = (x) => { if (!x) return null; const f = fila(T(par(x)[0], 'ce u', 22), T(par(x)[1], 'p u br', 22)); f.style.gap = '18px'; return f; };
 function DUO(a, b, tam, opt = {}) {
   const ancho = opt.ancho || 936, c = Math.floor((ancho - 24) / 2);
-  const e = h('div', 'duo', '', `width:${ancho}px;margin-left:${opt.off || 0}px`);
+  const e = h('div', `duo${opt.espejo ? ' espejo' : ''}`, '', `width:${ancho}px;margin-left:${opt.off || 0}px`);
   e.append(T(a, opt.cls ?? 'bl', tam, { ancho: c, html: opt.html }), T(b, opt.bandera === false ? 'p' : 'p br', tam, { ancho: c, html: opt.html }));
   return e;
 }
@@ -174,15 +175,16 @@ const TIPOS = {
   },
   // cierre: pregunta o llamado + lista para guardar, comentar y seguir
   cierre(d, base, capa) {
-    capa.append(logo(248, 60, 34));
-    const fl = h('div', 'flujo centro', '', 'top:290px;gap:12px');
+    // logo, pregunta y lista en un solo eje, centrados (Kazuo, 11 dic 2026)
+    const fl = h('div', 'flujo centro', '', 'top:40px;gap:12px');
+    fl.append(h('div', '', '<img src="logo.svg" style="height:230px;display:block;filter:drop-shadow(0 4px 0 rgba(0,0,0,.35))" alt="">', 'margin-bottom:14px'));
     const es = d.titulo ? par(d.titulo)[0].split(' / ') : ['ÚNETE AL', 'FANCLUB'];
     const pt = d.titulo ? par(d.titulo)[1].split(' / ') : ['ENTRE NO', 'FÃ-CLUBE'];
     es.forEach((x, j) => fl.append(P(x, j ? 'bl' : 'ac', 88, { off: j ? 38 : 0, rojo: j === es.length - 1 })));
     pt.forEach((x, j) => fl.append(P(x, `p ac${j ? '' : ' br'}`, 88, { off: j ? 38 : 0 })));
     const lista = d.lista || [['guarda este post', 'salve este post'], ['comenta qué opinas', 'comente o que achou'], ['síguenos: @anofanclub.latam', 'siga a gente: @anofanclub.latam']];
     const l = h('div', 'col', '', 'gap:14px;margin-top:18px');
-    lista.forEach(([a, b], j) => l.append(DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 22, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0 })));
+    lista.forEach(([a, b], j) => l.append(DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 22, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0, espejo: true })));
     fl.append(l);
     capa.append(fl, pie());
   },
