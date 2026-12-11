@@ -7,6 +7,8 @@
 //   node scripts/publicar.mjs --renovar                     → renueva el token (dura 60 días) y lo guarda en .env
 //   node scripts/publicar.mjs --subida <archivo>                → solo sube ese archivo a Cloudinary y muestra la URL (prueba)
 //   node scripts/publicar.mjs --facebook noticias/<carpeta>     → sube a Facebook un post que ya salió en Instagram
+//   node scripts/publicar.mjs --reel-ig-prueba <mp4> [ano]      → crea el contenedor del reel en IG y espera FINISHED, SIN publicarlo
+//   node scripts/publicar.mjs --reel-prueba <mp4> [ano]         → reel de Facebook en borrador (DRAFT), lo procesa y lo borra
 //
 // Lee .env (IG_USER_ID, IG_TOKEN). Las slides salen de la carpeta: slide-NN.jpg (imágenes) o slide-NN.mp4 (carrusel
 // animado), en orden, y la leyenda de leyenda.txt. Las sube a Cloudinary (o a catbox si no está en .env; la API solo
@@ -416,11 +418,15 @@ try {
   if (args[0] === '--cuenta') { if (args[1] === 'ano') { USER = ANO.ig; PAGINA = ANO.pagina; } await cuenta(); }
   else if (args[0] === '--historia-prueba') console.log(historiaJpg(resolve(args[1] || falla('uso: --historia-prueba noticias/<carpeta>'))));
   else if (args[0] === '--reel-ig-prueba') {
-    // crea el contenedor de un reel de prueba (solo para no seguidores) y NO lo publica: comprueba que Instagram lo acepta
-    const url = await sube(resolve(args[1] || falla('uso: --reel-ig-prueba <reel.mp4>')));
-    const { id } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: url, caption: 'prueba', share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'MANUAL' }) });
-    await listo(id, 'reel de prueba');
-    console.log(`✓ Instagram aceptó y procesó el reel de prueba (contenedor ${id}, sin publicar: caduca solo)`);
+    // crea el contenedor de un reel y NO lo publica (sin media_publish): comprueba que Instagram lo acepta y lo procesa.
+    // Con «ano»: en @anofanclub.latam y con los mismos parámetros que reelAno() (reel normal, share_to_feed);
+    // sin «ano»: en JSpace como reel de prueba (solo no seguidores).
+    const ano = args[2] === 'ano'; if (ano) USER = ANO.ig;
+    const url = await sube(resolve(args[1] || falla('uso: --reel-ig-prueba <reel.mp4> [ano]')));
+    const extra = ano ? { share_to_feed: 'true' } : { share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'MANUAL' }) };
+    const { id } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: url, caption: 'prueba', ...extra });
+    await listo(id, ano ? 'reel del fanclub' : 'reel de prueba');
+    console.log(`✓ Instagram aceptó y procesó el reel${ano ? ' en @anofanclub.latam' : ' de prueba'} (contenedor ${id}, sin publicar: caduca solo)`);
   }
   else if (args[0] === '--feed-nuevo') {
     // posts del feed de @jspaceco_ de los últimos N días que no salieron por este script ni están anotados como externos
@@ -450,9 +456,11 @@ try {
     await enFacebook(c, reg, readFileSync(join(c, 'leyenda.txt'), 'utf8').trim());
   }
   else if (args[0] === '--reel-prueba') {
-    // sube un reel como borrador (no sale en la página), comprueba que Facebook lo procesa y lo borra
+    // sube un reel como borrador (no sale en la página), comprueba que Facebook lo procesa y lo borra.
+    // Con «ano»: en la página «Ano-chan Fanclub Latam».
+    if (args[2] === 'ano') PAGINA = ANO.pagina;
     const { access_token: pt } = await api('GET', PAGINA, { fields: 'access_token' });
-    const r = await reelFacebook(resolve(args[1] || falla('uso: --reel-prueba <reel.mp4>')), 'prueba', pt, 'DRAFT');
+    const r = await reelFacebook(resolve(args[1] || falla('uso: --reel-prueba <reel.mp4> [ano]')), 'prueba', pt, 'DRAFT');
     await api('DELETE', r.facebook_id, { access_token: pt }).catch((e) => console.error(`no se pudo borrar el borrador ${r.facebook_id}: ${e.message}`));
     console.log(`✓ reel de prueba procesado y borrado (${r.facebook_id})`);
   }
