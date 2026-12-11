@@ -7,6 +7,9 @@ description: >-
   con un número de la lista de ideas del día.
 ---
 
+> **Pedidos con `"marca": "ano"`** (grupo de AnoFanclub Latam o su radar): NO son de JSpace. No uses esta skill: sigue `plantilla/ano/GUIA.md` (piezas ES + PT con la plantilla del fanclub; nunca se publica ni se programa).
+
+
 # /jspace · de un link a publicado
 
 Proyecto: `E:\Claudio\jspace-noticias`. Plantilla: `plantilla/noticia.html` (estilo de los carruseles de

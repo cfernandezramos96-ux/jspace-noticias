@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>AnoFanclub Latam · noticias</title>
+<!-- Estética «Collage de revista» (plantillas-bilingue del fanclub). La arma scripts/ano-render.mjs desde noticia.json:
+     llama a arma(noticia, base) y luego espera a window.LISTO. Las piezas van en flujo (flex), no con coordenadas fijas,
+     para que cualquier texto quepa; lo que se sale de la zona segura queda en window.AVISOS. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=block" rel="stylesheet">
+<style>
+:root{--papel:#ECEAE3;--tinta:#121212;--mizu:#6EC6F0;--rojo:#E8322E;--cinta:rgba(236,232,214,.72)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var(--tinta)}
+.pieza{position:relative;overflow:hidden;flex:none;background:var(--tinta)}
+.post{width:1080px;height:1350px}
+.reel{width:1080px;height:1920px;background:transparent}
+.capa{position:absolute;inset:0;filter:drop-shadow(7px 7px 0 rgba(0,0,0,.65))}
+/* recortes */
+.w{font-family:"Anton";text-transform:uppercase;line-height:1;white-space:nowrap;padding:.05em .14em 0;background:var(--papel);color:var(--tinta)}
+.w.ac{padding-top:.2em}
+.w.ce{background:var(--mizu)}
+.w.bl{background:#fff}
+.w.ne{background:var(--tinta);color:var(--papel);outline:3px solid var(--papel);outline-offset:-9px}
+.t{font-family:"Space Mono";font-weight:700;background:var(--papel);color:var(--tinta);padding:.35em .7em;line-height:1.35}
+.t.ce{background:var(--mizu)}
+.t.bl{background:#fff}
+.t.ne{background:var(--tinta);color:var(--papel);outline:2px solid var(--papel);outline-offset:-7px}
+.t.u{text-transform:uppercase;letter-spacing:.12em}
+.n{white-space:nowrap}
+/* portugués: recorte de tinta con letra y borde celeste; el borde va en el relleno, nunca encima de la letra ni de la bandera */
+.w.p{background:var(--tinta);color:var(--mizu);box-shadow:inset 0 0 0 7px var(--mizu);padding:.16em .34em .1em}
+.w.p.ac{padding-top:.3em}
+.t.p{background:var(--tinta);color:var(--mizu);box-shadow:inset 0 0 0 4px var(--mizu);padding:.6em 1em}
+.br::before{content:"";display:inline-block;width:.62em;height:.43em;margin-right:.24em;vertical-align:.14em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 14'%3E%3Crect width='20' height='14' fill='%23009C3B'/%3E%3Cpath d='M10 1.6 18.4 7 10 12.4 1.6 7z' fill='%23FFDF00'/%3E%3Ccircle cx='10' cy='7' r='3.3' fill='%23002776'/%3E%3C/svg%3E") center/100% 100%;outline:.035em solid var(--papel)}
+.t.br::before{width:1.25em;height:.86em;vertical-align:-.12em;margin-right:.45em}
+/* fotos */
+.foto{position:relative;flex:none;overflow:hidden;background:#000;isolation:isolate}
+.foto .img{position:absolute;inset:0}
+.foto.tinte .img{filter:grayscale(1) contrast(1.4)}
+.foto.tinte::after{content:"";position:absolute;inset:0;background:var(--mizu);mix-blend-mode:multiply}
+.cinta{position:absolute;width:170px;height:48px;background:var(--cinta);z-index:8;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+.grapa{position:absolute;width:64px;height:12px;border:4px solid #9a9a9a;border-bottom:none;border-radius:3px;z-index:9}
+.rojo{position:absolute;color:var(--rojo);z-index:12}
+.logo{position:absolute;z-index:50}
+.logo img{display:block;width:auto;filter:drop-shadow(0 4px 0 rgba(0,0,0,.35))}
+/* flujo */
+.flujo{position:absolute;left:72px;width:936px;display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.fila{display:flex;gap:44px;align-items:flex-start;width:100%}
+.col{display:flex;flex-direction:column;align-items:flex-start;gap:20px;flex:1;min-width:0}
+.pie{position:absolute;left:72px;bottom:48px;display:flex;gap:16px;z-index:10}
+.pie .t{font-size:18px;letter-spacing:.1em;padding:.3em .7em}
+.t .hl{color:var(--rojo)}
+.t.p .hl,.t.ne .hl{color:var(--papel)}
+.num{position:absolute;left:350px;top:80px;font-size:20px;letter-spacing:.1em}
+.video{position:absolute;inset:0;overflow:hidden}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="sub" viewBox="0 0 400 30"><path d="M6 18 C90 6 180 24 260 12 S360 16 394 10" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/></symbol>
+</defs></svg>
+<script>
+window.AVISOS = [];
+let s = 6311; const azar = () => (s = (s * 16807) % 2147483647) / 2147483647;
+const h = (tag, cls, html, css) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (css) e.style.cssText = css; return e; };
+const esc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// **así** → resaltado celeste dentro de un texto de cuerpo
+const marca = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>');
+let giro = 0; const rot = () => [-2, 1.5, -1.2, 1.8, -1.6, 1][giro++ % 6];
+// palabra recortada que se achica hasta caber en max px; si ni al mínimo cabe, baja de renglón
+function P(texto, cls, tam, opt = {}) {
+  const e = h('div', `w ${cls || ''}`, esc(texto), `font-size:${tam}px;transform:rotate(${opt.rot ?? rot()}deg);margin-left:${opt.off || 0}px`);
+  e.dataset.max = opt.max || 936; e.dataset.min = opt.min || Math.round(tam * 0.5);
+  if (opt.rojo) e.dataset.rojo = 1;
+  return e;
+}
+// tira de texto; con ancho, el texto baja de renglón
+function T(texto, cls, tam, opt = {}) {
+  const e = h('div', `t ${cls || ''}${opt.ancho ? '' : ' n'}`, opt.html ? texto : marca(texto), `font-size:${tam}px;transform:rotate(${opt.rot ?? rot() / 1.6}deg);margin-left:${opt.off || 0}px${opt.ancho ? `;max-width:${opt.ancho}px` : ''}`);
+  if (!opt.ancho) { e.dataset.max = opt.max || 936; e.dataset.min = Math.round(tam * 0.7); }
+  return e;
+}
+function FOTO(f, w, hh, base) {
+  const e = h('div', `foto${f.tinte ? ' tinte' : ''}`, '', `width:${w}px;height:${hh}px;transform:rotate(${rot()}deg)`);
+  e.append(h('div', 'img', '', `background:url("${base}${f.imagen}") ${f.encuadre || '50% 40%'}/cover`));
+  e.dataset.foto = 1;
+  return e;
+}
+const fila = (...hijos) => { const e = h('div', 'fila'); e.append(...hijos.filter(Boolean)); return e; };
+const col = (...hijos) => { const e = h('div', 'col'); e.append(...hijos.filter(Boolean)); return e; };
+const logo = (alto, left, top) => { const e = h('div', 'logo', `<img src="logo.svg" style="height:${alto}px" alt="">`, `left:${left}px;top:${top}px`); return e; };
+const pie = () => h('div', 'pie', '<span class="t">@anofanclub.latam</span><span class="t ce u">FANCLUB NO OFICIAL <i style="font-style:normal">· FÃ-CLUBE NÃO OFICIAL</i></span>');
+const par = (x) => Array.isArray(x) ? x : [x, x]; // [es, pt]; un solo texto sirve para los dos (nombres propios)
+const etiquetas = (x) => x ? [T(par(x)[0], 'ce u', 24), T(par(x)[1], 'p u br', 24)] : [];
+// fechas o cifras grandes: un recorte celeste
+const grande = (x, tam, max) => x ? P(x, 'ce', tam, { max, min: Math.round(tam * .45), rot: -3 }) : null;
+
+function pieza(id, tipo) { const sec = h('section', `pieza ${tipo}`); sec.id = id; const capa = h('div', 'capa'); sec.append(capa); document.body.append(sec); return [sec, capa]; }
+
+// ===== tipos de slide =====
+const TIPOS = {
+  // post único de noticia: foto + etiqueta + fecha arriba; titular, subtítulo y una línea por idioma abajo
+  noticia(d, base, capa) {
+    capa.append(logo(166, 60, 22));
+    const fl = h('div', 'flujo', '', 'top:190px');
+    const lado = col(...etiquetas(d.etiqueta), grande(d.fecha, 150, 300), d.cuando ? T(par(d.cuando).join(' · '), 'bl u', 22) : null);
+    const f = d.imagen ? FOTO(d, d.forma === 'vertical' ? 440 : 560, 560, base) : null;
+    fl.append(f ? fila(f, lado) : lado);
+    fl.append(P(d.titulo, '', 160, { min: 80, rojo: !d.fecha }));
+    if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 64, { off: 38 }));
+    const largo = Math.max(par(d.texto)[0].length, par(d.texto)[1].length) > 64;
+    if (d.texto) fl.append(T(par(d.texto)[0], 'bl', largo ? 24 : 23, { ancho: largo ? 936 : 0 }), T(par(d.texto)[1], 'p br', largo ? 24 : 23, { ancho: largo ? 936 : 0 }));
+    capa.append(fl, pie());
+  },
+  // portada de carrusel
+  portada(d, base, capa, i, total) {
+    capa.append(logo(171, 60, 22));
+    const fl = h('div', 'flujo', '', 'top:190px');
+    const lado = col(...etiquetas(d.etiqueta), grande(d.grande, 300, 380),
+      d.mini ? T(par(d.mini)[0], 'bl', 26) : null, d.mini ? T(par(d.mini)[1], 'p', 26, { off: 18 }) : null);
+    fl.append(d.imagen ? fila(lado, FOTO(d, 500, 620, base)) : lado);
+    fl.append(P(par(d.titulo)[0], '', 108, { min: 60, rojo: true }), P(par(d.titulo)[1], 'p br', 108, { min: 60, off: 28 }));
+    fl.append(fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)));
+    capa.append(fl, pie());
+  },
+  // un dato: fecha o cifra grande + foto; titular; un párrafo por idioma
+  dato(d, base, capa, i, total) {
+    capa.append(logo(153, 60, 22), T(`${String(i + 1).padStart(2, '0')}/${String(total).padStart(2, '0')}`, 'ce num', 20, { rot: 0 }));
+    capa.lastChild.style.position = 'absolute';
+    const fl = h('div', 'flujo', '', 'top:180px');
+    const et = etiquetas(d.etiqueta);
+    const lado = col(grande(d.fecha, 180, 500), et.length ? fila(...et) : null);
+    lado.querySelector('.fila')?.style.setProperty('gap', '18px');
+    const f = d.imagen ? FOTO(d, d.forma === 'vertical' ? 350 : 390, d.forma === 'vertical' ? 466 : 390, base) : null;
+    fl.append(f ? fila(lado, f) : lado);
+    fl.append(P(d.titulo, '', 130, { min: 70, rojo: true }));
+    if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 56, { off: 38 }));
+    if (d.texto) fl.append(T(par(d.texto)[0], '', 25, { ancho: 920 }), T(par(d.texto)[1], 'p br', 25, { ancho: 920 }));
+    capa.append(fl, pie());
+  },
+  // cierre: pregunta o llamado + lista para guardar, comentar y seguir
+  cierre(d, base, capa) {
+    capa.append(logo(248, 60, 34));
+    const fl = h('div', 'flujo', '', 'top:290px;gap:12px');
+    const es = d.titulo ? par(d.titulo)[0].split(' / ') : ['ÚNETE AL', 'FANCLUB'];
+    const pt = d.titulo ? par(d.titulo)[1].split(' / ') : ['ENTRE NO', 'FÃ-CLUBE'];
+    es.forEach((x, j) => fl.append(P(x, j ? 'bl' : 'ac', 88, { off: j ? 38 : 0, rojo: j === es.length - 1 })));
+    pt.forEach((x, j) => fl.append(P(x, `p ac${j ? '' : ' br'}`, 88, { off: j ? 38 : 0 })));
+    const lista = d.lista || [['guarda este post', 'salve este post'], ['comenta qué opinas', 'comente o que achou'], ['síguenos: @anofanclub.latam', 'siga a gente: @anofanclub.latam']];
+    const l = h('div', 'col', '', 'gap:8px;margin-top:14px');
+    lista.forEach(([a, b], j) => l.append(T('&#9633; ' + esc(a), ['', 'ce', 'bl'][j % 3], 22, { html: 1, off: j % 2 ? 38 : 0 }), T('&#9633; ' + esc(b), 'p', 22, { html: 1, off: j % 2 ? 38 : 0 })));
+    fl.append(l);
+    capa.append(fl, pie());
+  },
+};
+
+// marco del reel: logo arriba; el video (16:9 en tarjeta o vertical a sangre) lo pone ffmpeg debajo; título abajo en la zona segura
+function REEL(r, base) {
+  const [sec, capa] = pieza('reel', 'reel');
+  const vid = h('div', 'video');
+  if (r.vertical) vid.append(h('div', '', '', `position:absolute;inset:0;background:url("${base}${r.fotograma}") center/cover`));
+  else vid.append(h('div', '', '', `position:absolute;inset:-60px;background:url("${base}${r.fotograma}") center/cover;filter:blur(30px) brightness(.6)`),
+    h('div', '', '', `position:absolute;left:72px;top:520px;width:936px;height:527px;background:url("${base}${r.fotograma}") center/cover`));
+  sec.prepend(vid);
+  sec.insertBefore(h('div', '', '', 'position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(rgba(18,18,18,.6),rgba(18,18,18,0))'), capa);
+  sec.insertBefore(h('div', '', '', 'position:absolute;left:0;right:0;top:1060px;bottom:0;background:linear-gradient(rgba(18,18,18,0),rgba(18,18,18,.6) 25%,rgba(18,18,18,.8))'), capa);
+  capa.append(logo(189, 60, 190));
+  const cab = h('div', 'col', '', 'position:absolute;left:276px;top:236px;gap:22px');
+  cab.append(T(`${r.numero ? `Nº${String(r.numero).padStart(3, '0')} · ` : ''}${par(r.etiqueta || ['NOTICIA', 'NOTÍCIA'])[0]} <i style="font-style:normal">· ${esc(par(r.etiqueta || ['NOTICIA', 'NOTÍCIA'])[1])}</i>`, 'bl u', 22, { html: 1, max: 650, rot: -1.5 }),
+    T('FANCLUB NO OFICIAL <i style="font-style:normal">· FÃ-CLUBE NÃO OFICIAL</i>', 'ce u', 16, { html: 1, rot: 1 }));
+  capa.append(cab);
+  if (!r.vertical) {
+    capa.append(h('div', '', '', 'position:absolute;left:60px;top:508px;width:960px;height:551px;border:12px solid var(--papel);transform:rotate(-.6deg)'));
+    capa.append(h('div', 'cinta', '', 'left:-10px;top:500px;transform:rotate(-34deg)'), h('div', 'cinta', '', 'left:900px;top:1030px;transform:rotate(-30deg)'));
+  }
+  const fl = h('div', 'flujo', '', `top:${r.vertical ? 1080 : 1110}px;width:858px;gap:16px`); // 150 px libres a la derecha (botones de Instagram)
+  fl.append(P(r.titulo, 'bl ac', 110, { max: 858, min: 60, rojo: true }));
+  if (r.texto) fl.append(P(par(r.texto)[0], 'ce ac', 54, { max: 834, min: 34, off: 24 }), P(par(r.texto)[1], 'p br', 54, { max: 858, min: 34 }));
+  if (r.nota) fl.append(T(`${esc(par(r.nota)[0])}<br><span style="color:var(--mizu)">${esc(par(r.nota)[1])}</span>`, 'ne', 30, { html: 1, max: 858 }));
+  capa.append(fl);
+  sec.dataset.limite = 1560; // los últimos 360 px son de la interfaz de Instagram
+}
+
+// ===== armado =====
+window.arma = async (n, base) => {
+  const slides = n.slides || [];
+  slides.forEach((d, i) => {
+    const [sec, capa] = pieza(`slide-${String(i + 1).padStart(2, '0')}`, 'post');
+    sec.dataset.limite = 1350 - 110; // el pie
+    (TIPOS[d.tipo] || TIPOS.dato)(d, base, capa, i, slides.length);
+  });
+  if (n.reel) REEL(n.reel, base);
+  await Promise.all([document.fonts.load('100px Anton'), document.fonts.load('700 20px "Space Mono"')]);
+  await Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; })));
+  // 1. achicar lo que no cabe
+  for (const e of document.querySelectorAll('[data-max]')) {
+    let t = parseFloat(e.style.fontSize); const max = +e.dataset.max, min = +e.dataset.min;
+    while (e.offsetWidth > max && t > min) { t -= 2; e.style.fontSize = t + 'px'; }
+    if (e.offsetWidth > max) { e.style.whiteSpace = 'normal'; e.style.width = max + 'px'; e.style.lineHeight = e.classList.contains('w') ? '1.02' : '1.35'; }
+  }
+  // 2. bordes de papel rasgado
+  const recorta = (el, amp) => {
+    const w = el.offsetWidth, hh = el.offsetHeight; if (!w || !hh) return;
+    const nx = Math.max(3, Math.round(w / 90)), ny = Math.max(3, Math.round(hh / 90)), J = () => (azar() - .3) * amp, P = [];
+    for (let i = 0; i <= nx; i++) P.push([(i / nx) * w, J()]);
+    for (let i = 1; i <= ny; i++) P.push([w - J(), (i / ny) * hh]);
+    for (let i = nx - 1; i >= 0; i--) P.push([(i / nx) * w, hh - J()]);
+    for (let i = ny - 1; i >= 1; i--) P.push([J(), (i / ny) * hh]);
+    el.style.clipPath = 'polygon(' + P.map(([x, y]) => `${(x / w * 100).toFixed(2)}% ${(y / hh * 100).toFixed(2)}%`).join(',') + ')';
+  };
+  document.querySelectorAll('.w, .t').forEach((e) => recorta(e, 5));
+  document.querySelectorAll('.foto').forEach((e) => recorta(e, 16));
+  // 3. cinta en cada foto, subrayado rojo bajo el titular y aviso si algo se sale de la zona segura
+  for (const sec of document.querySelectorAll('.pieza')) {
+    const o = sec.getBoundingClientRect(), capa = sec.querySelector('.capa');
+    sec.querySelectorAll('[data-foto]').forEach((f, j) => {
+      const r = f.getBoundingClientRect();
+      capa.append(h('div', 'cinta', '', j % 2 ? `left:${r.left - o.left - 60}px;top:${r.top - o.top + 10}px;transform:rotate(-32deg)` : `left:${r.right - o.left - 120}px;top:${r.top - o.top - 22}px;transform:rotate(30deg)`));
+    });
+    const tx = sec.querySelector('.flujo .t:not(.p)');
+    if (tx) { const r = tx.getBoundingClientRect(); capa.append(h('div', 'grapa', '', `left:${Math.min(r.right - o.left - 120, 900)}px;top:${r.top - o.top - 10}px`)); }
+    const ro = sec.querySelector('[data-rojo]');
+    if (ro) { const r = ro.getBoundingClientRect(); sec.insertAdjacentHTML('beforeend', `<svg class="rojo" style="left:${r.left - o.left + 18}px;top:${r.bottom - o.top - 14}px;width:${Math.min(r.width * .7, 560)}px;height:30px"><use href="#sub"/></svg>`); }
+    const lim = +sec.dataset.limite;
+    for (const e of sec.querySelectorAll('.flujo > *, .flujo .w, .flujo .t')) {
+      const r = e.getBoundingClientRect();
+      if (r.bottom - o.top > lim + 4) { AVISOS.push(`${sec.id}: «${e.textContent.trim().slice(0, 40)}» baja hasta ${Math.round(r.bottom - o.top)} px (límite ${lim})`); break; }
+      if (r.right - o.left > (sec.classList.contains('reel') ? 930 : 1030)) { AVISOS.push(`${sec.id}: «${e.textContent.trim().slice(0, 40)}» se sale por la derecha`); break; }
+    }
+  }
+  window.LISTO = true;
+};
+</script>
+</body>
+</html>

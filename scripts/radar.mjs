@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { radarAno } from './ano-radar.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ESTADO = join(RAIZ, 'noticias', 'entrada', 'radar.json');
@@ -85,5 +86,7 @@ for (const h of avisar) {
 // limpieza: vistos de más de 7 días y pendientes de más de 2 días
 for (const [k, v] of Object.entries(estado.vistos)) if (Date.now() - new Date(v) > 7 * 86400e3) delete estado.vistos[k];
 for (const [k, v] of Object.entries(estado.pendientes)) if (Date.now() - new Date(v.fecha) > 2 * 86400e3) delete estado.pendientes[k];
+// novedades de ano para el grupo del fanclub (scripts/ano-radar.mjs); su estado va en estado.ano
+try { await radarAno(estado, { TOKEN, PRUEBA }); } catch (e) { console.log(`ano · error: ${e.message}`); }
 if (!PRUEBA) writeFileSync(ESTADO, JSON.stringify(estado, null, 2));
 console.log(`${hallazgos.length} hallazgo(s), ${avisar.length} aviso(s)`);

@@ -186,3 +186,11 @@ automáticos.
   `fecha`, `cuenta`, `texto`).
 - **Posts que el equipo sube a mano** al feed de JSpace: los anota `scripts/escaneo.mjs` (sin Claude) al abrir Claude en
   el PC. No se usa Metricool para esto: no trae los posts a tiempo (Kazuo, 4 nov 2026).
+
+**AnoFanclub Latam (Kazuo, 11 dic 2026):** el mismo bot atiende el grupo del fanclub de ano (@anofanclub.latam),
+registrado con `/fanclub` (`noticias/ano/config.json`). Todo pedido con `"marca": "ano"` se arma con
+`plantilla/ano/GUIA.md` (léela antes): piezas bilingües español + portugués con la plantilla del fanclub
+(`scripts/ano-render.mjs`), en `noticias/ano/<carpeta>`, y preview con `"marca": "ano"`. **Nunca se publica ni se
+programa**: el bot manda las piezas y el fanclub las sube. Su radar (`scripts/ano-radar.mjs`, dentro de radar.mjs)
+mira Toy's Factory, su YouTube oficial y Google Noticias en japonés; los tuits de X los lee el bot (fxtwitter) cuando
+alguien pega el link, y llegan en `tuits` del pedido con sus fotos y video en `archivos`.

@@ -25,6 +25,11 @@ const GRUPO = PERMITIDOS.find((c) => c.startsWith('-')) || PERMITIDOS[0];
 // el privado de Kazuo (id positivo): ahí le llegan los reels a los que él les pone canción
 const KAZUO = PERMITIDOS.find((c) => !c.startsWith('-'));
 if (!TOKEN) { console.error('falta TELEGRAM_TOKEN'); process.exit(1); }
+// AnoFanclub Latam (Kazuo, 11 dic 2026): su grupo propio, registrado con /fanclub. Ahí el bot arma noticias de ano en
+// español y portugués con la plantilla del fanclub (scripts/ano-render.mjs) y solo MANDA las piezas: nunca publica.
+const ANO_CFG = join(RAIZ, 'noticias', 'ano', 'config.json');
+const anoCfg = existsSync(ANO_CFG) ? JSON.parse(readFileSync(ANO_CFG, 'utf8')) : {};
+const esAno = (chat) => !!anoCfg.grupo && String(chat) === String(anoCfg.grupo);
 mkdirSync(DIR, { recursive: true });
 
 const tg = async (metodo, params, archivos) => {
@@ -41,6 +46,26 @@ const tg = async (metodo, params, archivos) => {
   return j.result;
 };
 const lee = (f) => JSON.parse(readFileSync(join(DIR, f), 'utf8'));
+const AYUDA_ANO = '🎌 Listo, este es el grupo de AnoFanclub Latam.\n• Les aviso aquí las novedades de ano (Toy\'s Factory, su YouTube y la prensa japonesa) con un botón para armarlas.\n• Mándenme el link de una noticia o de un tuit de X y armo las piezas con la plantilla del fanclub, en español y portugués: post o carrusel, y reel si hay video.\n• Les mando todo en calidad completa con la leyenda; no publico nada, lo suben ustedes.\n• Para cambios, respondan a mi mensaje con lo que quieren. Si tienen el video o una foto oficial, mándenmela respondiéndome (hasta 20 MB).';
+// tuits de X por api.fxtwitter.com (gratis, sin cuenta): texto, autor, fecha, y fotos y video bajados a noticias/entrada/
+async function leeTuits(links, id) {
+  const tuits = [], archivos = [];
+  for (const l of links) {
+    const st = l.match(/(?:x|twitter|fxtwitter|vxtwitter)\.com\/(\w+)\/status\/(\d+)/); if (!st) continue;
+    try {
+      const j = await (await fetch(`https://api.fxtwitter.com/${st[1]}/status/${st[2]}`)).json(); const t = j.tweet; if (!t) continue;
+      tuits.push({ link: `https://x.com/${t.author?.screen_name}/status/${t.id}`, autor: `${t.author?.name} (@${t.author?.screen_name})`, fecha: t.created_at, texto: t.text });
+      const medios = [...(t.media?.photos || []).map((p) => [p.url, 'jpg']), ...(t.media?.videos || []).map((v) => [v.url, 'mp4'])];
+      for (const [url, ext] of medios.slice(0, 6)) {
+        const r = await fetch(url); if (!r.ok) continue;
+        const b = Buffer.from(await r.arrayBuffer()); if (b.length > 45e6) continue;
+        const nombre = `${id}-x${archivos.length + 1}.${ext}`; writeFileSync(join(DIR, nombre), b); archivos.push(`noticias/entrada/${nombre}`);
+      }
+      console.log(`tuit leído: ${t.id} (${medios.length} archivo(s))`);
+    } catch (e) { console.log(`no pude leer el tuit ${st[2]}: ${e.message}`); }
+  }
+  return { tuits, archivos };
+}
 // manda archivos al chat en álbumes: 10 por álbum como máximo y menos de 50 MB por envío (límite de los bots);
 // un archivo de más de 49 MB no se puede mandar y vuelve en `pesados`
 async function mandaArchivos(chat, carpeta, nombres, comoDocumento = false) {
@@ -90,7 +115,7 @@ const estado = existsSync(ESTADO) ? lee('estado.json') : { offset: 0 };
 // por privado le puede escribir cualquiera que esté en el grupo del equipo (Kazuo, 4 nov 2026: Don le escribió y no respondía)
 const miembros = {};
 const autorizado = async (chat, usuario) => {
-  if (PERMITIDOS.includes(chat)) return true;
+  if (PERMITIDOS.includes(chat) || esAno(chat)) return true;
   if (!usuario || chat !== String(usuario) || !GRUPO) return false; // solo chats privados, no otros grupos
   if (!(usuario in miembros)) miembros[usuario] = await tg('getChatMember', { chat_id: GRUPO, user_id: usuario })
     .then((r) => ['creator', 'administrator', 'member'].includes(r.status)).catch(() => false);
@@ -148,6 +173,16 @@ for (const u of updates) {
   const adjunto = adjuntoDe(m);
   if (!texto && !adjunto) continue;
   const chat = String(m.chat.id);
+  // /fanclub en un grupo nuevo: lo registra como el grupo de AnoFanclub Latam (solo alguien del grupo de JSpace)
+  if (/^\/fanclub(@\w+)?\b/.test(texto) && m.chat.type !== 'private') {
+    const ok = GRUPO && await tg('getChatMember', { chat_id: GRUPO, user_id: m.from?.id }).then((r) => ['creator', 'administrator', 'member'].includes(r.status)).catch(() => false);
+    if (!ok) { await tg('sendMessage', { chat_id: chat, text: 'Solo alguien del equipo de JSpace puede activarme aquí.' }); continue; }
+    Object.assign(anoCfg, { grupo: chat, titulo: m.chat.title || '', por: m.from?.first_name || '', fecha: new Date().toISOString() });
+    mkdirSync(dirname(ANO_CFG), { recursive: true }); writeFileSync(ANO_CFG, JSON.stringify(anoCfg, null, 2));
+    await tg('sendMessage', { chat_id: chat, text: AYUDA_ANO }); movimiento = true;
+    console.log(`grupo del fanclub registrado: ${chat}`);
+    continue;
+  }
   if (!(await autorizado(chat, m.from?.id))) {
     if (m.chat.type === 'private') await tg('sendMessage', { chat_id: chat, text: '👹 Solo atiendo al equipo de JSpace. Si eres del equipo, pídele a Kazuo que te agregue al grupo.' }).catch(() => {});
     console.log(`chat no autorizado: ${chat} (${m.chat.title || m.chat.username || m.chat.first_name || ''}) — añádelo a TELEGRAM_CHAT_ID para usarlo`);
@@ -170,13 +205,13 @@ for (const u of updates) {
   const privado = m.chat.type === 'private';
   const t = texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   // atajos cortos sobre el último preview: «publícalo ya», «cancela» (los mensajes largos van a la rutina)
-  const corto = t.split(/\s+/).length <= 6 && !links.length && !adjunto;
+  const corto = t.split(/\s+/).length <= 6 && !links.length && !adjunto && !esAno(chat); // en el fanclub no se publica nada
   const accion = !corto ? null
     : /\b(publica|publicalo|sacalo|subelo|dale|mandalo)\b.*\bya\b|^ya\b/.test(t) ? 'ya'
     : /\b(lo subo yo|lo publico yo|con cancion)\b/.test(t) ? 'manual'
     : /\b(cancela|cancelalo|descarta|descartalo|no lo publiques)\b/.test(t) ? 'no' : null;
   if (accion) {
-    const id = sobreQue(m) || ultimoPreview();
+    const id = sobreQue(m) || ultimoPreview(false);
     if (id) await decide(accion, id, quien, chat, m.message_id);
     else await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: 'No tengo ningún post pendiente para eso.' });
     continue;
@@ -189,6 +224,7 @@ for (const u of updates) {
     movimiento = true;
     continue;
   }
+  if (/^\/(start|ayuda|help)/.test(texto) && esAno(chat)) { await tg('sendMessage', { chat_id: chat, text: AYUDA_ANO }); continue; }
   if (/^\/(start|ayuda|help)/.test(texto)) {
     await tg('sendMessage', { chat_id: chat, text: '👹 Mándenme el link de una noticia o los códigos de la lista del día (A2, B1…) y lo armo para JSpace; antes de publicar les mando el preview para que alguno lo apruebe. Si quieren ponerle una canción de Instagram, toquen «🎵 Lo subo yo» y les mando los archivos para subirlo a mano. Para pedir cambios, respondan al preview y explíquenme lo que quieren con sus palabras. Si tienen el tráiler o una imagen oficial, mándenmelos respondiéndome o mencionándome (hasta 20 MB). Para cualquier otra cosa, menciónenme o respóndanme.' });
     continue;
@@ -197,7 +233,7 @@ for (const u of updates) {
   // que el equipo pega el link con «collab», «subimos», «salió»… y queda en el horario semanal, sin gastar a Claude.
   // Un link de un post nuestro tampoco va a la rutina (ya está en el horario). Kazuo, 4 nov 2026.
   const ig = links.map((l) => l.match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reel|reels|tv)\/([\w-]+)/)).filter(Boolean);
-  if (ig.length) {
+  if (ig.length && !esAno(chat)) {
     const nuestras = readFileSync(join(RAIZ, 'noticias', 'publicadas.md'), 'utf8');
     const propios = ig.filter((x) => nuestras.includes(x[1]));
     const registrar = /(collab|colab|colaboracion|elkazuotv|subimos|publicamos|salio|registra|registralo|anotalo|horario)/.test(t);
@@ -223,7 +259,7 @@ for (const u of updates) {
   if (aMi && !(privado && (links.length || codigos.length) && !adjunto)) {
     // instrucción libre: la lee la rutina (Claude) tal cual, con el post al que se refiere y los archivos que manden
     const directo = sobreQue(m); // respondió a un preview concreto
-    const sobre = directo || ultimoPreview() || null;
+    const sobre = directo || ultimoPreview(esAno(chat)) || null;
     let aviso = adjunto ? '🎬 Recibido el archivo, lo reviso y les respondo.' : '✏️ Recibido, lo reviso y les respondo.';
     if (directo) {
       const prev = lee(`${sobre}.preview.enviado.json`);
@@ -240,7 +276,7 @@ for (const u of updates) {
     // el archivo no se pudo bajar (ya se les avisó): esperamos a que lo vuelvan a mandar, con su mensaje
     if (adjunto && !ruta) continue;
     escribe(`${u.update_id}.json`, {
-      id: u.update_id, tipo: 'instruccion', sobre, chat, de: quien, texto, links,
+      id: u.update_id, tipo: 'instruccion', sobre, chat, de: quien, texto, links, ...(esAno(chat) ? { marca: 'ano' } : {}),
       archivos: ruta ? [ruta] : [],
       responde_a: m.reply_to_message?.text || m.reply_to_message?.caption || null,
       fecha: new Date(m.date * 1000).toISOString(),
@@ -253,13 +289,17 @@ for (const u of updates) {
   }
   if (!links.length && !codigos.length) continue; // charla del grupo (y fotos o videos que no son para el bot)
   const ruta = adjunto ? await baja(adjunto, u.update_id, 1, chat, m.message_id) : null;
+  // en el fanclub, los links de X se leen aquí (la nube no abre X): texto, fotos y video del tuit van con el pedido
+  const x = esAno(chat) ? await leeTuits(links, u.update_id) : { tuits: [], archivos: [] };
   escribe(`${u.update_id}.json`, {
-    id: u.update_id, tipo: 'noticia', chat, de: quien, texto, links, codigos,
-    archivos: ruta ? [ruta] : [],
+    id: u.update_id, tipo: 'noticia', chat, de: quien, texto, links, codigos, ...(esAno(chat) ? { marca: 'ano' } : {}),
+    archivos: [...(ruta ? [ruta] : []), ...x.archivos], ...(x.tuits.length ? { tuits: x.tuits } : {}),
     fecha: new Date(m.date * 1000).toISOString(),
   });
   if (m.media_group_id) albumes[m.media_group_id] = u.update_id;
-  await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: '📥 Recibido. Lo armo y les mando el preview para que lo aprueben.' });
+  await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: esAno(chat)
+    ? `📥 Recibido${x.tuits.length ? ` (leí ${x.tuits.length > 1 ? 'los tuits' : 'el tuit'})` : ''}. Armo las piezas en español y portugués y se las mando por aquí.`
+    : '📥 Recibido. Lo armo y les mando el preview para que lo aprueben.' });
   console.log(`entrada guardada: ${u.update_id}`);
   nuevas++;
   } catch (e) { console.log(`error atendiendo ${u.update_id}: ${e.message}`); }
@@ -267,9 +307,9 @@ for (const u of updates) {
 writeFileSync(ESTADO, JSON.stringify(estado, null, 2));
 
 // el último preview que sigue vivo (enviado, sin publicar ni descartar)
-function ultimoPreview() {
+function ultimoPreview(ano = false) {
   // el más reciente por mensaje de Telegram: los ids de los automáticos (AAAAMMDD01…) no van en orden con los del bot
-  const ids = readdirSync(DIR).filter((n) => /^\d+\.preview\.enviado\.json$/.test(n)).map((n) => Number(n.split('.')[0]))
+  const ids = readdirSync(DIR).filter((n) => /^\d+\.preview\.enviado\.json$/.test(n) && (lee(n).marca === 'ano') === ano).map((n) => Number(n.split('.')[0]))
     .sort((a, b) => (lee(`${b}.preview.enviado.json`).mensaje || 0) - (lee(`${a}.preview.enviado.json`).mensaje || 0));
   return ids.find((id) => !existsSync(join(DIR, `${id}.descartado.json`)) && !existsSync(join(RAIZ, lee(`${id}.preview.enviado.json`).carpeta, 'publicado.json')));
 }
@@ -312,6 +352,24 @@ async function boton(q) {
     await tg('sendMessage', { chat_id: chat, reply_to_message_id: q.message.message_id, text: texto });
     return;
   }
+  if (accion === 'anoradar') {
+    const quien = q.from?.first_name || 'alguien', hecho = join(DIR, `radar-${id}.hecho.json`);
+    const p = existsSync(join(DIR, 'radar.json')) ? lee('radar.json').ano?.pendientes?.[id] : null;
+    let texto;
+    if (existsSync(hecho)) texto = `Eso ya lo decidió ${lee(`radar-${id}.hecho.json`).por}.`;
+    else if (!p) texto = 'Ese aviso ya venció. Si lo quieren, mándenme el link.';
+    else {
+      const pid = Date.now();
+      escribe(`${pid}.json`, { id: pid, tipo: 'noticia', marca: 'ano', chat, de: quien, texto: `Del radar de ano: «${p.titulo}» (${p.fuente}). Si el link no abre (los de Google Noticias redirigen), busca la nota por el titular.`, links: [p.link], codigos: [], archivos: [], fecha: new Date().toISOString() });
+      escribe(`radar-${id}.hecho.json`, { por: quien, armar: true, pedido: pid });
+      nuevas++; movimiento = true;
+      texto = `📥 ${quien} dijo que sí. Armo las piezas en español y portugués y se las mando por aquí.`;
+    }
+    await contesta(q, texto.slice(0, 190));
+    await tg('editMessageReplyMarkup', { chat_id: chat, message_id: q.message.message_id, reply_markup: { inline_keyboard: [] } }).catch(() => {});
+    await tg('sendMessage', { chat_id: chat, reply_to_message_id: q.message.message_id, text: texto });
+    return;
+  }
   const r = await decide(accion, id, q.from?.first_name || 'alguien', chat, q.message.message_id, extra);
   await contesta(q, r || 'Listo');
   // los botones de cambio rápido no cierran el preview; los de decidir sí (y el de elegir hora se borra al usarlo)
@@ -323,6 +381,7 @@ async function decide(accion, id, quien, chat, responderA, extra) {
   const decir = (text, botones) => tg('sendMessage', { chat_id: chat, reply_to_message_id: responderA, text, ...(botones ? { reply_markup: { inline_keyboard: [botones] } } : {}) });
   const no = async (text) => { await decir(text); return text; };
   if (!prev) return no('No encuentro ese preview.');
+  if (prev.marca === 'ano' && !['foto', 'corto', 'no'].includes(accion)) return no('En el fanclub no publico nada: las piezas las suben ustedes desde la app.');
   const carpeta = join(RAIZ, prev.carpeta);
   const aprobado = existsSync(join(DIR, `${id}.aprobado.json`)) ? lee(`${id}.aprobado.json`) : null;
   if (existsSync(join(carpeta, 'publicado.json'))) return no('Ese ya salió publicado.');
@@ -411,6 +470,7 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.preview\.json$/.test(n))) 
   }
   // post cambiado: se decide otra vez (también si lo habían descartado o lo iban a subir a mano)
   for (const s of ['manual.json', 'descartado.json']) if (existsSync(join(DIR, `${id}.${s}`))) unlinkSync(join(DIR, `${id}.${s}`));
+  if (prev.marca === 'ano') { await previewAno(id, f, prev, chat, carpeta); continue; }
   const slides = slidesDe(carpeta);
   // album: para saber a qué post responden. Si el álbum ya salió y falló el mensaje de los botones, no se vuelve a mandar
   const { ids: album, pesados } = prev.album_enviado ? { ids: prev.album_enviado, pesados: [] } : await mandaArchivos(chat, carpeta, slides);
@@ -437,6 +497,27 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.preview\.json$/.test(n))) 
   escribe(`${id}.preview.enviado.json`, { ...prev, chat, mensaje: msj.message_id, album });
   unlinkSync(join(DIR, f));
   console.log(`preview enviado: ${id} (${slides.length} slides)`);
+  movimiento = true;
+}
+
+// piezas del fanclub: en calidad completa (como archivo), el reel aparte, la leyenda ES/PT y botones de cambio rápido
+async function previewAno(id, f, prev, chat, carpeta) {
+  const slides = readdirSync(carpeta).filter((n) => /^slide-\d+\.jpg$/.test(n)).sort();
+  const { ids: album } = prev.album_enviado ? { ids: prev.album_enviado } : await mandaArchivos(chat, carpeta, slides, true);
+  if (!prev.album_enviado) escribe(f, { ...prev, album_enviado: album });
+  if (existsSync(join(carpeta, 'reel.mp4')) && !prev.reel_enviado) {
+    const r = await tg('sendVideo', { chat_id: chat, supports_streaming: 'true', caption: '🎬 Reel (súbanlo aparte; si quieren, pónganle una canción desde la app)' }, { video: join(carpeta, 'reel.mp4') })
+      .catch(async (e) => { await tg('sendMessage', { chat_id: chat, text: `⚠️ No pude mandar el reel: ${e.message}` }); return null; });
+    if (r) album.push(r.message_id);
+    escribe(f, { ...lee(f), reel_enviado: true });
+  }
+  const leyenda = existsSync(join(carpeta, 'leyenda.txt')) ? readFileSync(join(carpeta, 'leyenda.txt'), 'utf8').trim() : '(sin leyenda)';
+  const texto = `🎌 Listo para el fanclub: ${prev.titular || basename(carpeta)}\n${slides.length > 1 ? `Carrusel de ${slides.length} slides (súbanlas en orden)` : 'Post de una imagen'}${existsSync(join(carpeta, 'reel.mp4')) ? ' + reel' : ''}. No publico nada: lo suben ustedes.\n${prev.nota ? `📝 ${prev.nota}\n` : ''}Para cambios, respóndanme con lo que quieren.\n\n—— Leyenda ——\n${leyenda}`;
+  const msj = await tg('sendMessage', { chat_id: chat, text: texto.slice(0, 4000), disable_web_page_preview: true,
+    reply_markup: { inline_keyboard: [[{ text: '🖼 Otra foto', callback_data: `foto:${id}` }, { text: '✂️ Más corto', callback_data: `corto:${id}` }, { text: '❌ Descartar', callback_data: `no:${id}` }]] } });
+  escribe(`${id}.preview.enviado.json`, { ...prev, chat, mensaje: msj.message_id, album });
+  unlinkSync(join(DIR, f));
+  console.log(`piezas del fanclub enviadas: ${id} (${slides.length} slides)`);
   movimiento = true;
 }
 

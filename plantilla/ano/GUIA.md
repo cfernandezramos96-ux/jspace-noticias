@@ -1,0 +1,73 @@
+# AnoFanclub Latam · cómo armar una noticia de ano
+
+Fanclub NO oficial de la cantante japonesa ano (あの / あのちゃん) para Latinoamérica: @anofanclub.latam. Pedido con
+`"marca": "ano"` en `noticias/entrada/<id>.json` (viene del grupo del fanclub o de su radar). Kazuo, 11 dic 2026.
+
+**Lo que NO se hace:** nunca se publica ni se programa (ni `programado.json`, ni `publicar.mjs`, ni Metricool). El
+bot solo manda las piezas al grupo y el fanclub las sube a mano. Nunca se usa la plantilla ni el logo de JSpace.
+
+## Pasos
+1. Lee el pedido. Si trae `tuits` (el bot ya leyó X), el tuit oficial de ano o de su equipo es fuente primaria; sus
+   fotos y video ya están en `archivos`. Si es un link de prensa o del radar, confírmalo en una fuente seria (Toy's
+   Factory, Natalie, Oricon, Billboard Japan, Real Sound). Nunca inventes datos; rumores no.
+2. Carpeta `noticias/ano/AAAA-MM-DD-slug/` (fecha de Bogotá). Copia ahí las imágenes y el video.
+3. Imágenes: portada del single, foto de prensa o visual oficial en alta. Nunca fotos de fans. Mira las candidatas con
+   Read y elige.
+4. Escribe `noticia.json` (formato abajo) y `leyenda.txt`.
+5. `node scripts/ano-render.mjs noticias/ano/<carpeta>`. Si termina con código 3, algo se sale: acorta ese texto y
+   repite. Abre `hoja.png` con Read: nada cortado, caras completas, el portugués sin pisar nada.
+6. Deja `noticias/entrada/<id>.preview.json`:
+   `{ "marca": "ano", "carpeta": "noticias/ano/<carpeta>", "titular": "…", "nota": "opcional" }` (sin hora ni franja).
+   Commit y push. El bot manda las slides en calidad completa, el reel y la leyenda.
+7. Corrección (`tipo: instruccion` con `marca: ano`): cambia lo pedido en la misma carpeta, vuelve a renderizar y deja
+   otro `<id-del-preview>.preview.json` con `"marca": "ano"`.
+
+## Formato: ¿post o carrusel?
+- **Post (1 slide `noticia`)**: un solo hecho (single, colaboración, fecha, anuncio).
+- **Carrusel (`portada` + `dato`… + `cierre`)**: varios hechos (agenda del mes, gira con fechas, resumen) o una noticia
+  con mucho que contar. 4 a 7 slides.
+- **Reel**: siempre que la noticia traiga video (MV, tráiler, clip de un show, video del tuit). Clip de 20-30 s desde
+  la parte más fuerte; el script normaliza el audio. Sin video, no hay reel.
+
+## Idiomas
+Todo va en **español y portugués de Brasil** en la misma pieza: `[es, pt]`. Un solo texto (sin lista) sirve para los
+dos: úsalo solo para nombres propios (títulos de canciones, bandas). Portugués natural de Brasil, no traducción
+palabra por palabra: «lança em», «clipe», «show», «fã-clube», «a ano» (con artículo). Español neutro latino. Tono de
+fan informado: cercano, sin exageraciones ni emojis en las slides.
+
+## noticia.json
+```json
+{
+  "titular": "ano canta en «BYE LIE», el nuevo single de Paledusk",
+  "link": "https://…",
+  "slides": [
+    { "tipo": "noticia", "imagen": "byelie.jpg", "encuadre": "50% 50%", "forma": "cuadrada|vertical", "tinte": false,
+      "etiqueta": ["COLABORACIÓN", "COLABORAÇÃO"], "fecha": "16.12", "cuando": ["sale", "lança"],
+      "titulo": "BYE LIE", "subtitulo": "PALEDUSK × ANO",
+      "texto": ["Nuevo single de Paledusk con ano de invitada · sale el 16.12", "Novo single do Paledusk com a ano de convidada · lança em 16.12"] }
+  ],
+  "reel": { "video": "clip.mp4", "desde": 5, "segundos": 30, "numero": 1, "etiqueta": ["NUEVO MV", "NOVO CLIPE"],
+    "titulo": "LOVE NI DIVE", "texto": ["NUEVO MV CON SU SHOW EN COREA", "NOVO CLIPE COM SEU SHOW NA COREIA"],
+    "nota": ["Dirigido por Cyran", "Direção de Cyran"] }
+}
+```
+Tipos de slide:
+- `noticia`: foto + etiqueta + `fecha` grande (opcional) + `cuando`; `titulo` (muy corto, 1-3 palabras: nombre de la
+  canción o del evento), `subtitulo` opcional, `texto` de una o dos líneas.
+- `portada`: `imagen`, `etiqueta`, `grande` (cifra o palabra corta, opcional), `mini` [es, pt], `titulo` [es, pt].
+- `dato`: `fecha` (o cifra) grande, `imagen`, `etiqueta`, `titulo`, `subtitulo` opcional, `texto` [es, pt] de 1-3
+  líneas. `**palabra**` resalta (rojo en español, blanco en portugués).
+- `cierre`: `titulo` [es, pt] con « / » para partir renglones («¿CUÁL ESPERAS / MÁS?»), `lista` de 3 pares [es, pt].
+  Por defecto: «ÚNETE AL / FANCLUB», guarda, comenta, síguenos.
+- Fotos: `"tinte": true` para fotos en vivo o de prensa de ano (blanco y negro con celeste, el estilo del fanclub);
+  portadas de singles y visuales a color (sin tinte). `"forma": "vertical"` para imágenes verticales.
+- Reel: video horizontal → tarjeta sobre el mismo video desenfocado; vertical → a sangre. `numero` = siguiente número
+  de reel (cuenta las carpetas con reel en `noticias/ano/`).
+
+## leyenda.txt
+```
+🇪🇸 <2-3 frases: el hecho, la fecha y una pregunta para comentar>
+🇧🇷 <lo mismo en portugués de Brasil>
+
+#ano #あの #anofanclub <1-2 más: canción o artista invitado>
+```
