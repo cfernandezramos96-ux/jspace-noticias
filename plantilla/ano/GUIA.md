@@ -7,7 +7,8 @@ Fanclub NO oficial de la cantante japonesa ano (あの / あのちゃん) para L
 `programado.json`, ni `publicar.mjs` a mano, ni Metricool). El bot manda el preview al grupo del fanclub; cuando alguien
 toca «✅ Aprobar y publicar», el bot deja `programado.json` con la hora de ese momento y la rutina de publicar lo saca con
 `publicar.mjs --cola`, que ya publica las carpetas de `noticias/ano/` en @anofanclub.latam y en la página «Ano-chan
-Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el reel (Instagram y Facebook). Pon
+Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el reel (Instagram y Facebook). En el
+fanclub el reel sale NORMAL al feed, nunca como reel de prueba (trial) como en JSpace (Kazuo, 11 dic 2026). Pon
 `"marca": "ano"` en noticia.json. Nunca se usa la plantilla ni el logo de JSpace.
 
 ## Pasos
@@ -17,10 +18,18 @@ Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el ree
 2. Carpeta `noticias/ano/AAAA-MM-DD-slug/` (fecha de Bogotá). Copia ahí las imágenes y el video.
 3. Imágenes: portada del single, foto de prensa o visual oficial en alta. Nunca fotos de fans. Mira las candidatas con
    Read y elige.
-   **Si la noticia no trae foto ni imagen propia** (Kazuo, 11 dic 2026), usa otra foto oficial de ano: fotos de prensa
-   (Toy's Factory, Natalie, Oricon, WWDJAPAN, Billboard Japan), sesiones de sus singles, fotos de sus conciertos. **No
-   repitas siempre la misma:** antes de elegir, mira las imágenes de las últimas 10 carpetas de `noticias/ano/` y usa
-   una que no salga ahí. Que sea de la época más reciente posible y que se le vea bien la cara.
+   **Si la noticia no trae foto ni imagen propia** (Kazuo, 11 dic 2026), usa PRIMERO el banco
+   `noticias/ano/fotos/` (fotos oficiales 2024-2026: prensa, visuales, MV y en vivo; nada de cuando era muy joven):
+   - `fotos.json` trae por foto `archivo`, `fuente`, `año`, `orientacion`, `descripcion`, `encuadre` (cópialo tal cual
+     a `"encuadre"` en noticia.json) y `portada_sangre` (`true` = sirve para la portada `"estilo": "foto"`).
+   - **No repitas:** antes de elegir, junta las imágenes de las últimas 10 carpetas de `noticias/ano/` (por fecha del
+     nombre; `ls -d noticias/ano/20* | sort | tail -10`) y descarta las del banco que ya salgan ahí (mismo nombre de
+     archivo). Entre las que quedan, la más reciente que le vaya al tema (en vivo para shows, foto de artista para
+     lanzamientos).
+   - Cópiala a la carpeta de la noticia con su mismo nombre (así la próxima vez se ve que ya se usó).
+   - Si en el banco no queda ninguna que sirva, busca otra oficial (Toy's Factory, Natalie, Oricon, WWDJAPAN,
+     Billboard Japan, Real Sound): cara bien visible, mínimo 1080 de ancho, lo más reciente posible. Si es buena,
+     súmala al banco y a `fotos.json` en el mismo commit.
 4. Escribe `noticia.json` (formato abajo) y `leyenda.txt`.
 5. `node scripts/ano-render.mjs noticias/ano/<carpeta>`. Si termina con código 3, algo se sale: acorta ese texto y
    repite. Abre `hoja.png` con Read: nada cortado, caras completas, el portugués sin pisar nada.

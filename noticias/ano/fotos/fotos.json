@@ -1,0 +1,245 @@
+{
+ "nota": "Banco de fotos oficiales de ano (prensa, visuales, MV y en vivo de fotógrafos oficiales; nunca de fans). Úsalas cuando la noticia no trae imagen propia y sin repetir las de las últimas 10 carpetas de noticias/ano/. portada_sangre = sirve para la portada \"estilo\": \"foto\" (vertical y ≥1080 de ancho). Encuadre = valor para \"encuadre\" en noticia.json.",
+ "fotos": [
+  {
+   "archivo": "2026-billboard-estrella.jpg",
+   "fuente": "https://www.billboard-japan.com/special/detail/5306",
+   "año": 2026,
+   "tamaño": "1548x1161",
+   "orientacion": "horizontal",
+   "descripcion": "sesión de prensa (Billboard Japan), cuerpo entero, fondo celeste",
+   "encuadre": "50% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-billboard-brazos.jpg",
+   "fuente": "https://www.billboard-japan.com/special/detail/5306",
+   "año": 2026,
+   "tamaño": "1548x1161",
+   "orientacion": "horizontal",
+   "descripcion": "sesión de prensa (Billboard Japan), brazos abiertos",
+   "encuadre": "50% 25%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-billboard-gorro.jpg",
+   "fuente": "https://www.billboard-japan.com/special/detail/5306",
+   "año": 2026,
+   "tamaño": "1548x1161",
+   "orientacion": "horizontal",
+   "descripcion": "sesión de prensa (Billboard Japan), agachada con gorro",
+   "encuadre": "50% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-10-realsound-azul-1.jpg",
+   "fuente": "https://realsound.jp/2026/10/post-2540220.html",
+   "año": 2026,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "entrevista Real Sound, luz azul, medio cuerpo",
+   "encuadre": "40% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-10-realsound-azul-2.jpg",
+   "fuente": "https://realsound.jp/2026/10/post-2540220.html",
+   "año": 2026,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "entrevista Real Sound, luz azul, de frente",
+   "encuadre": "50% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-10-realsound-azul-vertical.jpg",
+   "fuente": "https://realsound.jp/2026/10/post-2540220.html",
+   "año": 2026,
+   "tamaño": "1200x1800",
+   "orientacion": "vertical",
+   "descripcion": "entrevista Real Sound, cuerpo entero vertical",
+   "encuadre": "50% 20%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "2026-10-realsound-azul-sentada.jpg",
+   "fuente": "https://realsound.jp/2026/10/post-2540220.html",
+   "año": 2026,
+   "tamaño": "2000x1334",
+   "orientacion": "horizontal",
+   "descripcion": "entrevista Real Sound, sentada, cara a la izquierda",
+   "encuadre": "35% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-09-spotify-acustico.jpg",
+   "fuente": "https://realsound.jp/2026/09/post-2538565.html",
+   "año": 2026,
+   "tamaño": "1200x675",
+   "orientacion": "horizontal",
+   "descripcion": "sesión acústica Spotify «BLUE? It's Okay», con guitarra",
+   "encuadre": "68% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-06-artista-azul.jpg",
+   "fuente": "https://realsound.jp/2026/06/post-2411241.html",
+   "año": 2026,
+   "tamaño": "1200x900",
+   "orientacion": "horizontal",
+   "descripcion": "foto de artista nueva (jun 2026, «Keroro»), primer plano con las manos, fondo celeste",
+   "encuadre": "50% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-03-tiktok-evento.jpg",
+   "fuente": "https://realsound.jp/2026/03/post-2329208.html",
+   "año": 2026,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "evento de prensa TikTok LIVE, de pie con micrófono",
+   "encuadre": "50% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2026-01-picaresque-rojo.jpg",
+   "fuente": "https://realsound.jp/2026/01/post-2273731.html",
+   "año": 2026,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "visual de «Picaresque Hero» (TRIGUN STARGAZE), fondo rojo",
+   "encuadre": "50% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-12-cono.jpg",
+   "fuente": "https://realsound.jp/2025/12/post-2242389.html",
+   "año": 2025,
+   "tamaño": "1200x802",
+   "orientacion": "horizontal",
+   "descripcion": "foto de artista, agachada junto a un cono",
+   "encuadre": "45% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-09-velo.jpg",
+   "fuente": "https://realsound.jp/2025/09/post-2146276.html",
+   "año": 2025,
+   "tamaño": "1200x675",
+   "orientacion": "horizontal",
+   "descripcion": "foto de artista (gira de salas / «KILL LOVE»), con velo",
+   "encuadre": "45% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-07-live-rojo.jpg",
+   "fuente": "https://realsound.jp/2025/07/post-2088572.html",
+   "año": 2025,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "en vivo (BONE BORN BOMB TOUR), cantando, luz roja",
+   "encuadre": "20% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-07-live-microfono.jpg",
+   "fuente": "https://realsound.jp/2025/07/post-2088572.html",
+   "año": 2025,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "en vivo (BONE BORN BOMB TOUR), primer plano con micrófono",
+   "encuadre": "30% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-07-live-guitarra.jpg",
+   "fuente": "https://realsound.jp/2025/07/post-2088572.html",
+   "año": 2025,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "en vivo (BONE BORN BOMB TOUR), con guitarra; su cara también en la pantalla",
+   "encuadre": "20% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-06-bone-born-bomb.jpg",
+   "fuente": "https://realsound.jp/2025/06/post-2048297.html",
+   "año": 2025,
+   "tamaño": "1200x900",
+   "orientacion": "horizontal",
+   "descripcion": "foto de artista de «BONE BORN BOMB», fondo claro dibujado",
+   "encuadre": "40% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-02-sofa-azul.jpg",
+   "fuente": "https://realsound.jp/2025/02/post-1927229.html",
+   "año": 2025,
+   "tamaño": "1200x804",
+   "orientacion": "horizontal",
+   "descripcion": "foto de artista («Kono Sekai ni Futari Dake»), agachada, fondo oscuro",
+   "encuadre": "50% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2025-02-fondo-blanco.jpg",
+   "fuente": "https://realsound.jp/2025/02/post-1917402.html",
+   "año": 2025,
+   "tamaño": "1200x900",
+   "orientacion": "horizontal",
+   "descripcion": "fondo blanco, agachada, mano al frente",
+   "encuadre": "50% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2024-09-ranma-visual.jpg",
+   "fuente": "https://realsound.jp/2024/09/post-1794197.html",
+   "año": 2024,
+   "tamaño": "1200x827",
+   "orientacion": "horizontal",
+   "descripcion": "visual de «Iinazukkyun» (OP de «Ranma ½»), rosa",
+   "encuadre": "45% 30%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2024-08-mv-azul.jpg",
+   "fuente": "https://realsound.jp/2024/08/post-1752564.html",
+   "año": 2024,
+   "tamaño": "1200x897",
+   "orientacion": "horizontal",
+   "descripcion": "fotograma oficial del MV «Aishiteru, Nante ne.», cara y reflejo, azul",
+   "encuadre": "20% 40%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "2024-03-live-zepp.jpg",
+   "fuente": "https://realsound.jp/2024/03/post-1589698.html",
+   "año": 2024,
+   "tamaño": "1200x800",
+   "orientacion": "horizontal",
+   "descripcion": "en vivo (Nekohaki Gokuraku Tour, Zepp Haneda), traje de colores",
+   "encuadre": "50% 35%",
+   "portada_sangre": false
+  },
+  {
+   "archivo": "fanclub-guitarra.jpg",
+   "fuente": "carpeta del fanclub en el PC de Kazuo (origen sin anotar)",
+   "año": null,
+   "tamaño": "1366x2048",
+   "orientacion": "vertical",
+   "descripcion": "en vivo con guitarra, vertical, cara arriba",
+   "encuadre": "50% 18%",
+   "portada_sangre": true
+  },
+  {
+   "archivo": "fanclub-set-celeste.jpg",
+   "fuente": "carpeta del fanclub en el PC de Kazuo (origen sin anotar)",
+   "año": null,
+   "tamaño": "2048x1366",
+   "orientacion": "horizontal",
+   "descripcion": "en un set con buzo celeste, sujeto a la izquierda",
+   "encuadre": "28% 40%",
+   "portada_sangre": false
+  }
+ ]
+}
