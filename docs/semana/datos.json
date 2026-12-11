@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T17:31:58.292Z",
+  "actualizado": "2026-12-11T20:03:02.519Z",
   "posts": [
     {
       "externo": true,
@@ -2636,15 +2636,20 @@
       "carpeta": "noticias/2026-12-11-babymetal-polyphia",
       "titular": "BABYMETAL: Polyphia publica el video del solo de guitarra de «Sunset Kiss», nominada al Grammy",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-11T20:00:00.000Z",
+      "hora": "2026-12-11T20:01:57.524Z",
       "programado": "2026-12-11T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-11-babymetal-polyphia/slide-01.jpg",
-      "video": true
+      "video": true,
+      "ig": "https://www.instagram.com/p/Dg0ii5JCDts/",
+      "fb": "https://www.facebook.com/reel/4495756073970586/",
+      "fb_tipo": "reel",
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-11-black-night-parade",
