@@ -1,0 +1,16 @@
+{
+ "marca": "ano",
+ "titular": "«ano 50+1 exhibition»: exposición de ano en Ikebukuro PARCO",
+ "link": "https://www.wwdjapan.com/articles/2569309",
+ "slides": [
+  {"tipo": "portada", "imagen": "A_4274_t_cmyk.jpg", "encuadre": "50% 25%", "etiqueta": ["EXPOSICIÓN", "EXPOSIÇÃO"], "grande": "22.01",
+   "titulo": ["ANO 50+1 EN PARCO", "ANO 50+1 NO PARCO"], "mini": ["20 trajes y fotos en Tokio", "20 figurinos e fotos em Tóquio"]},
+  {"tipo": "imagen", "imagen": "ano_ex_kv_tate.jpg", "etiqueta": ["EL AFICHE", "O CARTAZ"],
+   "texto": ["Del **22 de enero al 15 de febrero de 2027** en Ikebukuro PARCO FACTORY (piso 7), Tokio.", "De **22 de janeiro a 15 de fevereiro de 2027** no Ikebukuro PARCO FACTORY (7º andar), Tóquio."]},
+  {"tipo": "dato", "fecha": "51 LOOKS", "imagen": "A_1106_t_cmyk.jpg", "forma": "vertical", "encuadre": "50% 20%", "etiqueta": ["EL LIBRO", "O LIVRO"], "titulo": "ANO 50+1 LOOKS",
+   "texto": ["50 trajes de sus clips y shows de 2020 a 2026, y 1 nuevo creado con dibujos de ano.", "50 figurinos dos clipes e shows de 2020 a 2026, e 1 novo criado com desenhos da ano."]},
+  {"tipo": "dato", "fecha": "24.12", "imagen": "A_5115_t_cmyk.jpg", "forma": "vertical", "encuadre": "50% 30%", "etiqueta": ["ENTRADAS", "INGRESSOS"], "titulo": "DESDE ¥1.500",
+   "texto": ["Venta general en PIA desde el **24/12**. Con el libro: ¥6.120 (algunos firmados por ano, al azar).", "Venda geral na PIA a partir de **24/12**. Com o livro: ¥6.120 (alguns autografados pela ano, ao acaso)."]},
+  {"tipo": "cierre", "titulo": ["¿IRÍAS A / VERLA?", "VOCÊ IRIA / VER?"], "lista": [["guarda las fechas", "salve as datas"], ["comenta qué look prefieres", "comente qual look prefere"], ["síguenos: @anofanclub.latam", "siga a gente: @anofanclub.latam"]]}
+ ]
+}

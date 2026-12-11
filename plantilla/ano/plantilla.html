@@ -173,7 +173,7 @@ const TIPOS = {
     const et = etiquetas(d.etiqueta); if (et) fl.append(et);
     const maxW = 900, maxH = (d.texto ? 640 : 800) - (d.titulo ? 110 : 0);
     const k = Math.min(maxW / d._ancho, maxH / d._alto);
-    fl.append(FOTO({ ...d, encuadre: 'center' }, Math.round(d._ancho * k), Math.round(d._alto * k), base));
+    fl.append(FOTO({ ...d, encuadre: 'center' }, Math.round(d._ancho * k), Math.round(d._alto * k), base)); fl.lastChild.dataset.cinta = 'abajo'; // la imagen oficial lleva texto arriba: la cinta va abajo a la izquierda
     if (d.titulo) fl.append(P(d.titulo, '', 90, { min: 50 }));
     if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 25, { cls: '' }));
     capa.append(fl, pie());
@@ -287,6 +287,7 @@ window.arma = async (n, base) => {
     const o = sec.getBoundingClientRect(), capa = sec.querySelector('.capa');
     sec.querySelectorAll('[data-foto]').forEach((f, j) => {
       const r = f.getBoundingClientRect();
+      if (f.dataset.cinta === 'abajo') { capa.append(h('div', 'cinta', '', `left:${r.left - o.left - 50}px;top:${r.bottom - o.top - 40}px;transform:rotate(32deg)`)); return; }
       capa.append(h('div', 'cinta', '', j % 2 ? `left:${r.left - o.left - 60}px;top:${r.top - o.top + 10}px;transform:rotate(-32deg)` : `left:${r.right - o.left - 120}px;top:${r.top - o.top - 22}px;transform:rotate(30deg)`));
     });
     const tx = sec.querySelector('.flujo .t:not(.p)');
