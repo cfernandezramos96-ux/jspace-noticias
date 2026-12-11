@@ -192,7 +192,8 @@ async function reelAno(carpeta, registro, leyenda) {
 // (Kazuo, 4 nov 2026, prueba de un mes) Los seguidores ven el carrusel; el reel sale a buscar gente nueva. Se queda
 // como reel de prueba para siempre: graduation_strategy MANUAL y NUNCA se gradúa (ni a mano). Los reels de prueba
 // no admiten collab. noticia.json "reel_prueba": false lo apaga para un post.
-const REELS_PRUEBA = Date.now() < Date.parse('2026-12-04T05:00:00Z');
+// Prueba terminada (4 nov - 4 dic 2026): llegaron a ~10× más gente que los carruseles; Kazuo, 11 dic 2026: siguen sin fecha de fin.
+const REELS_PRUEBA = true;
 async function reelDePrueba(carpeta, registro, leyenda) {
   let n = {}; try { n = JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8')); } catch {}
   const reel = join(carpeta, 'reel.mp4');

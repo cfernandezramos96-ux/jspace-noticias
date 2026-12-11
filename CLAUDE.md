@@ -84,7 +84,7 @@ vertical, `historia.jpg`; la API no pone stickers). El informe del lunes 16 de n
 visitas al perfil si hay métricas; si no, likes de los posts con historia frente a los de antes) y pregunta al grupo
 si seguimos. El 18 se apagan solas.
 
-**Reels de prueba en Instagram (prueba de un mes, 4 nov - 4 dic 2026; Kazuo):** solo los ven quienes NO siguen la
+**Reels de prueba en Instagram (Kazuo; probados del 4 nov al 4 dic 2026, llegaron a ~10× más gente que los carruseles, y desde el 11 dic 2026 siguen sin fecha de fin):** solo los ven quienes NO siguen la
 cuenta; los seguidores ven el carrusel. NUNCA se gradúan para que los vean todos: se quedan como reels de prueba.
 - **Post con video:** automático. `publicar.mjs` sube el `reel.mp4` (el mismo de Facebook) como reel de prueba
   después del carrusel. No admite collab; `"reel_prueba": false` en noticia.json lo apaga.
@@ -172,7 +172,7 @@ Nada de notas de prensa local que solo mencionan «manga» o «anime» de pasada
 avisa al grupo «🔥 ¿Lo armo?» cuando sale algo de los nombres de `noticias/radar.json` (máx. 6 al día).
 También lee cuentas oficiales de X (`radar.json` → `x.cuentas`, por fxtwitter, gratis; máx. 3 avisos de X al día dentro de los 6):
 un «Ármalo» de X llega con el tuit, sus fotos y su video (fuente primaria). fxtwitter solo resuelve algunas cuentas
-(11 dic 2026: 7 de 42 probadas); `x.propuesta` espera el OK de Kazuo.
+(11 dic 2026: 7 de 42 probadas, todas de J-music; Kazuo las aprobó).
 Si alguien toca «Ármalo», llega como un pedido normal (tipo noticia): ármalo con la skill y manda el preview. Los links
 de Google Noticias redirigen: si no abren, busca la nota por el titular. Los lunes, con el informe, ajusta la lista de
 nombres de `noticias/radar.json` según lo que funcione.

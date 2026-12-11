@@ -157,43 +157,35 @@
     "決定"
   ],
   "x": {
-    "nota": "Cuentas oficiales de X que lee scripts/radar.mjs con fxtwitter (Kazuo, 11 dic 2026). Solo se leen las de «cuentas»; «propuesta» espera su OK. fxtwitter solo resuelve algunas cuentas (11 dic 2026: de 40 probadas, 5): las que fallan se saltan. Un tuit avisa si trae una de «claves».",
-    "cuentas": [],
-    "propuesta": [
+    "nota": "Cuentas oficiales de X que lee scripts/radar.mjs con fxtwitter (aprobadas por Kazuo, 11 dic 2026). fxtwitter solo resuelve algunas cuentas (11 dic 2026: 7 de 42 probadas; no lee estudios ni la mayoría de animes): las que fallan se saltan. Un tuit avisa si trae una de «claves».",
+    "cuentas": [
       {
         "cuenta": "hachi_08",
-        "nombre": "Kenshi Yonezu",
-        "lee": true
+        "nombre": "Kenshi Yonezu"
       },
       {
         "cuenta": "YOASOBI_staff",
-        "nombre": "YOASOBI",
-        "lee": true
+        "nombre": "YOASOBI"
       },
       {
         "cuenta": "KingGnu_JP",
-        "nombre": "King Gnu",
-        "lee": true
+        "nombre": "King Gnu"
       },
       {
         "cuenta": "RADWIMPS",
-        "nombre": "RADWIMPS",
-        "lee": true
+        "nombre": "RADWIMPS"
       },
       {
         "cuenta": "utadahikaru",
-        "nombre": "Utada Hikaru",
-        "lee": true
+        "nombre": "Utada Hikaru"
       },
       {
         "cuenta": "BABYMETAL_JAPAN",
-        "nombre": "BABYMETAL",
-        "lee": true
+        "nombre": "BABYMETAL"
       },
       {
         "cuenta": "ONEOKROCK_japan",
-        "nombre": "ONE OK ROCK",
-        "lee": true
+        "nombre": "ONE OK ROCK"
       }
     ],
     "claves": [
