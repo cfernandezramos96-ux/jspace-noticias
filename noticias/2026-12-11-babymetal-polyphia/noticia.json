@@ -18,6 +18,14 @@
       "texto": "El tema de BABYMETAL compite en los Grammy."
     },
     {
+      "tipo": "video",
+      "imagen": "trio.jpg",
+      "etiqueta": "Video · Polyphia",
+      "titulo": "El solo de **«Sunset Kiss»**",
+      "texto": "Tim Henson y Scott LePage tocan la guitarra del tema de BABYMETAL.",
+      "creditos": "Video: canal oficial de Polyphia"
+    },
+    {
       "tipo": "poster",
       "imagen": "album.jpg"
     },
