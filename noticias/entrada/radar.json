@@ -20,7 +20,8 @@
     "f7b230fcc3": "2026-12-09T05:03:33.297Z",
     "7bae454a5f": "2026-12-10T10:49:56.548Z",
     "dc1d59bebd": "2026-12-10T10:49:56.548Z",
-    "a7f034a265": "2026-12-11T06:10:09.329Z"
+    "a7f034a265": "2026-12-11T06:10:09.329Z",
+    "815651d88b": "2026-12-11T14:28:18.001Z"
   },
   "pendientes": {
     "7bae454a5f": {
@@ -40,10 +41,16 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRbDgtT0h4Q2N0THZQbWh2b3N0UVRCTVNsenFLVTRrdDE0bXJGTm0wd21ldlp6M2NqSFN4bmdOU0xTZmd1Q0VGWWt6ZEw?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-11T06:10:09.329Z"
+    },
+    "815651d88b": {
+      "titulo": "「劇場版 薬屋のひとりごと」米津玄師が猫猫を描き下ろし、主題歌ジャケット公開 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtU2d5U0VqSG0tU0NQakdlZlN2Ql9MbGJHVnJtS3ZzSHN2YlFacFN6Q211UjdsdGhHYU5BWTVfWm1UdlR0RFF2OTBBSFI?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-11T14:28:18.001Z"
     }
   },
   "dia": "2026-12-11",
-  "avisos": 1,
+  "avisos": 2,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -64,10 +71,32 @@
       "gn451cca47e7": "2026-12-11T08:24:29.658Z",
       "gn3b19eb8706": "2026-12-11T08:24:29.658Z",
       "gnb2f963c1a9": "2026-12-11T08:24:29.658Z",
-      "gn9bcf529af6": "2026-12-11T08:24:29.658Z"
+      "gn9bcf529af6": "2026-12-11T08:24:29.658Z",
+      "ytGpf2Iuj05NI": "2026-12-11T14:28:20.184Z",
+      "gn9d03b5a262": "2026-12-11T14:28:20.184Z",
+      "gn6a8591505a": "2026-12-11T14:28:20.185Z"
     },
-    "pendientes": {},
+    "pendientes": {
+      "ytGpf2Iuj05NI": {
+        "titulo": "🎬 #ano 「#ラブにダイブ」Music Video OUT NOW!!",
+        "link": "https://www.youtube.com/watch?v=Gpf2Iuj05NI",
+        "fuente": "YouTube oficial",
+        "fecha": "2026-12-11T14:28:20.185Z"
+      },
+      "gn9d03b5a262": {
+        "titulo": "あのちゃん「小物ほどキャンキャン吠える」相談者にパワフル助言「あいつら全員モブ」 (日刊スポーツ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDZOTE0xTTZDdUFVeXpIaC04NThnSHIwZXlta3RYZ2dyMUo1MS03X1NhT0Z4cUF0WGtSbmU3QVB4WER6SkZNNnFQUlc0X29KVmRWNnZSNVFmLTJhaDEyM2F6QUMwMnJIX1hQMTFQX19wSGhCMzJQLWwtSm8xSmtYMDJtWC1aV2tWMHNtWjl3?oc=5",
+        "fuente": "Yahoo!ニュース",
+        "fecha": "2026-12-11T14:28:20.401Z"
+      },
+      "gn6a8591505a": {
+        "titulo": "【画像】あのちゃん「小物ほどキャンキャン吠える」相談者にパワフル助言「あいつら全員モブ」 - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0XzdzZm02alNUMDRsVTJtUmxNdFB1OFV5clJIdWlnc0VIZHdrZG1tUW5KZWlyRlN2OWwzcU5abUxVV3dNM05PUTZoY0Vybzk0THBtS1ZhbzlWdmZTamFOMThRaWM2dzB1WTFhVkEzOWZVTkZFeVg5T0J3N2M?oc=5",
+        "fuente": "ライブドアニュース",
+        "fecha": "2026-12-11T14:28:20.801Z"
+      }
+    },
     "dia": "2026-12-11",
-    "avisos": 0
+    "avisos": 3
   }
 }
