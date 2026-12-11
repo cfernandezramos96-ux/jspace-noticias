@@ -17,6 +17,13 @@
    "texto": "Hikaru Nakamura, autora de Saint Young Men, ya tiene tráiler."
   },
   {
+   "tipo": "video",
+   "imagen": "trailer.png",
+   "encuadre": "50% 50%",
+   "titulo": "El **tráiler** del anime",
+   "creditos": "Video: LIDEN FILMS"
+  },
+  {
    "tipo": "poster",
    "imagen": "visual.png"
   },
