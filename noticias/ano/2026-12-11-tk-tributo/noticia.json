@@ -1,0 +1,59 @@
+{
+ "titular": "ano canta «first death» en el tributo por los 15 años de TK from Ling tosite Sigure",
+ "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7584",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "live.jpg",
+   "tinte": true,
+   "encuadre": "50% 30%",
+   "etiqueta": [
+    "TRIBUTO A TK",
+    "TRIBUTO AO TK"
+   ],
+   "grande": "23.12",
+   "titulo": [
+    "ANO CANTA «FIRST DEATH»",
+    "A ANO CANTA «FIRST DEATH»"
+   ],
+   "mini": [
+    "en el tributo a TK from Ling tosite Sigure",
+    "no tributo ao TK from Ling tosite Sigure"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "tribute.jpg",
+   "etiqueta": [
+    "EL ÁLBUM",
+    "O ÁLBUM"
+   ],
+   "titulo": "TRIBUTE TO KHAOS",
+   "texto": [
+    "Por los 15 años de TK from Ling tosite Sigure. Sale el **23.12** en digital.",
+    "Pelos 15 anos do TK from Ling tosite Sigure. Lança em **23.12** no digital."
+   ]
+  },
+  {
+   "tipo": "dato",
+   "fecha": "+ DAIDAI",
+   "etiqueta": [
+    "ARREGLO",
+    "ARRANJO"
+   ],
+   "titulo": "PALEDUSK",
+   "texto": [
+    "El guitarrista de Paledusk hizo el arreglo y toca la guitarra eléctrica en la versión de ano.",
+    "O guitarrista do Paledusk fez o arranjo e toca guitarra elétrica na versão da ano."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": [
+    "¿LA VAS A / ESCUCHAR?",
+    "VOCÊ VAI / OUVIR?"
+   ]
+  }
+ ],
+ "marca": "ano"
+}
