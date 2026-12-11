@@ -155,5 +155,75 @@
     "anuncia",
     "発表",
     "決定"
-  ]
+  ],
+  "x": {
+    "nota": "Cuentas oficiales de X que lee scripts/radar.mjs con fxtwitter (Kazuo, 11 dic 2026). Solo se leen las de «cuentas»; «propuesta» espera su OK. fxtwitter solo resuelve algunas cuentas (11 dic 2026: de 40 probadas, 5): las que fallan se saltan. Un tuit avisa si trae una de «claves».",
+    "cuentas": [],
+    "propuesta": [
+      {
+        "cuenta": "hachi_08",
+        "nombre": "Kenshi Yonezu",
+        "lee": true
+      },
+      {
+        "cuenta": "YOASOBI_staff",
+        "nombre": "YOASOBI",
+        "lee": true
+      },
+      {
+        "cuenta": "KingGnu_JP",
+        "nombre": "King Gnu",
+        "lee": true
+      },
+      {
+        "cuenta": "RADWIMPS",
+        "nombre": "RADWIMPS",
+        "lee": true
+      },
+      {
+        "cuenta": "utadahikaru",
+        "nombre": "Utada Hikaru",
+        "lee": true
+      },
+      {
+        "cuenta": "BABYMETAL_JAPAN",
+        "nombre": "BABYMETAL",
+        "lee": true
+      },
+      {
+        "cuenta": "ONEOKROCK_japan",
+        "nombre": "ONE OK ROCK",
+        "lee": true
+      }
+    ],
+    "claves": [
+      "解禁",
+      "決定",
+      "発表",
+      "公開",
+      "放送",
+      "配信開始",
+      "リリース",
+      "新曲",
+      "主題歌",
+      "PV",
+      "MV",
+      "特報",
+      "ティザー",
+      "キービジュアル",
+      "アニメ化",
+      "劇場版",
+      "映画化",
+      "ツアー",
+      "来日",
+      "海外公演",
+      "活動休止",
+      "解散",
+      "announce",
+      "new single",
+      "new album",
+      "trailer",
+      "world tour"
+    ]
+  }
 }

@@ -170,6 +170,9 @@ Nada de notas de prensa local que solo mencionan «manga» o «anime» de pasada
 **Radar de noticias (Kazuo, 4 nov 2026):** `.github/workflows/radar.yml` corre `scripts/radar.mjs` cada 2 horas, gratis
 (sin Claude): lee Anime News Network, Anime Corner, MyAnimeList y Natalie y
 avisa al grupo «🔥 ¿Lo armo?» cuando sale algo de los nombres de `noticias/radar.json` (máx. 6 al día).
+También lee cuentas oficiales de X (`radar.json` → `x.cuentas`, por fxtwitter, gratis; máx. 3 avisos de X al día dentro de los 6):
+un «Ármalo» de X llega con el tuit, sus fotos y su video (fuente primaria). fxtwitter solo resuelve algunas cuentas
+(11 dic 2026: 7 de 42 probadas); `x.propuesta` espera el OK de Kazuo.
 Si alguien toca «Ármalo», llega como un pedido normal (tipo noticia): ármalo con la skill y manda el preview. Los links
 de Google Noticias redirigen: si no abren, busca la nota por el titular. Los lunes, con el informe, ajusta la lista de
 nombres de `noticias/radar.json` según lo que funcione.

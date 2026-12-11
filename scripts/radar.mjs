@@ -1,5 +1,5 @@
 // radar.mjs · JSpace · vigía de noticias grandes, gratis (Kazuo, 4 nov 2026). Lo corre .github/workflows/radar.yml
-// cada 2 horas, sin Claude: lee RSS (Anime News Network, Anime Corner, MyAnimeList y Natalie) y busca los nombres de noticias/radar.json. Si encuentra algo nuevo, avisa al grupo con «🔥 ¿Lo
+// cada 2 horas, sin Claude: lee RSS (Anime News Network, Anime Corner, MyAnimeList y Natalie) y las cuentas oficiales de X de radar.json → "x" (fxtwitter), y busca los nombres de noticias/radar.json. Si encuentra algo nuevo, avisa al grupo con «🔥 ¿Lo
 // armo?» y un botón; solo si alguien toca «Ármalo» trabaja Claude (el bot lo manda a la rutina como un link más).
 // Sin prioridad para Colombia ni prensa colombiana (Kazuo, 25 nov 2026: llegaban notas como «alias Manga»). Máximo 3 avisos por vuelta y 6 al día, para no llenar el chat.
 //   node scripts/radar.mjs            → avisa al grupo (necesita TELEGRAM_TOKEN y TELEGRAM_CHAT_ID)
@@ -57,6 +57,34 @@ for (const [fuente, url] of FUENTES) {
     hallazgos.push({ clave, titulo, link, fuente, nombre });
   }
 }
+// Cuentas oficiales de X (Kazuo, 11 dic 2026): estudios, editoriales y artistas anuncian ahí antes que los medios.
+// Gratis y sin cuenta por api.fxtwitter.com/2/profile/<cuenta>/media (solo tuits con foto o video, que es como
+// anuncian). fxtwitter no resuelve todas las cuentas: la que falla se salta sin romper la vuelta. Lista y palabras en
+// noticias/radar.json → "x". La primera vez que se lee una cuenta solo memoriza; máx. 3 avisos de X al día (dentro de los 6).
+const X = LISTA.x || {};
+estado.x ??= {};
+if (estado.diaX !== hoy) { estado.diaX = hoy; estado.avisosX = 0; }
+for (const { cuenta, nombre } of X.cuentas || []) {
+  let res = [];
+  try {
+    const r = await fetch(`https://api.fxtwitter.com/2/profile/${cuenta}/media`, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; JSpaceRadar/1.0)' } });
+    res = r.ok ? (await r.json()).results || [] : []; if (!r.ok) console.log(`X @${cuenta}: ${r.status}`);
+  } catch (e) { console.log(`X @${cuenta}: ${e.message}`); }
+  if (!res.length) continue;
+  const nueva = !estado.x[cuenta] && !PRUEBA; estado.x[cuenta] = new Date().toISOString();
+  for (const t of res) {
+    if (t.author?.screen_name?.toLowerCase() !== cuenta.toLowerCase()) continue; // sin retuits
+    const clave = `x${t.id}`;
+    if (estado.vistos[clave] || Date.now() - new Date(t.created_at) > 12 * 3600e3) continue;
+    const texto = (t.text || '').replace(/https?:\/\/\S+/g, '').trim();
+    if (nueva) { estado.vistos[clave] = new Date().toISOString(); continue; }
+    if (!tiene(texto, X.claves || [])) continue;
+    const linea = texto.split('\n').map((l) => l.trim()).find((l) => l.replace(/[#【】\s]/g, '').length > 8) || texto;
+    hallazgos.push({ clave, titulo: linea.slice(0, 140), texto: texto.slice(0, 700), link: `https://x.com/${cuenta}/status/${t.id}`, fuente: `X @${cuenta}`, nombre, x: true });
+  }
+}
+// lo de X va primero: es lo que llega antes que los medios
+hallazgos.sort((a, b) => !!b.x - !!a.x);
 // un solo aviso por nombre en cada vuelta
 const vistos = new Set(), avisar = [];
 // 9 nov 2026: la misma noticia con otro titular en otra fuente salía como aviso nuevo en la vuelta siguiente
@@ -67,6 +95,7 @@ for (const h of hallazgos) {
   estado.vistos[h.clave] = new Date().toISOString();
   if (yaAvisado(h)) { console.log(`repetida, no aviso: ${h.titulo}`); continue; }
   if (PRIMERA || avisar.length >= 3 || estado.avisos + avisar.length >= 6) continue;
+  if (h.x && estado.avisosX + avisar.filter((a) => a.x).length >= 3) continue;
   const k = norm(h.nombre || h.titulo);
   if (vistos.has(k)) continue;
   vistos.add(k); avisar.push(h);
@@ -76,7 +105,8 @@ for (const h of avisar) {
   const texto = `🔥 Salió algo de ${h.nombre}\n${h.titulo}\n(${h.fuente})${h.link.includes('news.google.com') ? '' : ` ${h.link}`}\n¿Lo armo?`;
   console.log(texto.replace(/\n/g, ' · '));
   if (PRUEBA || !TOKEN || !GRUPO) continue;
-  estado.pendientes[h.clave] = { titulo: h.titulo, link: h.link, fuente: h.fuente, fecha: new Date().toISOString() };
+  estado.pendientes[h.clave] = { titulo: h.titulo, link: h.link, fuente: h.fuente, fecha: new Date().toISOString(), ...(h.x ? { texto: h.texto } : {}) };
+  if (h.x) estado.avisosX++;
   await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
     chat_id: GRUPO, text: texto, disable_web_page_preview: true,
     reply_markup: { inline_keyboard: [[{ text: '✅ Ármalo', callback_data: `radar:${h.clave}` }, { text: '❌ No', callback_data: `radarno:${h.clave}` }]] },

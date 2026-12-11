@@ -345,7 +345,12 @@ async function boton(q) {
     else if (!p) texto = 'Ese aviso ya venció. Si lo quieren, mándenme el link.';
     else {
       const pid = Date.now();
-      escribe(`${pid}.json`, { id: pid, tipo: 'noticia', chat, de: quien, texto: `Del radar de noticias: «${p.titulo}» (${p.fuente}). Si el link no abre (los de Google Noticias redirigen), busca la nota por el titular.`, links: [p.link], codigos: [], archivos: [], fecha: new Date().toISOString() });
+      // aviso de una cuenta oficial de X (radar.mjs → "x"): el tuit es la fuente primaria; va con su texto, fotos y video
+      const x = /(?:x|twitter)\.com\/\w+\/status\//.test(p.link) ? await leeTuits([p.link], pid) : { tuits: [], archivos: [] };
+      escribe(`${pid}.json`, { id: pid, tipo: 'noticia', chat, de: quien, texto: x.tuits.length || p.texto
+        ? `Del radar de X: tuit oficial de ${p.fuente.replace(/^X /, '')} (fuente primaria). «${p.texto || p.titulo}»`
+        : `Del radar de noticias: «${p.titulo}» (${p.fuente}). Si el link no abre (los de Google Noticias redirigen), busca la nota por el titular.`,
+      links: [p.link], codigos: [], archivos: x.archivos, ...(x.tuits.length ? { tuits: x.tuits } : {}), fecha: new Date().toISOString() });
       escribe(`radar-${id}.hecho.json`, { por: quien, armar: true, pedido: pid });
       nuevas++; movimiento = true;
       texto = `📥 ${quien} dijo que sí. Lo armo y les mando el preview para que lo aprueben.`;
