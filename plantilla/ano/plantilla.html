@@ -139,15 +139,38 @@ const TIPOS = {
   },
   // portada de carrusel
   portada(d, base, capa, i, total) {
+    if (d.estilo === 'foto') return TIPOS.portadaFoto(d, base, capa, i, total);
     capa.append(logo(171, 60, 22));
     const fl = h('div', 'flujo', '', 'top:190px');
-    const et = etiquetas(d.etiqueta); if (et) fl.append(et);
-    const lado = col(grande(d.grande, 300, 380));
-    fl.append(d.imagen ? fila(lado, FOTO(d, 500, 480, base)) : lado);
-    if (!d.imagen) fl.classList.add('centro');
+    const et = etiquetas(d.etiqueta);
+    // EQUILIBRIO (Kazuo, 11 dic 2026: «el peso queda muy fuerte a la derecha»): con foto, la etiqueta baja a la columna
+    // de la fecha, las dos columnas miden lo mismo (430 | 462) y van centradas una frente a la otra
+    if (d.imagen) {
+      const lado = col(et, grande(d.grande, 260, 430)); lado.style.cssText = 'flex:none;width:430px;align-self:center;gap:26px';
+      const f = FOTO(d, 462, 520, base); f.dataset.tope = 1.08;
+      const fi = fila(lado, f); fi.style.alignItems = 'center';
+      fl.append(fi);
+    } else { if (et) fl.append(et); fl.append(col(grande(d.grande, 300, 380))); fl.classList.add('centro'); }
     fl.append(P(par(d.titulo)[0], '', 100, { min: 60, rojo: true }), P(par(d.titulo)[1], 'p br', 100, { min: 60, off: 28 }));
     if (d.mini) fl.append(DUO(par(d.mini)[0], par(d.mini)[1], 26));
     fl.append(fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)));
+    capa.append(fl, pie());
+  },
+  // portada con la foto a sangre (como JSpace): la foto llena la slide, se funde a negro abajo y encima va el
+  // encabezado: fecha + etiqueta, titulares ES/PT, mini y «desliza» (Kazuo, 11 dic 2026)
+  portadaFoto(d, base, capa, i, total) {
+    const sec = capa.parentElement;
+    sec.insertBefore(h('div', '', '', `position:absolute;inset:0;background:url("${base}${d.imagen}") ${d.encuadre || '50% 20%'}/cover${d.tinte ? ';filter:grayscale(1) contrast(1.3)' : ''}`), capa);
+    sec.insertBefore(h('div', '', '', 'position:absolute;inset:0;background:linear-gradient(rgba(18,18,18,.55),rgba(18,18,18,0) 22%,rgba(18,18,18,0) 55%,rgba(18,18,18,.85) 76%,var(--tinta) 90%)'), capa);
+    capa.append(logo(171, 60, 22));
+    const fl = h('div', 'flujo centro', '', 'top:700px'); fl.dataset.abajo = 1; // centrado: sobre la foto, cargado a un lado se desequilibra (Kazuo, 11 dic 2026)
+    const fi = fila(grande(d.grande, 150, 400), etiquetas(d.etiqueta)); fi.style.alignItems = 'center'; fi.style.gap = '28px';
+    fl.append(fi);
+    // si el título es igual en los dos idiomas (un nombre propio), va una sola vez
+    const [tes, tpt] = par(d.titulo);
+    fl.append(P(tes, '', 120, { min: 60, rojo: true })); if (tpt !== tes) fl.append(P(tpt, 'p br', 120, { min: 60, off: 28 }));
+    // a sangre = poco texto (Kazuo, 11 dic 2026: con mini se ve saturada): sin mini; si es carrusel, «desliza» discreto
+    if (total > 1) fl.append(fila(T('desliza →', 'ne u', 20), T('arraste →', 'p u', 20)));
     capa.append(fl, pie());
   },
   // un dato: fecha o cifra grande + foto; titular; un párrafo por idioma
@@ -253,8 +276,8 @@ window.arma = async (n, base) => {
       const fil = f.parentElement, otra = fil.classList.contains('fila') ? [...fil.children].find((x) => x !== f) : null;
       const sobraAncho = () => otra ? otra.offsetWidth - Math.max(0, ...[...otra.children].map((x) => x.offsetWidth)) : 936 - f.offsetWidth;
       const w0 = parseFloat(f.style.width), h0 = parseFloat(f.style.height);
-      let k = 1;
-      while (k < 1.5) {
+      let k = 1; const tope = +f.dataset.tope || 1.5;
+      while (k < tope) {
         const n = k + 0.02;
         f.style.width = Math.round(w0 * n) + 'px'; f.style.height = Math.round(h0 * n) + 'px';
         if (libre() < 40 || sobraAncho() < 0) { f.style.width = Math.round(w0 * k) + 'px'; f.style.height = Math.round(h0 * k) + 'px'; break; }
@@ -266,6 +289,7 @@ window.arma = async (n, base) => {
       const w0 = parseFloat(f.style.width), h0 = parseFloat(f.style.height);
       for (let k = 0.98; k >= 0.7 && libre() < 0; k -= 0.02) { f.style.width = Math.round(w0 * k) + 'px'; f.style.height = Math.round(h0 * k) + 'px'; }
     }
+    if (fl.dataset.abajo) { fl.style.top = Math.round(top + libre() - 20) + 'px'; continue; } // pegado al pie (20 px por el giro)
     const hijos = fl.children.length;
     if (libre() > 40 && hijos > 1) fl.style.gap = (parseFloat(getComputedStyle(fl).gap) + Math.min(14, Math.floor((libre() - 40) / (hijos - 1)))) + 'px';
     if (libre() > 30) fl.style.top = Math.round(top + libre() / 2) + 'px';

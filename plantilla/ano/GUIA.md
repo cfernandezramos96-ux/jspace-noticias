@@ -76,6 +76,13 @@ Tipos de slide:
 - `noticia`: foto + etiqueta + `fecha` grande (opcional) + `cuando`; `titulo` (muy corto, 1-3 palabras: nombre de la
   canción o del evento), `subtitulo` opcional, `texto` de una o dos líneas.
 - `portada`: `imagen`, `etiqueta`, `grande` (cifra o palabra corta, opcional), `mini` [es, pt], `titulo` [es, pt].
+  - **Portada con foto a sangre** (`"estilo": "foto"`, Kazuo, 11 dic 2026): la foto llena la slide (como JSpace) y abajo,
+    centrados, van `grande` + `etiqueta` + `titulo`. Úsala SOLO si hay una foto oficial vertical y nítida de ano (o de su
+    concierto) con la cara completa arriba, y la noticia cabe en fecha + etiqueta + titular corto: SIN `mini` (con más
+    texto se ve saturada; la plantilla no lo dibuja). Si hay que explicar más, portada normal. Un titular igual en los
+    dos idiomas (un nombre propio) va una sola vez. También sirve como post de una imagen.
+  - Portada normal con foto: la etiqueta va junto a la fecha grande y las dos columnas miden lo mismo; no metas fotos
+    apaisadas que la descompensen (usa `encuadre`). La fecha grande va sola, sin frase que la explique.
 - `dato`: `fecha` (o cifra) grande, `imagen`, `etiqueta`, `titulo`, `subtitulo` opcional, `texto` [es, pt] de 1-3
   líneas. `**palabra**` resalta (rojo en español, blanco en portugués).
 - `imagen`: la imagen oficial entera (álbum, afiche, anuncio) centrada y sin recortar; `etiqueta`, `titulo` opcional y
