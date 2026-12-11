@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T06:27:43.479Z",
+  "actualizado": "2026-12-11T13:16:44.815Z",
   "posts": [
     {
       "externo": true,
@@ -2614,6 +2614,18 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-11-music-stadium-2027",
+      "titular": "B'z, Chanmina, HANA y SUPER BEAVER llegarán a THE MUSIC STADIUM 2027",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-11T17:30:00.000Z",
+      "programado": "2026-12-11T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-11-music-stadium-2027/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-11-babymetal-polyphia",
