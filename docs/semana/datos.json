@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T20:03:02.519Z",
+  "actualizado": "2026-12-11T23:33:11.123Z",
   "posts": [
     {
       "externo": true,
@@ -2655,13 +2655,18 @@
       "carpeta": "noticias/2026-12-11-black-night-parade",
       "titular": "El manga Black Night Parade tendrá anime en 2027 con LIDEN FILMS",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-11T23:30:00.000Z",
+      "hora": "2026-12-11T23:32:02.308Z",
       "programado": "2026-12-11T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-11-black-night-parade/slide-01.jpg",
-      "video": true
+      "video": true,
+      "ig": "https://www.instagram.com/p/Dg06ma1jn4T/",
+      "fb": "https://www.facebook.com/reel/1678292614075164/",
+      "fb_tipo": "reel",
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
