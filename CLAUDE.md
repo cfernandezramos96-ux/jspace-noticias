@@ -85,7 +85,7 @@ visitas al perfil si hay métricas; si no, likes de los posts con historia frent
 si seguimos. El 18 se apagan solas.
 
 **Reels de prueba en Instagram (Kazuo; probados del 4 nov al 4 dic 2026, llegaron a ~10× más gente que los carruseles, y desde el 11 dic 2026 siguen sin fecha de fin):** solo los ven quienes NO siguen la
-cuenta; los seguidores ven el carrusel. NUNCA se gradúan para que los vean todos: se quedan como reels de prueba.
+cuenta; los seguidores ven el carrusel. Se suben con graduación automática (Kazuo, 11 dic 2026): si le va bien entre los no seguidores, Instagram lo pasa solo a los seguidores (lo decide en ~72 h). Nadie lo gradúa a mano.
 - **Post con video:** automático. `publicar.mjs` sube el `reel.mp4` (el mismo de Facebook) como reel de prueba
   después del carrusel. No admite collab; `"reel_prueba": false` en noticia.json lo apaga.
 - **Post sin video que lo valga** (artista o banda con una canción conocida, anime con un opening famoso): corre `node scripts/portada-animada.mjs noticias/<carpeta>` (sale `reel-cancion.mp4`, 8 s, sin

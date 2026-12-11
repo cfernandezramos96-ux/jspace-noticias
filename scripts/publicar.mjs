@@ -190,7 +190,7 @@ async function reelAno(carpeta, registro, leyenda) {
 
 // ---------- reel de prueba en Instagram: el reel.mp4 (posts con video) solo para quienes NO siguen la cuenta ----------
 // (Kazuo, 4 nov 2026, prueba de un mes) Los seguidores ven el carrusel; el reel sale a buscar gente nueva. Se queda
-// como reel de prueba para siempre: graduation_strategy MANUAL y NUNCA se gradúa (ni a mano). Los reels de prueba
+// graduation_strategy SS_PERFORMANCE (Kazuo, 11 dic 2026): Instagram lo pasa solo a los seguidores si le va bien (~72 h). Los reels de prueba
 // no admiten collab. noticia.json "reel_prueba": false lo apaga para un post.
 // Prueba terminada (4 nov - 4 dic 2026): llegaron a ~10× más gente que los carruseles; Kazuo, 11 dic 2026: siguen sin fecha de fin.
 const REELS_PRUEBA = true;
@@ -200,7 +200,7 @@ async function reelDePrueba(carpeta, registro, leyenda) {
   if (!REELS_PRUEBA || n.reel_prueba === false || !existsSync(reel)) return;
   try {
     const url = await sube(reel);
-    const { id: c } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: url, caption: leyenda, share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'MANUAL' }) });
+    const { id: c } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: url, caption: leyenda, share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) });
     await listo(c, 'reel de prueba');
     const { id } = await api('POST', `${USER}/media_publish`, { creation_id: c });
     registro.reel_prueba = id;
@@ -424,7 +424,7 @@ try {
     // sin «ano»: en JSpace como reel de prueba (solo no seguidores).
     const ano = args[2] === 'ano'; if (ano) USER = ANO.ig;
     const url = await sube(resolve(args[1] || falla('uso: --reel-ig-prueba <reel.mp4> [ano]')));
-    const extra = ano ? { share_to_feed: 'true' } : { share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'MANUAL' }) };
+    const extra = ano ? { share_to_feed: 'true' } : { share_to_feed: 'false', trial_params: JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' }) };
     const { id } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: url, caption: 'prueba', ...extra });
     await listo(id, ano ? 'reel del fanclub' : 'reel de prueba');
     console.log(`✓ Instagram aceptó y procesó el reel${ano ? ' en @anofanclub.latam' : ' de prueba'} (contenedor ${id}, sin publicar: caduca solo)`);
