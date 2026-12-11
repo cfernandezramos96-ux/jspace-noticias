@@ -1,0 +1,33 @@
+{
+ "titular": "El manga Black Night Parade tendrá anime en 2027 con LIDEN FILMS",
+ "link": "https://animeanime.jp/article/2026/12/11/105544.html",
+ "formato": "post",
+ "franja": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "trailer.png",
+   "encuadre": "22% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "etiqueta": "Anime · 2027",
+   "titulo": "**Black Night Parade** tendrá anime en 2027",
+   "texto": "Hikaru Nakamura, autora de Saint Young Men, ya tiene tráiler."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "visual.png"
+  },
+  {
+   "tipo": "dato",
+   "antes": "El anime llega tras el final del manga. Su tomo",
+   "dato": "12",
+   "texto": "saldrá el 17 de diciembre. LIDEN FILMS producirá el anime, con Kazuki Ura y Yuichi Nakamura en el reparto."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

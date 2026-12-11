@@ -1,0 +1,33 @@
+{
+ "titular": "B'z, Chanmina, HANA y SUPER BEAVER llegarán a THE MUSIC STADIUM 2027",
+ "link": "https://www.thefirsttimes.jp/news/0000935712/",
+ "formato": "post",
+ "franja": "jmusic",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "bz.jpg",
+   "encuadre": "50% 20%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "etiqueta": "Festival · Abril 2027",
+   "titulo": "**B'z** encabezará dos noches en el estadio MUFG",
+   "texto": "Con Chanmina, HANA y SUPER BEAVER en THE MUSIC STADIUM 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "kv-koubo.jpg"
+  },
+  {
+   "tipo": "dato",
+   "antes": "La primera edición, en abril de 2026, reunió a",
+   "dato": "120 mil",
+   "texto": "asistentes en dos días. El festival volverá al MUFG Stadium, en Tokio."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
