@@ -3,7 +3,7 @@
 //   node scripts/publicar.mjs noticias/<carpeta> --a 18:30  → la deja en cola para esa hora (hoy, o mañana si ya pasó)
 //   node scripts/publicar.mjs --cola                        → publica lo que esté en cola y ya toque (lo lanza la tarea de Windows)
 //   node scripts/publicar.mjs --informe [días=7]               → resultados de los posts de los últimos días (JSON)
-//   node scripts/publicar.mjs --cuenta                      → comprueba el token: usuario, tipo de cuenta y cupo de publicaciones
+//   node scripts/publicar.mjs --cuenta [ano]                → comprueba (ano: la del fanclub) el token: usuario, tipo de cuenta y cupo de publicaciones
 //   node scripts/publicar.mjs --renovar                     → renueva el token (dura 60 días) y lo guarda en .env
 //   node scripts/publicar.mjs --subida <archivo>                → solo sube ese archivo a Cloudinary y muestra la URL (prueba)
 //   node scripts/publicar.mjs --facebook noticias/<carpeta>     → sube a Facebook un post que ya salió en Instagram
@@ -29,7 +29,7 @@ const leeEnv = () => Object.fromEntries((existsSync(ENV) ? readFileSync(ENV, 'ut
 // en la nube no hay .env: las claves llegan como variables del entorno (las del .env mandan si están las dos)
 const env = { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => /^(IG_|CLOUDINARY_)/.test(k))), ...leeEnv() };
 const VER = env.IG_API_VERSION || 'v23.0';
-const TOKEN = env.IG_TOKEN, USER = env.IG_USER_ID || '17841453083457784'; // el id de @jspaceco_ (panel de Meta)
+const TOKEN = env.IG_TOKEN; let USER = env.IG_USER_ID || '17841453083457784'; // el id de @jspaceco_ (panel de Meta)
 // En la nube el token NO está en el entorno: es un «Network secret» y el proxy de la nube lo añade como
 // `Authorization: Bearer` a cada petición a graph.facebook.com. IG_AUTH=proxy activa ese modo.
 const PROXY = env.IG_AUTH === 'proxy';
@@ -108,6 +108,7 @@ async function sube(ruta) {
 
 // ---------- publicar una carpeta ----------
 async function publica(carpeta) {
+  cuentaDe(carpeta);
   if (!USER) falla('falta IG_USER_ID en .env (sale con --cuenta)');
   if (existsSync(join(carpeta, 'publicado.json'))) falla(`${basename(carpeta)} ya está publicada`);
   // otra rutina o sesión puede estar publicándolo ahora mismo: si ya lo tiene, no se publica dos veces
@@ -117,7 +118,8 @@ async function publica(carpeta) {
   const porNum = new Map();
   for (const f of archivos) { const n = f.match(/\d+/)[0]; if (!porNum.has(n) || f.endsWith('.mp4')) porNum.set(n, f); }
   const slides = [...porNum.keys()].sort().map((n) => porNum.get(n));
-  if (!slides.length) falla('no hay slide-NN.jpg ni slide-NN.mp4 en la carpeta');
+  const soloReel = esAno && !slides.length && existsSync(join(carpeta, 'reel.mp4'));
+  if (!slides.length && !soloReel) falla('no hay slide-NN.jpg ni slide-NN.mp4 en la carpeta');
   if (slides.length > 20) falla('Instagram admite 20 slides como máximo');
   const leyenda = existsSync(join(carpeta, 'leyenda.txt')) ? readFileSync(join(carpeta, 'leyenda.txt'), 'utf8').trim() : '';
   if (leyenda.length > 2200) falla('la leyenda pasa de 2.200 caracteres');
@@ -140,7 +142,9 @@ async function publica(carpeta) {
   const conTags = (i) => tags.length && i === primeraImg ? { user_tags: JSON.stringify(tags) } : {};
   const media = (url, extra) => url.endsWith('.mp4') ? { media_type: 'VIDEO', video_url: url, ...extra } : { image_url: url, ...extra };
   let contenedor;
-  if (slides.length === 1) {
+  if (soloReel) {
+    contenedor = (await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: await sube(join(carpeta, 'reel.mp4')), caption: leyenda, share_to_feed: 'true' })).id;
+  } else if (slides.length === 1) {
     contenedor = (await api('POST', `${USER}/media`, media(urls[0], { caption: leyenda, ...conColab, ...conTags(0) }))).id;
   } else {
     const hijos = [];
@@ -159,13 +163,27 @@ async function publica(carpeta) {
   writeFileSync(join(carpeta, 'publicado.json'), JSON.stringify(registro, null, 2));
   console.log(`✓ publicado en Instagram: ${permalink}`);
   // Facebook va después y aparte: si falla, el post de Instagram ya salió y no se repite
+  if (esAno && !soloReel) await reelAno(carpeta, registro, leyenda);
   await enFacebook(carpeta, registro, leyenda, urlDe);
-  await enHistoria(carpeta, registro);
-  await reelDePrueba(carpeta, registro, leyenda);
+  if (!esAno) { await enHistoria(carpeta, registro); await reelDePrueba(carpeta, registro, leyenda); }
   const n = JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8'));
   const fecha = ahora.toLocaleString('sv-SE', { timeZone: 'America/Bogota' }).slice(0, 16);
   appendFileSync(join(RAIZ, 'noticias', 'publicadas.md'),
-    `${fecha} · ${n.franja || '-'} · ${n.titular} · ${n.formato || ''} · ${n.link || ''} · ${permalink}${registro.facebook ? ` · FB: ${registro.facebook}` : ''}\n`);
+    `${fecha} · ${esAno ? 'fanclub ano' : n.franja || '-'} · ${n.titular} · ${n.formato || ''} · ${n.link || ''} · ${permalink}${registro.facebook ? ` · FB: ${registro.facebook}` : ''}\n`);
+}
+
+// fanclub: carrusel + reel → el reel sale también en Instagram como reel normal (en el feed), después del carrusel
+async function reelAno(carpeta, registro, leyenda) {
+  const reel = join(carpeta, 'reel.mp4');
+  if (!existsSync(reel)) return;
+  try {
+    const { id: c } = await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: await sube(reel), caption: leyenda, share_to_feed: 'true' });
+    await listo(c, 'reel');
+    const { id } = await api('POST', `${USER}/media_publish`, { creation_id: c });
+    registro.reel = (await api('GET', id, { fields: 'permalink' })).permalink;
+    console.log(`✓ reel publicado en Instagram: ${registro.reel}`);
+  } catch (e) { registro.reel_error = e.message; console.error(`✗ reel: ${e.message}`); }
+  writeFileSync(join(carpeta, 'publicado.json'), JSON.stringify(registro, null, 2));
 }
 
 // ---------- reel de prueba en Instagram: el reel.mp4 (posts con video) solo para quienes NO siguen la cuenta ----------
@@ -220,7 +238,17 @@ async function enHistoria(carpeta, registro) {
 
 // ---------- Facebook: la página de JSpace, con las mismas imágenes y la misma leyenda ----------
 // Varias fotos en un post (Facebook no mezcla fotos y video: de una slide con video se sube su JPG).
-const PAGINA = env.FB_PAGE_ID || '169636513221619';
+let PAGINA = env.FB_PAGE_ID || '169636513221619';
+// AnoFanclub Latam (Kazuo, 11 dic 2026): una carpeta con "marca": "ano" en noticia.json sale en @anofanclub.latam y en
+// la página «Ano-chan Fanclub Latam» (las dos en el portafolio Black And White Radio, con el mismo usuario del sistema)
+const ANO = { ig: '17841468457170940', pagina: '1618313998021484' };
+let esAno = false;
+function cuentaDe(carpeta) {
+  let n = {}; try { n = JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8')); } catch {}
+  esAno = n.marca === 'ano' || /[\\/]noticias[\\/]ano[\\/]/.test(carpeta);
+  if (esAno) { USER = ANO.ig; PAGINA = ANO.pagina; }
+  else { USER = env.IG_USER_ID || '17841453083457784'; PAGINA = env.FB_PAGE_ID || '169636513221619'; }
+}
 const PERFIL_FB = '100053164456324'; // la misma página en el formato nuevo (profile.php?id=…): sus links sí abren en el celular
 // En Facebook van solo las imágenes de la noticia: la slide de cierre («Sigue a @jspaceco_») no tiene sentido ahí
 function slidesFacebook(carpeta) {
@@ -258,7 +286,7 @@ async function enFacebook(carpeta, registro, leyenda, urlDe = {}) {
     // el permalink_url de la API trae un id viejo de la página (1856998409415623) que la app del celular no abre
     // («This isn't available»); se usa el id del perfil nuevo de la página, el mismo que da Facebook como og:url
     const { permalink_url: crudo } = await api('GET', id, { fields: 'permalink_url', access_token: pt });
-    const permalink_url = `https://www.facebook.com/${PERFIL_FB}/posts/${id.split('_').pop()}`;
+    const permalink_url = esAno ? crudo : `https://www.facebook.com/${PERFIL_FB}/posts/${id.split('_').pop()}`;
     Object.assign(registro, { facebook: permalink_url, facebook_id: id, facebook_crudo: crudo });
     console.log(`✓ publicado en Facebook: ${permalink_url}`);
   } catch (e) {
@@ -304,7 +332,8 @@ function enCola(carpeta, hhmm) {
 const reclamaPost = (c) => reclama(join(c, 'publicando.json'), { hechos: [join(c, 'publicado.json')] });
 async function cola(esperar = false) {
   const dir = join(RAIZ, 'noticias');
-  const enCola = readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => join(dir, d.name))
+  const subdirs = (x) => existsSync(x) ? readdirSync(x, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => join(x, d.name)) : [];
+  const enCola = [...subdirs(dir), ...subdirs(join(dir, 'ano'))]
     .filter((c) => existsSync(join(c, 'programado.json')) && !existsSync(join(c, 'publicado.json')));
   const horaDe = (c) => new Date(JSON.parse(readFileSync(join(c, 'programado.json'), 'utf8')).hora);
   if (esperar) {
@@ -384,7 +413,7 @@ async function informe(dias = 7) {
 // ---------- entrada ----------
 const args = process.argv.slice(2);
 try {
-  if (args[0] === '--cuenta') await cuenta();
+  if (args[0] === '--cuenta') { if (args[1] === 'ano') { USER = ANO.ig; PAGINA = ANO.pagina; } await cuenta(); }
   else if (args[0] === '--historia-prueba') console.log(historiaJpg(resolve(args[1] || falla('uso: --historia-prueba noticias/<carpeta>'))));
   else if (args[0] === '--reel-ig-prueba') {
     // crea el contenedor de un reel de prueba (solo para no seguidores) y NO lo publica: comprueba que Instagram lo acepta

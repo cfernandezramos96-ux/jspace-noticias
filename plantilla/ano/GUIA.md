@@ -3,8 +3,12 @@
 Fanclub NO oficial de la cantante japonesa ano (あの / あのちゃん) para Latinoamérica: @anofanclub.latam. Pedido con
 `"marca": "ano"` en `noticias/entrada/<id>.json` (viene del grupo del fanclub o de su radar). Kazuo, 11 dic 2026.
 
-**Lo que NO se hace:** nunca se publica ni se programa (ni `programado.json`, ni `publicar.mjs`, ni Metricool). El
-bot solo manda las piezas al grupo y el fanclub las sube a mano. Nunca se usa la plantilla ni el logo de JSpace.
+**Publicación con aprobación (Kazuo, 11 dic 2026):** tú NUNCA publicas ni programas por tu cuenta (ni
+`programado.json`, ni `publicar.mjs` a mano, ni Metricool). El bot manda el preview al grupo del fanclub; cuando alguien
+toca «✅ Aprobar y publicar», el bot deja `programado.json` con la hora de ese momento y la rutina de publicar lo saca con
+`publicar.mjs --cola`, que ya publica las carpetas de `noticias/ano/` en @anofanclub.latam y en la página «Ano-chan
+Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el reel (Instagram y Facebook). Pon
+`"marca": "ano"` en noticia.json. Nunca se usa la plantilla ni el logo de JSpace.
 
 ## Pasos
 1. Lee el pedido. Si trae `tuits` (el bot ya leyó X), el tuit oficial de ano o de su equipo es fuente primaria; sus
@@ -18,7 +22,7 @@ bot solo manda las piezas al grupo y el fanclub las sube a mano. Nunca se usa la
    repite. Abre `hoja.png` con Read: nada cortado, caras completas, el portugués sin pisar nada.
 6. Deja `noticias/entrada/<id>.preview.json`:
    `{ "marca": "ano", "carpeta": "noticias/ano/<carpeta>", "titular": "…", "nota": "opcional" }` (sin hora ni franja).
-   Commit y push. El bot manda las slides en calidad completa, el reel y la leyenda.
+   Commit y push. El bot manda las slides en calidad completa, el reel, la leyenda y los botones de aprobar.
 7. Corrección (`tipo: instruccion` con `marca: ano`): cambia lo pedido en la misma carpeta, vuelve a renderizar y deja
    otro `<id-del-preview>.preview.json` con `"marca": "ano"`.
 

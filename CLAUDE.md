@@ -190,7 +190,8 @@ automáticos.
 **AnoFanclub Latam (Kazuo, 11 dic 2026):** el mismo bot atiende el grupo del fanclub de ano (@anofanclub.latam),
 registrado con `/fanclub` (`noticias/ano/config.json`). Todo pedido con `"marca": "ano"` se arma con
 `plantilla/ano/GUIA.md` (léela antes): piezas bilingües español + portugués con la plantilla del fanclub
-(`scripts/ano-render.mjs`), en `noticias/ano/<carpeta>`, y preview con `"marca": "ano"`. **Nunca se publica ni se
-programa**: el bot manda las piezas y el fanclub las sube. Su radar (`scripts/ano-radar.mjs`, dentro de radar.mjs)
+(`scripts/ano-render.mjs`), en `noticias/ano/<carpeta>`, y preview con `"marca": "ano"`. **Sale solo con aprobación
+del grupo del fanclub** («✅ Aprobar y publicar»): el bot deja `programado.json` y `publicar.mjs --cola` lo publica en
+@anofanclub.latam y en la página «Ano-chan Fanclub Latam» (cuentas según `"marca": "ano"`), nunca en JSpace. Su radar (`scripts/ano-radar.mjs`, dentro de radar.mjs)
 mira Toy's Factory, su YouTube oficial y Google Noticias en japonés; los tuits de X los lee el bot (fxtwitter) cuando
 alguien pega el link, y llegan en `tuits` del pedido con sus fotos y video en `archivos`.
