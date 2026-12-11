@@ -87,6 +87,6 @@ for (const h of avisar) {
 for (const [k, v] of Object.entries(estado.vistos)) if (Date.now() - new Date(v) > 7 * 86400e3) delete estado.vistos[k];
 for (const [k, v] of Object.entries(estado.pendientes)) if (Date.now() - new Date(v.fecha) > 2 * 86400e3) delete estado.pendientes[k];
 // novedades de ano para el grupo del fanclub (scripts/ano-radar.mjs); su estado va en estado.ano
-try { await radarAno(estado, { TOKEN, PRUEBA }); } catch (e) { console.log(`ano · error: ${e.message}`); }
+try { await radarAno(estado, { TOKEN, PRUEBA, GRUPO }); } catch (e) { console.log(`ano · error: ${e.message}`); }
 if (!PRUEBA) writeFileSync(ESTADO, JSON.stringify(estado, null, 2));
 console.log(`${hallazgos.length} hallazgo(s), ${avisar.length} aviso(s)`);

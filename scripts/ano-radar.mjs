@@ -51,7 +51,7 @@ async function hallazgos() {
 }
 
 // estado = el objeto de noticias/entrada/radar.json (radar.mjs lo guarda al final)
-export async function radarAno(estado, { TOKEN, PRUEBA }) {
+export async function radarAno(estado, { TOKEN, PRUEBA, GRUPO }) {
   const cfg = existsSync(join(RAIZ, 'noticias', 'ano', 'config.json')) ? JSON.parse(readFileSync(join(RAIZ, 'noticias', 'ano', 'config.json'), 'utf8')) : {};
   const primera = !estado.ano;
   const a = estado.ano ||= { vistos: {}, pendientes: {}, dia: '', avisos: 0 };
@@ -70,16 +70,16 @@ export async function radarAno(estado, { TOKEN, PRUEBA }) {
   for (const h of avisar) {
     const texto = `🔥 Novedad de ano · ${h.fuente}\n${h.titulo}${h.link.includes('news.google.com') ? '' : `\n${h.link}`}\n¿La armo para el fanclub?`;
     console.log('ano · ' + texto.replace(/\n/g, ' · '));
-    if (PRUEBA || !TOKEN || !cfg.grupo) continue;
+    if (PRUEBA || !TOKEN || !(cfg.grupo || GRUPO)) continue;
     a.pendientes[h.clave] = { titulo: h.titulo, link: h.link, fuente: h.fuente, fecha: new Date().toISOString() };
     await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-      chat_id: cfg.grupo, text: texto, disable_web_page_preview: true,
+      chat_id: cfg.grupo || GRUPO, text: texto, disable_web_page_preview: true,
       reply_markup: { inline_keyboard: [[{ text: '✅ Ármalo', callback_data: `anoradar:${h.clave}` }, { text: '❌ No', callback_data: `radarno:${h.clave}` }]] },
     }) });
     a.avisos++;
   }
   for (const [k, v] of Object.entries(a.vistos)) if (Date.now() - new Date(v) > 14 * 86400e3) delete a.vistos[k];
   for (const [k, v] of Object.entries(a.pendientes)) if (Date.now() - new Date(v.fecha) > 3 * 86400e3) delete a.pendientes[k];
-  if (!cfg.grupo) console.log('ano · aún no hay grupo del fanclub (escriban /fanclub en el grupo nuevo)');
+  if (!cfg.grupo) console.log('ano · sin grupo propio: avisa en el grupo de JSpace (Kazuo, 11 dic 2026)');
   console.log(`ano · ${nuevos.length} nuevo(s), ${avisar.length} aviso(s)${primera ? ' (primera vuelta: solo memoriza)' : ''}`);
 }

@@ -30,6 +30,9 @@ if (!TOKEN) { console.error('falta TELEGRAM_TOKEN'); process.exit(1); }
 const ANO_CFG = join(RAIZ, 'noticias', 'ano', 'config.json');
 const anoCfg = existsSync(ANO_CFG) ? JSON.parse(readFileSync(ANO_CFG, 'utf8')) : {};
 const esAno = (chat) => !!anoCfg.grupo && String(chat) === String(anoCfg.grupo);
+// por ahora todo va en el grupo de JSpace (Kazuo, 11 dic 2026): un mensaje que empieza con «ano», «#ano», «fanclub» o
+// «あの» es un pedido del fanclub aunque llegue por ese grupo
+const pideAno = (chat, t = '') => esAno(chat) || /^\s*(#?ano|fanclub|あの)(\s|:|,|$)/i.test(t);
 mkdirSync(DIR, { recursive: true });
 
 const tg = async (metodo, params, archivos) => {
@@ -290,14 +293,14 @@ for (const u of updates) {
   if (!links.length && !codigos.length) continue; // charla del grupo (y fotos o videos que no son para el bot)
   const ruta = adjunto ? await baja(adjunto, u.update_id, 1, chat, m.message_id) : null;
   // en el fanclub, los links de X se leen aquí (la nube no abre X): texto, fotos y video del tuit van con el pedido
-  const x = esAno(chat) ? await leeTuits(links, u.update_id) : { tuits: [], archivos: [] };
+  const x = pideAno(chat, texto) ? await leeTuits(links, u.update_id) : { tuits: [], archivos: [] };
   escribe(`${u.update_id}.json`, {
-    id: u.update_id, tipo: 'noticia', chat, de: quien, texto, links, codigos, ...(esAno(chat) ? { marca: 'ano' } : {}),
+    id: u.update_id, tipo: 'noticia', chat, de: quien, texto, links, codigos, ...(pideAno(chat, texto) ? { marca: 'ano' } : {}),
     archivos: [...(ruta ? [ruta] : []), ...x.archivos], ...(x.tuits.length ? { tuits: x.tuits } : {}),
     fecha: new Date(m.date * 1000).toISOString(),
   });
   if (m.media_group_id) albumes[m.media_group_id] = u.update_id;
-  await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: esAno(chat)
+  await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: pideAno(chat, texto)
     ? `📥 Recibido${x.tuits.length ? ` (leí ${x.tuits.length > 1 ? 'los tuits' : 'el tuit'})` : ''}. Armo las piezas en español y portugués y se las mando por aquí.`
     : '📥 Recibido. Lo armo y les mando el preview para que lo aprueben.' });
   console.log(`entrada guardada: ${u.update_id}`);
@@ -586,7 +589,7 @@ const carpetasPub = (x) => existsSync(x) ? readdirSync(x, { withFileTypes: true 
 for (const d of [...carpetasPub(NOTICIAS), ...carpetasPub(join(NOTICIAS, 'ano')).map((y) => ({ ...y, ano: true }))]) {
   const c = d.c, prog = join(c, 'programado.json'), pub = join(c, 'publicado.json');
   if (!existsSync(prog) && !existsSync(pub)) continue;
-  const titular = leeJson(join(c, 'noticia.json'))?.titular || d.name, chat = d.ano ? anoCfg.grupo : GRUPO;
+  const titular = leeJson(join(c, 'noticia.json'))?.titular || d.name, chat = d.ano ? anoCfg.grupo || GRUPO : GRUPO;
   if (existsSync(pub)) {
     const p = leeJson(pub);
     if (p && !p.anunciado && Date.now() - new Date(p.fecha) < 6 * 3600e3 && chat) {
