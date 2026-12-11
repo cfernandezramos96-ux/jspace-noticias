@@ -290,8 +290,7 @@ window.arma = async (n, base) => {
       if (f.dataset.cinta === 'abajo') { capa.append(h('div', 'cinta', '', `left:${r.left - o.left - 50}px;top:${r.bottom - o.top - 40}px;transform:rotate(32deg)`)); return; }
       capa.append(h('div', 'cinta', '', j % 2 ? `left:${r.left - o.left - 60}px;top:${r.top - o.top + 10}px;transform:rotate(-32deg)` : `left:${r.right - o.left - 120}px;top:${r.top - o.top - 22}px;transform:rotate(30deg)`));
     });
-    const tx = sec.querySelector('.flujo .t:not(.p)');
-    if (tx) { const r = tx.getBoundingClientRect(); capa.append(h('div', 'grapa', '', `left:${Math.min(r.right - o.left - 120, 900)}px;top:${r.top - o.top - 10}px`)); }
+    // sin grapa (Kazuo, 11 dic 2026: en tamaño real parecía un cuadrito roto)
     const ro = sec.querySelector('[data-rojo]');
     if (ro) { const r = ro.getBoundingClientRect(); sec.insertAdjacentHTML('beforeend', `<svg class="rojo" style="left:${r.left - o.left + 18}px;top:${r.bottom - o.top - 14}px;width:${Math.min(r.width * .7, 560)}px;height:30px"><use href="#sub"/></svg>`); }
     sec.querySelectorAll('.duo').forEach((e) => { if (e.offsetHeight > 300) AVISOS.push(`${sec.id}: el texto «${e.textContent.trim().slice(0, 40)}» es demasiado largo para ir en dos columnas (máx. ~140 caracteres por idioma)`); });
