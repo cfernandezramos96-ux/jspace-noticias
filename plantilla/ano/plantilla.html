@@ -43,7 +43,7 @@ body{background:#222;padding:40px;display:flex;flex-wrap:wrap;gap:40px;color:var
 .grapa{position:absolute;width:64px;height:12px;border:4px solid #9a9a9a;border-bottom:none;border-radius:3px;z-index:9}
 .rojo{position:absolute;color:var(--rojo);z-index:12}
 .logo{position:absolute;z-index:50}
-.logo img{display:block;width:auto;filter:drop-shadow(0 4px 0 rgba(0,0,0,.35))}
+.logo img{display:block;width:auto;filter:drop-shadow(0 2px 0 rgba(0,0,0,.22))}
 /* flujo */
 .flujo{position:absolute;left:72px;width:936px;display:flex;flex-direction:column;align-items:flex-start;gap:22px}
 .fila{display:flex;gap:44px;align-items:flex-start;width:100%}
@@ -109,7 +109,7 @@ const pie = () => h('div', 'pie', '<span class="t">@anofanclub.latam</span><span
 const par = (x) => Array.isArray(x) ? x : [x, x]; // [es, pt]; un solo texto sirve para los dos (nombres propios)
 // REGLA (Kazuo, 11 dic 2026): todo texto pequeño (etiquetas, párrafos, listas, notas) va en pareja ES | PT LADO A
 // LADO, nunca uno debajo del otro. Los titulares grandes (Anton) sí van uno debajo del otro.
-const etiquetas = (x) => { if (!x) return null; const f = fila(T(par(x)[0], 'ce u', 24), T(par(x)[1], 'p u br', 24)); f.style.gap = '18px'; return f; };
+const etiquetas = (x) => { if (!x) return null; const f = fila(T(par(x)[0], 'ce u', 24), T(par(x)[1], 'p u br', 24)); f.style.gap = '18px'; f.style.flexWrap = 'wrap'; f.style.rowGap = '12px'; return f; }; // si no caben lado a lado en su columna, el PT baja: nunca pisa la foto
 function DUO(a, b, tam, opt = {}) {
   const ancho = opt.ancho || 936, c = Math.floor((ancho - 24) / 2);
   const e = h('div', `duo${opt.espejo ? ' espejo' : ''}`, '', `width:${ancho}px;margin-left:${opt.off || 0}px`);
@@ -146,6 +146,7 @@ const TIPOS = {
     // EQUILIBRIO (Kazuo, 11 dic 2026: «el peso queda muy fuerte a la derecha»): con foto, la etiqueta baja a la columna
     // de la fecha, las dos columnas miden lo mismo (430 | 462) y van centradas una frente a la otra
     if (d.imagen) {
+      if (et) { et.style.flexWrap = 'wrap'; et.style.rowGap = '12px'; et.style.width = '430px'; }
       const lado = col(et, grande(d.grande, 260, 430)); lado.style.cssText = 'flex:none;width:430px;align-self:center;gap:26px';
       const f = FOTO(d, 462, 520, base); f.dataset.tope = 1.08;
       const fi = fila(lado, f); fi.style.alignItems = 'center';
@@ -153,7 +154,7 @@ const TIPOS = {
     } else { if (et) fl.append(et); fl.append(col(grande(d.grande, 300, 380))); fl.classList.add('centro'); }
     fl.append(P(par(d.titulo)[0], '', 100, { min: 60, rojo: true }), P(par(d.titulo)[1], 'p br', 100, { min: 60, off: 28 }));
     if (d.mini) fl.append(DUO(par(d.mini)[0], par(d.mini)[1], 26));
-    fl.append(fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)));
+    const des = fila(T('desliza →', 'ne u', 22), T('arraste →', 'p u', 22), T(`01/${String(total).padStart(2, '0')}`, 'ce', 20)); des.style.justifyContent = 'center'; fl.append(des); // centrado (Kazuo, 11 dic 2026)
     capa.append(fl, pie());
   },
   // portada con la foto a sangre (como JSpace): la foto llena la slide, se funde a negro abajo y encima va el
@@ -205,7 +206,7 @@ const TIPOS = {
   cierre(d, base, capa) {
     // logo, pregunta y lista en un solo eje, centrados (Kazuo, 11 dic 2026)
     const fl = h('div', 'flujo centro', '', 'top:40px;gap:12px');
-    fl.append(h('div', '', '<img src="logo.svg" style="height:230px;display:block;filter:drop-shadow(0 4px 0 rgba(0,0,0,.35))" alt="">', 'margin-bottom:14px'));
+    fl.append(h('div', '', '<img src="logo.svg" style="height:230px;display:block;filter:drop-shadow(0 2px 0 rgba(0,0,0,.22))" alt="">', 'margin-bottom:14px'));
     const es = d.titulo ? par(d.titulo)[0].split(' / ') : ['ÚNETE AL', 'FANCLUB'];
     const pt = d.titulo ? par(d.titulo)[1].split(' / ') : ['ENTRE NO', 'FÃ-CLUBE'];
     es.forEach((x, j) => fl.append(P(x, j ? 'bl' : 'ac', 88, { off: j ? 38 : 0, rojo: j === es.length - 1 })));
@@ -257,6 +258,15 @@ window.arma = async (n, base) => {
     (TIPOS[d.tipo] || TIPOS.dato)(d, base, capa, i, slides.length);
   });
   if (n.reel) REEL(n.reel, base);
+  // LOGO Y BANDERA (Kazuo, 11 dic 2026): logo un 36 % más chico con sombra suave (el cierre lo lleva grande, en el
+  // flujo); la bandera de Brasil una sola vez por slide, en el titular en portugués si lo hay (el recuadro celeste ya
+  // dice que es portugués)
+  for (const sec of document.querySelectorAll('.post')) {
+    const lg = sec.querySelector('.logo'), im = lg?.querySelector('img');
+    if (im) { im.style.height = Math.round(parseFloat(im.style.height) * .64) + 'px'; lg.style.top = '40px'; }
+    const bs = [...sec.querySelectorAll('.br')], queda = bs.find((e) => e.classList.contains('w')) || bs[0];
+    bs.forEach((e) => { if (e !== queda) e.classList.remove('br'); });
+  }
   await Promise.all([document.fonts.load('100px Anton'), document.fonts.load('700 20px "Space Mono"')]);
   await Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; })));
   // 1. achicar lo que no cabe
@@ -318,6 +328,12 @@ window.arma = async (n, base) => {
     const ro = sec.querySelector('[data-rojo]');
     if (ro) { const r = ro.getBoundingClientRect(); sec.insertAdjacentHTML('beforeend', `<svg class="rojo" style="left:${r.left - o.left + 18}px;top:${r.bottom - o.top - 14}px;width:${Math.min(r.width * .7, 560)}px;height:30px"><use href="#sub"/></svg>`); }
     sec.querySelectorAll('.duo').forEach((e) => { if (e.offsetHeight > 300) AVISOS.push(`${sec.id}: el texto «${e.textContent.trim().slice(0, 40)}» es demasiado largo para ir en dos columnas (máx. ~140 caracteres por idioma)`); });
+    // REGLA (Kazuo, 11 dic 2026): ningún texto pisa una foto
+    const fotos = [...sec.querySelectorAll('[data-foto]')].map((f) => f.getBoundingClientRect());
+    for (const e of sec.querySelectorAll('.flujo .w, .flujo .t')) {
+      const r = e.getBoundingClientRect();
+      if (fotos.some((f) => r.left < f.right - 6 && r.right > f.left + 6 && r.top < f.bottom - 6 && r.bottom > f.top + 6)) { AVISOS.push(`${sec.id}: «${e.textContent.trim().slice(0, 40)}» pisa la foto`); break; }
+    }
     const lim = +sec.dataset.limite;
     for (const e of sec.querySelectorAll('.flujo > *, .flujo .w, .flujo .t')) {
       const r = e.getBoundingClientRect();

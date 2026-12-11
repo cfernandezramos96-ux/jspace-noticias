@@ -17,6 +17,10 @@ Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el ree
 2. Carpeta `noticias/ano/AAAA-MM-DD-slug/` (fecha de Bogotá). Copia ahí las imágenes y el video.
 3. Imágenes: portada del single, foto de prensa o visual oficial en alta. Nunca fotos de fans. Mira las candidatas con
    Read y elige.
+   **Si la noticia no trae foto ni imagen propia** (Kazuo, 11 dic 2026), usa otra foto oficial de ano: fotos de prensa
+   (Toy's Factory, Natalie, Oricon, WWDJAPAN, Billboard Japan), sesiones de sus singles, fotos de sus conciertos. **No
+   repitas siempre la misma:** antes de elegir, mira las imágenes de las últimas 10 carpetas de `noticias/ano/` y usa
+   una que no salga ahí. Que sea de la época más reciente posible y que se le vea bien la cara.
 4. Escribe `noticia.json` (formato abajo) y `leyenda.txt`.
 5. `node scripts/ano-render.mjs noticias/ano/<carpeta>`. Si termina con código 3, algo se sale: acorta ese texto y
    repite. Abre `hoja.png` con Read: nada cortado, caras completas, el portugués sin pisar nada.
@@ -40,6 +44,9 @@ palabra por palabra: «lança em», «clipe», «show», «fã-clube», «a ano�
 fan informado: cercano, sin exageraciones ni emojis en las slides.
 
 ## Reglas de gráfica (Kazuo, 11 dic 2026: nada mal graficado)
+- La plantilla ya pone el logo chico con sombra suave y la bandera de Brasil UNA vez por slide (en el titular en
+  portugués si lo hay): no la agregues a mano. «Desliza / arraste» va centrado.
+- Ningún texto puede pisar una foto: si pasa, el render sale con código 3 y avisa cuál.
 - **Textos pequeños en ES | PT lado a lado**, nunca uno debajo del otro: etiquetas, párrafos, listas del cierre y notas
   del reel. La plantilla ya los pone en dos columnas; tú solo cuida el largo.
 - **Largo máximo:** párrafo `texto` ≤ 140 caracteres por idioma (dos columnas de ~5 líneas); `mini` y cada ítem de
