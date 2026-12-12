@@ -1,0 +1,27 @@
+{
+ "titular": "Resident Evil tendrá una antología animada con nueve estudios, entre ellos MAPPA y WIT STUDIO",
+ "link": "https://animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "texto",
+   "titulo": "**Resident Evil** tendrá una antología animada de nueve estudios",
+   "subtitulo": "Antología animada · 2027",
+   "texto": "MAPPA, WIT STUDIO y Orange participan en «Fragments».",
+   "imagen": "kv.png",
+   "proporcion": 1.78,
+   "encuadre": "50% 50%"
+  },
+  {
+   "tipo": "dato",
+   "antes": "Cada episodio adaptará uno de los juegos principales, del 0 al Village, en",
+   "dato": "9",
+   "texto": "cortos con estilos y equipos distintos."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

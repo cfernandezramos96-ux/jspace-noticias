@@ -1,0 +1,34 @@
+{
+ "titular": "BREAKERZ pone el nuevo opening de Detective Conan con «Luv never die»",
+ "link": "https://www.thefirsttimes.jp/news/0000936695/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": ["anime", "jmusic"],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "foto.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "etiqueta": "Nuevo opening · Conan",
+   "titulo": "**BREAKERZ** pone el nuevo opening de Detective Conan",
+   "texto": "«Luv never die» llegará el 10 de febrero de 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "card.jpg"
+  },
+  {
+   "tipo": "dato",
+   "antes": "Con esta canción, la banda suma su",
+   "dato": "10.º",
+   "texto": "tema para Detective Conan, desde «Everlasting Luv», en 2009."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
