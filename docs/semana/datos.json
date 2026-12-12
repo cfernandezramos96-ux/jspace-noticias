@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T23:33:11.123Z",
+  "actualizado": "2026-12-12T13:13:17.878Z",
   "posts": [
     {
       "externo": true,
@@ -2667,6 +2667,21 @@
       "fb_tipo": "reel",
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-12-breakerz-conan",
+      "titular": "BREAKERZ pone el nuevo opening de Detective Conan con «Luv never die»",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-12T17:30:00.000Z",
+      "programado": "2026-12-12T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-12-breakerz-conan/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-13-hide-homenaje",
