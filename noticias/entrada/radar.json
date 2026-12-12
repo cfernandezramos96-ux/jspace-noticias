@@ -1,6 +1,5 @@
 {
   "vistos": {
-    "96a7aec811": "2026-12-05T11:10:53.408Z",
     "db0293fffa": "2026-12-06T13:57:02.378Z",
     "851f8e4bf5": "2026-12-06T13:57:02.378Z",
     "91a6a9af70": "2026-12-06T13:57:02.378Z",
@@ -22,18 +21,6 @@
     "815651d88b": "2026-12-11T14:28:18.001Z"
   },
   "pendientes": {
-    "7bae454a5f": {
-      "titulo": "Kenshi Yonezu Personally Draws Maomao for His The Apothecary Diaries Movie Theme Song",
-      "link": "https://animecorner.me/kenshi-yonezu-personally-draws-maomao-for-his-the-apothecary-diaries-movie-theme-song/",
-      "fuente": "Anime Corner",
-      "fecha": "2026-12-10T10:49:56.549Z"
-    },
-    "dc1d59bebd": {
-      "titulo": "米津玄師が猫猫を描いた！劇場版「薬屋のひとりごと」主題歌「春が灯り」ジャケット公開 本日からTikTokでショート版先行配信 - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHM2MwSzZ5cElRMkF1aHI2YTNJU0trbVI2VGNfbGE0a25mdG5hb05HQTE3XzJYdjFJb3E5QVkwT2duZEZ5b0dKZHltWkE?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-12-10T10:49:57.151Z"
-    },
     "a7f034a265": {
       "titulo": "BABYMETALグラミー賞ノミネート曲「Sunset Kiss」参加のPolyphiaギターソロ動画公開 - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRbDgtT0h4Q2N0THZQbWh2b3N0UVRCTVNsenFLVTRrdDE0bXJGTm0wd21ldlp6M2NqSFN4bmdOU0xTZmd1Q0VGWWt6ZEw?oc=5",
@@ -47,8 +34,8 @@
       "fecha": "2026-12-11T14:28:18.001Z"
     }
   },
-  "dia": "2026-12-11",
-  "avisos": 2,
+  "dia": "2026-12-12",
+  "avisos": 0,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -72,7 +59,10 @@
       "gn9bcf529af6": "2026-12-11T08:24:29.658Z",
       "ytGpf2Iuj05NI": "2026-12-11T14:28:20.184Z",
       "gn9d03b5a262": "2026-12-11T14:28:20.184Z",
-      "gn6a8591505a": "2026-12-11T14:28:20.185Z"
+      "gn6a8591505a": "2026-12-11T14:28:20.185Z",
+      "ytGcOKriX7_Gw": "2026-12-12T15:05:52.137Z",
+      "ytn4QXeul4myo": "2026-12-12T15:05:52.138Z",
+      "gn750f55f2e9": "2026-12-12T15:05:52.138Z"
     },
     "pendientes": {
       "ytGpf2Iuj05NI": {
@@ -92,14 +82,26 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0XzdzZm02alNUMDRsVTJtUmxNdFB1OFV5clJIdWlnc0VIZHdrZG1tUW5KZWlyRlN2OWwzcU5abUxVV3dNM05PUTZoY0Vybzk0THBtS1ZhbzlWdmZTamFOMThRaWM2dzB1WTFhVkEzOWZVTkZFeVg5T0J3N2M?oc=5",
         "fuente": "ライブドアニュース",
         "fecha": "2026-12-11T14:28:20.801Z"
+      },
+      "ytn4QXeul4myo": {
+        "titulo": "🎬 #ano #キライのちスキ！TVアニメ『ケロロ軍曹☆』オープニングテーマ",
+        "link": "https://www.youtube.com/watch?v=n4QXeul4myo",
+        "fuente": "YouTube oficial",
+        "fecha": "2026-12-12T15:05:52.138Z"
+      },
+      "gn750f55f2e9": {
+        "titulo": "あのちゃん、涼しげな水色の浴衣姿披露に反響「浴衣ステキ」「本当に似合ってる」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrVTlNRWRRTDc0ZTY0UXBRbTBUSXgzWWVNc0FmUHNyWXlGSzUwSHJTaVpSb0Y3RnVrTzZzT25heWhVVzNCaHBTTzJjWkFpMV81Qzd3cXR4WEJqLXVkdWc?oc=5",
+        "fuente": "山陽新聞",
+        "fecha": "2026-12-12T15:05:52.650Z"
       }
     },
-    "dia": "2026-12-11",
-    "avisos": 3
+    "dia": "2026-12-12",
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-11T23:56:19.136Z"
   },
-  "diaX": "2026-12-11",
+  "diaX": "2026-12-12",
   "avisosX": 0
 }
