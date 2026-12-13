@@ -28,8 +28,8 @@ export function agendaAno(RAIZ, ahora = Date.now()) {
   const hecho = existsSync(fh) ? JSON.parse(readFileSync(fh, 'utf8')) : {};
   hecho.pedidos ||= {};
   const hoy = dia(ahora), hasta = suma(hoy, ANTES), out = [];
-  const pide = (clave, d, texto, links = []) => {
-    if (hecho.pedidos[clave] || d < hoy || d > hasta) return;
+  const pide = (clave, d, texto, links = [], ya = false) => {
+    if (hecho.pedidos[clave] || d < hoy || (d > hasta && ya !== d)) return;
     hecho.pedidos[clave] = hoy;
     out.push({ clave, dia: d, texto, links });
   };
@@ -45,7 +45,7 @@ export function agendaAno(RAIZ, ahora = Date.now()) {
     if (e.tipo === 'cuenta') { pide(`cuenta-${e.fecha}-${e.titulo}`, e.fecha, PEDIDO.cuenta(e.fecha, e), links); continue; }
     for (const ano of [+hoy.slice(0, 4), +hoy.slice(0, 4) + 1]) {
       const d = `${ano}${e.fecha.slice(4)}`, anos = ano - +e.fecha.slice(0, 4);
-      if (anos > 0 || e.tipo === 'cumpleaños') pide(`aniv-${d}-${e.titulo}`, d, PEDIDO.aniversario(d, e, e.tipo === 'cumpleaños' ? 0 : anos), links);
+      if (anos > 0 || e.tipo === 'cumpleaños') pide(`aniv-${d}-${e.titulo}`, d, PEDIDO.aniversario(d, e, e.tipo === 'cumpleaños' ? 0 : anos), links, e.ya); // "ya": "AAAA-MM-DD" = esa fecha se pide de una vez
     }
   }
   if (out.length) writeFileSync(fh, JSON.stringify(hecho, null, 2));
