@@ -1,0 +1,21 @@
+{
+ "titular": "Nuevo vlog de ano: su closet y una gran limpieza de ropa",
+ "link": "https://youtu.be/9j8BKO-px6Q",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "miniatura-vlog.jpg",
+   "encuadre": "20% 30%",
+   "forma": "ancha",
+   "tinte": false,
+   "etiqueta": ["NUEVO VLOG", "NOVO VLOG"],
+   "titulo": "SU CLOSET",
+   "subtitulo": "EN SU CANAL あのちゅーる",
+   "texto": [
+    "Nuevo video: ano muestra su closet y hace una limpieza de ropa (断捨離)",
+    "Novo vídeo: a ano mostra seu closet e faz uma limpa nas roupas (断捨離)"
+   ]
+  }
+ ],
+ "marca": "ano"
+}
