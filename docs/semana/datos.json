@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T13:13:54.522Z",
+  "actualizado": "2026-12-13T13:14:03.529Z",
   "posts": [
     {
       "externo": true,
@@ -2754,7 +2754,7 @@
       "carpeta": "noticias/2026-12-13-resumen-jmusic",
       "titular": "jmusic",
       "franja": "extra",
-      "estado": "pendiente",
+      "estado": "descartado",
       "temas": [
         "jmusic"
       ],
