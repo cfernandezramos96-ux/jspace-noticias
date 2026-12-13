@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T13:14:08.518Z",
+  "actualizado": "2026-12-13T14:00:49.700Z",
   "posts": [
     {
       "externo": true,
@@ -2711,15 +2711,20 @@
       "carpeta": "noticias/2026-12-13-hide-homenaje",
       "titular": "Recordamos a hide",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-13T14:00:00.000Z",
+      "hora": "2026-12-13T14:00:20.079Z",
       "programado": "2026-12-13T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-hide-homenaje/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg5CwWoDCoU/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1907284227720374",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-ryo-kun-cumple",
