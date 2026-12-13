@@ -16,7 +16,10 @@ la plantilla por su cuenta y las piezas salieron con una composición que él no
 una sesión aparte. Si una corrección del grupo pide algo que la plantilla no hace, arma la pieza con lo que hay y
 explícalo en la `nota` del preview.
 
-**Qué cubrimos:** todo lo de ano, no solo noticias: apariciones en TV y radio, dramas, películas, revistas y portadas,
+**Qué cubrimos:** el fanclub es un «ping» de TODO su contenido (Kazuo, 13 dic 2026): cada video nuevo de sus dos
+canales de YouTube (ano official channel y あのちゅーる, sus vlogs), con lo que pasa en el video contado a partir de la
+descripción que llega en el pedido (y el título); si la descripción no alcanza, busca notas del video en japonés. Nunca
+le pidas al grupo que pegue el resumen de YouTube. Además, todo lo de ano, no solo noticias: apariciones en TV y radio, dramas, películas, revistas y portadas,
 entrevistas, publicidad, colaboraciones, eventos y lives. Para una aparición en TV sin fecha que destacar: `noticia`
 sin `fecha`, con la captura o foto oficial del programa a todo el ancho (`"forma": "ancha"`, la plantilla lo centra).
 

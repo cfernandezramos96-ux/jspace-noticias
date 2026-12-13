@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
-const CANAL = 'UC2tN8yIRVdZ8-Ig2REhPPWg'; // ano official channel (@anoofficialchannel)
+// sus dos canales (Kazuo, 13 dic 2026: el fanclub es un «ping» de todo su contenido): música y vlogs
+const CANALES = [['UC2tN8yIRVdZ8-Ig2REhPPWg', 'YouTube oficial'], ['UCydF38xcClwFlY4Po3Hx1fw', 'あのちゅーる (vlogs)']];
 const gn = (q) => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=ja&gl=JP&ceid=JP:ja`;
 const limpia = (t) => t.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#039;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
 const hash = (t) => createHash('sha1').update(t).digest('hex').slice(0, 10);
@@ -30,11 +31,12 @@ async function hallazgos() {
   for (const m of tf.matchAll(/href="(?:https:\/\/www\.toysfactory\.co\.jp)?\/artist\/ano\/news\/detail\/(\d+)">([^<]{6,})<\/a>/g))
     if (!out.some((x) => x.clave === `tf${m[1]}`)) out.push({ clave: `tf${m[1]}`, titulo: limpia(m[2]), link: `https://www.toysfactory.co.jp/artist/ano/news/detail/${m[1]}`, fuente: "Toy's Factory (oficial)" });
   // 2. videos nuevos de su canal oficial
-  const yt = await lee(`https://www.youtube.com/feeds/videos.xml?channel_id=${CANAL}`);
-  for (const e of yt.split('<entry>').slice(1)) {
+  for (const [canal, nombre] of CANALES) for (const e of (await lee(`https://www.youtube.com/feeds/videos.xml?channel_id=${canal}`)).split('<entry>').slice(1)) {
     const id = (e.match(/<yt:videoId>(.*?)<\/yt:videoId>/) || [])[1], titulo = limpia((e.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
     const fecha = new Date((e.match(/<published>(.*?)<\/published>/) || [])[1] || 0);
-    if (id && Date.now() - fecha < 3 * 86400e3) out.push({ clave: `yt${id}`, titulo: `🎬 ${titulo}`, link: `https://www.youtube.com/watch?v=${id}`, fuente: 'YouTube oficial' });
+    if (id && Date.now() - fecha < 3 * 86400e3) out.push({ clave: `yt${id}`, titulo: `🎬 ${titulo}`, link: `https://www.youtube.com/watch?v=${id}`, fuente: nombre, yt: true,
+      // la descripción del video va en el pedido: con ella (y el título) se arma el resumen, sin copiar nada a mano
+      desc: limpia((e.match(/<media:description>([\s\S]*?)<\/media:description>/) || [])[1] || '').slice(0, 1500) });
   }
   // 3. prensa japonesa (Natalie, Oricon, Billboard Japan, Real Sound…) por Google Noticias
   // no solo noticias: TV, radio, dramas, revistas, entrevistas, publicidad, eventos, todo lo de ano (Kazuo, 13 dic 2026)
@@ -66,15 +68,15 @@ export async function radarAno(estado, { TOKEN, PRUEBA, GRUPO }) {
   for (const h of nuevos) {
     a.vistos[h.clave] = new Date().toISOString();
     // la primera vez solo memoriza lo que ya hay; luego, sin repetir la misma nota con otro titular
-    if (primera || avisar.length >= 5 || a.avisos + avisar.length >= 14) continue;
+    if (primera || (!h.yt && (avisar.length >= 5 || a.avisos + avisar.length >= 14))) continue;
     if ([...avisar, ...Object.values(a.pendientes)].some((p) => norm(p.titulo).slice(0, 24) === norm(h.titulo).slice(0, 24))) continue;
     avisar.push(h);
   }
   for (const h of avisar) {
-    const texto = `🔥 Novedad de ano · ${h.fuente}\n${h.titulo}${h.link.includes('news.google.com') ? '' : `\n${h.link}`}\n¿La armo para el fanclub?`;
+    const texto = `${h.yt ? '📺 Video nuevo' : '🔥 Novedad'} de ano · ${h.fuente}\n${h.titulo}${h.link.includes('news.google.com') ? '' : `\n${h.link}`}\n¿La armo para el fanclub?`;
     console.log('ano · ' + texto.replace(/\n/g, ' · '));
     if (PRUEBA || !TOKEN || !(cfg.grupo || GRUPO)) continue;
-    a.pendientes[h.clave] = { titulo: h.titulo, link: h.link, fuente: h.fuente, fecha: new Date().toISOString() };
+    a.pendientes[h.clave] = { titulo: h.titulo, link: h.link, fuente: h.fuente, ...(h.desc ? { desc: h.desc } : {}), fecha: new Date().toISOString() };
     await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
       chat_id: cfg.grupo || GRUPO, text: texto, disable_web_page_preview: true,
       reply_markup: { inline_keyboard: [[{ text: '✅ Ármalo', callback_data: `anoradar:${h.clave}` }, { text: '❌ No', callback_data: `radarno:${h.clave}` }]] },

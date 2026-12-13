@@ -386,7 +386,7 @@ async function boton(q) {
     else if (!p) texto = 'Ese aviso ya venció. Si lo quieren, mándenme el link.';
     else {
       const pid = Date.now();
-      escribe(`${pid}.json`, { id: pid, tipo: 'noticia', marca: 'ano', chat, de: quien, texto: `Del radar de ano: «${p.titulo}» (${p.fuente}). Si el link no abre (los de Google Noticias redirigen), busca la nota por el titular.`, links: [p.link], codigos: [], archivos: [], fecha: new Date().toISOString() });
+      escribe(`${pid}.json`, { id: pid, tipo: 'noticia', marca: 'ano', chat, de: quien, texto: `Del radar de ano: «${p.titulo}» (${p.fuente}). Si el link no abre (los de Google Noticias redirigen), busca la nota por el titular.${p.desc ? `\nDescripción del video (de YouTube): ${p.desc}` : ''}`, links: [p.link], codigos: [], archivos: [], fecha: new Date().toISOString() });
       escribe(`radar-${id}.hecho.json`, { por: quien, armar: true, pedido: pid });
       nuevas++; movimiento = true;
       texto = `📥 ${quien} dijo que sí. Armo las piezas en español y portugués y se las mando por aquí.`;
