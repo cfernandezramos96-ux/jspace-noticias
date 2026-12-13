@@ -97,6 +97,11 @@ imagen salvo que se diga otra cosa. Comunidad y aniversarios siempre en los dos 
   el hito, `subtitulo` (single, tie-up), `texto` [es, pt] de una línea («Hace 3 años salió…»), `imagen` = la portada
   oficial del single (sin tinte) o una foto de prensa de esa época (con tinte). Cumpleaños de ano: `portada`
   `"estilo": "foto"` con su mejor foto. Leyenda: invita a contar su recuerdo con esa canción.
+- **Aniversarios de MVs** (un MV, una collab con video o un single con MV oficial; Kazuo, 13 dic 2026): antes de armar,
+  PÍDELE EL VIDEO a Kazuo: escribe en `noticias/entrada/<id>.resultado.txt` (el bot lo manda al grupo del fanclub)
+  qué video es, el link oficial de YouTube y qué tramo sirve («🎬 Para el aniversario de X (sale el DD.MM) necesito el
+  MV: <link>. Bájalo y mándalo por aquí»). NO mandes preview hasta que llegue: con el video, la pieza lleva `"reel"`
+  (el MV en la plantilla de reel) además de la imagen, y entonces sí va el preview.
 - **Fanarts** (cada 15 días): slide `cierre` con `titulo` tipo «MÁNDANOS TU / FANART» / «MANDE SUA / FANART» (varía la
   frase cada vez; mira las anteriores en `noticias/ano/`) y `lista` de 3 pasos: publícalo etiquetando a
   @anofanclub.latam, usa #AnoFanartLatam, los elegidos salen en el fanclub. Cuando el grupo mande un fanart (imagen o

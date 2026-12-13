@@ -41,7 +41,7 @@ function horaAno(dia) {
   const tomadas = new Set();
   const dir = join(RAIZ, 'noticias', 'ano');
   if (existsSync(dir)) for (const c of readdirSync(dir)) { try { const p = JSON.parse(readFileSync(join(dir, c, 'programado.json'), 'utf8')); if (!existsSync(join(dir, c, 'publicado.json'))) tomadas.add(+new Date(p.hora)); } catch {} }
-  for (let d = 0; d < 7; d++) for (const hh of [16, 19, 22, 25]) { // UTC = Bogotá + 5
+  for (let d = 0; d < 45; d++) for (const hh of [16, 19, 22, 25]) { // 45 días: las de la agenda pueden aprobarse semanas antes (13 dic 2026: las del 31 salían el mismo día) // UTC = Bogotá + 5
     const t = new Date(); t.setUTCHours(0, 0, 0, 0); t.setUTCDate(t.getUTCDate() + d - 1); t.setUTCMinutes(hh * 60);
     // con "dia" (piezas de la agenda): el primer horario libre de ese día de Bogotá
     if (dia && new Date(+t - 5 * 3600e3).toISOString().slice(0, 10) !== dia) continue;
