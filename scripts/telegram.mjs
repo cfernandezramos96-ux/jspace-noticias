@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rename
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esComando, atiende } from './kazuotv-cal.mjs';
+import { agendaAno } from './ano-agenda.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = join(RAIZ, 'noticias', 'entrada');
@@ -36,15 +37,17 @@ const esAno = (chat) => !!anoCfg.grupo && String(chat) === String(anoCfg.grupo) 
 // «あの» es un pedido del fanclub aunque llegue por ese grupo
 // horarios del fanclub (Bogotá; en Brasil son +2 h): 11:00, 14:00, 17:00 y 20:00 → el próximo libre a más de 20 min,
 // sin repetir hora con otra pieza del fanclub ya programada
-function horaAno() {
+function horaAno(dia) {
   const tomadas = new Set();
   const dir = join(RAIZ, 'noticias', 'ano');
   if (existsSync(dir)) for (const c of readdirSync(dir)) { try { const p = JSON.parse(readFileSync(join(dir, c, 'programado.json'), 'utf8')); if (!existsSync(join(dir, c, 'publicado.json'))) tomadas.add(+new Date(p.hora)); } catch {} }
   for (let d = 0; d < 7; d++) for (const hh of [16, 19, 22, 25]) { // UTC = Bogotá + 5
     const t = new Date(); t.setUTCHours(0, 0, 0, 0); t.setUTCDate(t.getUTCDate() + d - 1); t.setUTCMinutes(hh * 60);
+    // con "dia" (piezas de la agenda): el primer horario libre de ese día de Bogotá
+    if (dia && new Date(+t - 5 * 3600e3).toISOString().slice(0, 10) !== dia) continue;
     if (+t > Date.now() + 20 * 60e3 && !tomadas.has(+t)) return t.toISOString();
   }
-  return new Date(Date.now() + 5 * 60e3).toISOString();
+  return dia ? horaAno() : new Date(Date.now() + 5 * 60e3).toISOString();
 }
 // con grupo propio del fanclub (Kazuo, 13 dic 2026: «Anofanclub»), todo lo de ano va allá y nada al grupo de JSpace
 const anoAparte = () => !!anoCfg.grupo && String(anoCfg.grupo) !== String(GRUPO);
@@ -461,7 +464,8 @@ async function decide(accion, id, quien, chat, responderA, extra) {
   } else if (accion === 'anook') {
     // horarios del fanclub como en JSpace (Kazuo, 13 dic 2026): al aprobar, va al próximo horario libre
     if (aprobado) return no(`Ya lo aprobó ${aprobado.por}: sale el ${hora(aprobado.hora)}.`);
-    const hh = horaAno();
+    const dia = prev.dia || (existsSync(join(DIR, `${id}.json`)) ? lee(`${id}.json`).dia : null);
+    const hh = horaAno(dia && dia >= new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10) ? dia : null);
     writeFileSync(join(carpeta, 'programado.json'), JSON.stringify({ hora: hh }, null, 2));
     escribe(`${id}.aprobado.json`, { modo: 'cola', por: quien, fecha, carpeta: prev.carpeta, hora: hh });
     await decir(`✅ Aprobado por ${quien}. Sale el ${hora(hh)} en el Instagram y el Facebook del fanclub.`, [{ text: '🚀 Publicar ya', callback_data: `ya:${id}` }, { text: '❌ Cancelar', callback_data: `no:${id}` }]);
@@ -557,7 +561,7 @@ async function previewAno(id, f, prev, chat, carpeta) {
   const tipo = slides.length > 1 ? `Carrusel de ${slides.length} slides` : slides.length ? 'Post de una imagen' : 'Reel';
   const texto = `🎌 Preview del fanclub: ${prev.titular || basename(carpeta)}\n${tipo}${slides.length && existsSync(join(carpeta, 'reel.mp4')) ? ' + reel' : ''}. Si lo aprueban, sale en el próximo horario del fanclub (11:00, 14:00, 17:00 o 20:00, hora de Bogotá), o al momento con «Publicar ya».\n${prev.nota ? `📝 ${prev.nota}\n` : ''}Para cambios, respóndanme con lo que quieren.\n\n—— Leyenda ——\n${leyenda}`;
   const msj = await tg('sendMessage', { chat_id: chat, text: texto.slice(0, 4000), disable_web_page_preview: true,
-    reply_markup: { inline_keyboard: [[{ text: `✅ Aprobar (sale ${hora(horaAno()).split(',').pop().trim()})`, callback_data: `ok:${id}` }, { text: '🚀 Publicar ya', callback_data: `ya:${id}` }, { text: '❌ Descartar', callback_data: `no:${id}` }],
+    reply_markup: { inline_keyboard: [[{ text: `✅ Aprobar (sale ${hora(horaAno(prev.dia)).split(',').pop().trim()})`, callback_data: `ok:${id}` }, { text: '🚀 Publicar ya', callback_data: `ya:${id}` }, { text: '❌ Descartar', callback_data: `no:${id}` }],
       [{ text: '🖼 Otra foto', callback_data: `foto:${id}` }, { text: '✂️ Más corto', callback_data: `corto:${id}` }]] } });
   escribe(`${id}.preview.enviado.json`, { ...prev, chat, mensaje: msj.message_id, album });
   unlinkSync(join(DIR, f));
@@ -703,6 +707,15 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.json$/.test(n))) {
   }
 }
 
+// agenda del fanclub (Kazuo, 13 dic 2026): aniversarios, fanarts cada 15 días, encuestas y cuentas regresivas; 3 días
+// antes deja el pedido para que la rutina lo arme y lo mande a aprobar al grupo del fanclub
+try {
+  for (const [n, a] of agendaAno(RAIZ).entries()) {
+    const pid = Date.now() + n;
+    escribe(`${pid}.json`, { id: pid, tipo: 'noticia', marca: 'ano', chat: anoCfg.grupo || GRUPO, de: 'agenda del fanclub', texto: a.texto, links: a.links, codigos: [], dia: a.dia, agenda: a.clave, fecha: new Date().toISOString() });
+    nuevas++; movimiento = true;
+  }
+} catch (e) { console.log(`agenda ano: ${e.message}`); }
 // el workflow despierta la rutina de la nube solo si hay trabajo nuevo para ella (DESPERTAR = archivo de aviso)
 if (nuevas && process.env.DESPERTAR) writeFileSync(process.env.DESPERTAR, String(nuevas));
 

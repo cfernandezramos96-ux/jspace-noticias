@@ -215,7 +215,9 @@ const TIPOS = {
     pt.forEach((x, j) => fl.append(P(x, `p ac${j ? '' : ' br'}`, 88, { off: j ? 38 : 0 })));
     const lista = d.lista || [['guarda este post', 'salve este post'], ['comenta qué opinas', 'comente o que achou'], ['síguenos: @anofanclub.latam', 'siga a gente: @anofanclub.latam']];
     const l = h('div', 'col', '', 'gap:14px;margin-top:18px');
-    lista.forEach(([a, b], j) => l.append(DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 24, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0, espejo: true })));
+    // opción igual en los dos idiomas (encuestas con nombres de canciones): una sola vez, centrada (Kazuo, 13 dic 2026)
+    lista.forEach(([a, b], j) => l.append(a === b || !b ? h('div', '', '', 'width:936px;display:flex;justify-content:center').appendChild(T(esc(a), ['', 'ce', 'bl'][j % 3], 30, { html: 1, max: 800 })).parentNode
+      : DUO('&#9633; ' + esc(a), '&#9633; ' + esc(b), 24, { html: 1, cls: ['', 'ce', 'bl'][j % 3], bandera: j === 0, espejo: true })));
     fl.append(l);
     capa.append(fl, pie());
   },

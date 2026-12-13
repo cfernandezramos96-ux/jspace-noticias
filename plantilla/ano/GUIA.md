@@ -87,6 +87,29 @@ fan informado: cercano, sin exageraciones ni emojis en las slides.
   anuncio oficial, ENTERO, sin recortar) → `dato`(s) con los detalles (quién arregla, fecha, tracklist) → `cierre`.
 - En titulares grandes no uses « »: la plantilla los cambia por “ ”.
 
+## Agenda del fanclub (Kazuo, 13 dic 2026)
+El bot deja solo, 3 días antes, pedidos «Agenda del fanclub (AAAA-MM-DD): …» desde `noticias/ano/agenda.json`. Ármalos
+como cualquier pedido y pon en el preview `"dia"` (el mismo del pedido): al aprobarlo sale ESE día. Son posts de UNA
+imagen salvo que se diga otra cosa. Comunidad y aniversarios siempre en los dos idiomas, cálidos, de fan a fan.
+- **Aniversarios** («hace X años»; cumpleaños de canciones, hitos, su época en ゆるめるモ! o en I'S): confirma la fecha en
+  la fuente antes de armar (si no cuadra, no lo armes: pon `"estado": "no va"` y una `nota` en agenda.json y dilo en el
+  preview). Slide `dato`: `fecha` = los años («3»), `etiqueta` ["ANIVERSARIO", "ANIVERSÁRIO"], `titulo` = la canción o
+  el hito, `subtitulo` (single, tie-up), `texto` [es, pt] de una línea («Hace 3 años salió…»), `imagen` = la portada
+  oficial del single (sin tinte) o una foto de prensa de esa época (con tinte). Cumpleaños de ano: `portada`
+  `"estilo": "foto"` con su mejor foto. Leyenda: invita a contar su recuerdo con esa canción.
+- **Fanarts** (cada 15 días): slide `cierre` con `titulo` tipo «MÁNDANOS TU / FANART» / «MANDE SUA / FANART» (varía la
+  frase cada vez; mira las anteriores en `noticias/ano/`) y `lista` de 3 pasos: publícalo etiquetando a
+  @anofanclub.latam, usa #AnoFanartLatam, los elegidos salen en el fanclub. Cuando el grupo mande un fanart (imagen o
+  link + @ del autor), slide `imagen` con «Fanart de @autor» en el `texto`: NUNCA sin el @ del autor ni de alguien
+  que no aceptó.
+- **Encuestas** (cada 15 días, en la semana sin fanart): slide `cierre` con la pregunta en `titulo` y 3 opciones en
+  `lista` («A · …», «B · …», «C · …»), leyenda «comenta A, B o C». Temas: canción favorita de una era, look, mejor MV,
+  mejor aparición en TV, qué canción quieren en vivo… Anota la pregunta en `noticias/ano/agenda-hecho.json` →
+  `"preguntas"` (lista) para no repetirla.
+- **Cuenta regresiva:** cuando armes una noticia de un lanzamiento o evento con fecha, añade a `agenda.json` → `fechas`
+  dos entradas `"tipo": "cuenta"`, `"estado": "aprobada"`: 7 días antes («FALTA 1 SEMANA») y el mismo día («¡HOY!»),
+  con `titulo`, `detalle` y `fuente`. Slide `dato`: `fecha` = días que faltan (o «HOY»), portada oficial sin tinte.
+
 ## noticia.json
 ```json
 {

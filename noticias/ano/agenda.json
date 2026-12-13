@@ -1,0 +1,152 @@
+{
+  "nota": "Agenda del fanclub (Kazuo, 13 dic 2026). Solo se arman las fechas con estado aprobada; las propuestas esperan su OK. Lo lee scripts/ano-agenda.mjs.",
+  "fijos": [
+    {
+      "tipo": "fanart",
+      "cada": 15,
+      "desde": "2026-12-19"
+    },
+    {
+      "tipo": "encuesta",
+      "cada": 15,
+      "desde": "2026-12-26"
+    }
+  ],
+  "fechas": [
+    {
+      "fecha": "0000-09-04",
+      "tipo": "cumpleaños",
+      "titulo_ja": "あの",
+      "titulo": "Cumpleaños de ano",
+      "detalle": "Día y mes según Wikipedia en inglés; confirmar en fuente japonesa",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2019-09-30",
+      "tipo": "ymm",
+      "titulo_ja": "ゆるめるモ!",
+      "titulo": "Su último día en You'll Melt More!",
+      "detalle": "Salida del grupo (Wikipedia en inglés; confirmar en Natalie)",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2020-09-04",
+      "tipo": "lanzamiento",
+      "titulo_ja": "デリート",
+      "titulo": "Delete",
+      "detalle": "Su primer single solista (digital)",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2022-04-08",
+      "tipo": "lanzamiento",
+      "titulo_ja": "AIDA",
+      "titulo": "Aida",
+      "detalle": "Debut en Toy's Factory · ending de Tiger & Bunny 2",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2022-11-23",
+      "tipo": "lanzamiento",
+      "titulo_ja": "ちゅ、多様性。",
+      "titulo": "Chu, Tayōsei",
+      "detalle": "Ending del episodio 7 de Chainsaw Man",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2023-12-13",
+      "tipo": "lanzamiento",
+      "titulo_ja": "猫猫吐吐",
+      "titulo": "Nyang Nyang Oeeee",
+      "detalle": "Álbum solista",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2023-12-31",
+      "tipo": "hito",
+      "titulo_ja": "NHK紅白歌合戦",
+      "titulo": "Su primer Kōhaku",
+      "detalle": "74.º Kōhaku Uta Gassen, cantó «ちゅ、多様性。»",
+      "fuente": "https://www.oricon.co.jp/news/2302357/full/",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2024-01-01",
+      "tipo": "lanzamiento",
+      "titulo_ja": "YOU&愛Heaven",
+      "titulo": "You & I Heaven",
+      "detalle": "Single",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2024-02-09",
+      "tipo": "hito",
+      "titulo_ja": "あのちゅーる",
+      "titulo": "Nace あのちゅーる",
+      "detalle": "Abre su canal de vlogs en YouTube",
+      "fuente": "https://news.allabout.co.jp/articles/o/76072/",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2024-03-20",
+      "tipo": "lanzamiento",
+      "titulo_ja": "絶絶絶絶対聖域",
+      "titulo": "Zezezezettai Seiiki",
+      "detalle": "Single con Lilas Ikuta (YOASOBI)",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2024-08-21",
+      "tipo": "lanzamiento",
+      "titulo_ja": "愛してる、なんてね。",
+      "titulo": "Aishiteru, Nante ne",
+      "detalle": "Single",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2024-10-09",
+      "tipo": "lanzamiento",
+      "titulo_ja": "許婚っきゅん",
+      "titulo": "Iinazukkyun",
+      "detalle": "Opening de Ranma ½ (2024)",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2025-06-04",
+      "tipo": "lanzamiento",
+      "titulo_ja": "",
+      "titulo": "Bone Born Bomb",
+      "detalle": "Álbum solista",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2025-09-03",
+      "tipo": "hito",
+      "titulo_ja": "日本武道館",
+      "titulo": "Su primer Budokan",
+      "detalle": "Primer concierto propio en el Nippon Budokan",
+      "fuente": "https://www.fashion-press.net/news/128914",
+      "estado": "propuesta"
+    },
+    {
+      "fecha": "2026-06-03",
+      "tipo": "lanzamiento",
+      "titulo_ja": "貸しっぱなしデスティニー",
+      "titulo": "Kashippanashi Destiny",
+      "detalle": "Single digital, con la marcha de Keroro",
+      "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
+      "estado": "propuesta"
+    }
+  ]
+}
