@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T11:37:58.311Z",
+  "actualizado": "2026-12-13T11:43:07.555Z",
   "posts": [
     {
       "externo": true,
@@ -2719,6 +2719,20 @@
       "programado": "2026-12-13T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-hide-homenaje/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-13-ryo-kun-cumple",
+      "titular": "Feliz cumpleaños, Ryo-kun",
+      "franja": "extra",
+      "estado": "aprobado",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-13T15:30:00.000Z",
+      "programado": "2026-12-13T15:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-13-ryo-kun-cumple/slide-01.jpg",
       "video": false
     },
     {
