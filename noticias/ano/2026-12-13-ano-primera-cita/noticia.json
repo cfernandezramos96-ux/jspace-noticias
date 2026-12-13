@@ -1,0 +1,21 @@
+{
+ "titular": "ano: en la primera cita, se paga a medias",
+ "link": "https://mdpr.jp/news/detail/4883451",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "2026-10-realsound-azul-2.jpg",
+   "encuadre": "50% 35%",
+   "forma": "ancha",
+   "tinte": true,
+   "etiqueta": ["EN TV", "NA TV"],
+   "titulo": "A MEDIAS",
+   "subtitulo": "ANO EN «HONMADEKKA!? TV»",
+   "texto": [
+    "En la primera cita, ano prefiere dividir la cuenta: quiere igualdad",
+    "No 1º encontro, a ano prefere dividir a conta: quer igualdade"
+   ]
+  }
+ ],
+ "marca": "ano"
+}
