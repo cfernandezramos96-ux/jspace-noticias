@@ -8,12 +8,15 @@
    "encuadre": "20% 30%",
    "forma": "ancha",
    "tinte": false,
-   "etiqueta": ["NUEVO VLOG", "NOVO VLOG"],
+   "etiqueta": [
+    "NUEVO VLOG",
+    "NOVO VLOG"
+   ],
    "titulo": "SU CLOSET",
    "subtitulo": "EN SU CANAL あのちゅーる",
    "texto": [
-    "Nuevo video: ano muestra su closet y hace una limpieza de ropa (断捨離)",
-    "Novo vídeo: a ano mostra seu closet e faz uma limpa nas roupas (断捨離)"
+    "Revisa una montaña de ropa de sus colaboraciones y, entre anécdotas, le cuesta soltar casi todo.",
+    "Ela revisa uma montanha de roupas das suas colaborações e, entre histórias, tem dificuldade de largar quase tudo."
    ]
   }
  ],
