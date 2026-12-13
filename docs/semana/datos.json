@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T14:00:49.700Z",
+  "actualizado": "2026-12-13T15:30:54.136Z",
   "posts": [
     {
       "externo": true,
@@ -2730,15 +2730,20 @@
       "carpeta": "noticias/2026-12-13-ryo-kun-cumple",
       "titular": "Feliz cumpleaños, Ryo-kun",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-13T15:30:00.000Z",
+      "hora": "2026-12-13T15:30:20.986Z",
       "programado": "2026-12-13T15:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-ryo-kun-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg5NDdHjJMS/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1907394851042645",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-yaiba-t2-ending",
