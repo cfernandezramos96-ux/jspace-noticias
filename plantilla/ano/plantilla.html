@@ -132,7 +132,8 @@ const TIPOS = {
     const sinLado = !d.fecha && !d.cuando; // sin fecha, la foto ocupa todo el ancho (Kazuo, 13 dic 2026: espacio en blanco a la derecha)
     const f = d.imagen ? (sinLado && d.forma !== 'vertical' ? FOTO(d, 936, 526, base) : FOTO(d, d.forma === 'vertical' ? 420 : 520, 520, base)) : null;
     fl.append(f ? (sinLado && d.forma !== 'vertical' ? f : fila(f, lado)) : lado);
-    if (!f) fl.classList.add('centro');
+    // sin imagen, o con la foto a todo el ancho (sin fecha): todo centrado, nada cargado a un lado (Kazuo, 13 dic 2026)
+    if (!f || (sinLado && d.forma !== 'vertical')) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 160, { min: 80, rojo: !d.fecha }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 64, { off: 38 }));
     if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 26));

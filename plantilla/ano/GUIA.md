@@ -11,6 +11,18 @@ Fanclub Latam» (no en JSpace). Carrusel + reel: sale el carrusel y luego el ree
 fanclub el reel sale NORMAL al feed, nunca como reel de prueba (trial) como en JSpace (Kazuo, 11 dic 2026). Pon
 `"marca": "ano"` en noticia.json. Nunca se usa la plantilla ni el logo de JSpace.
 
+**NUNCA modifiques `plantilla/ano/plantilla.html` ni `scripts/ano-render.mjs`** (Kazuo, 13 dic 2026: una rutina cambió
+la plantilla por su cuenta y las piezas salieron con una composición que él no aprobó). El diseño lo cambia Kazuo en
+una sesión aparte. Si una corrección del grupo pide algo que la plantilla no hace, arma la pieza con lo que hay y
+explícalo en la `nota` del preview.
+
+**Qué cubrimos:** todo lo de ano, no solo noticias: apariciones en TV y radio, dramas, películas, revistas y portadas,
+entrevistas, publicidad, colaboraciones, eventos y lives. Para una aparición en TV sin fecha que destacar: `noticia`
+sin `fecha`, con la captura o foto oficial del programa a todo el ancho (`"forma": "ancha"`, la plantilla lo centra).
+
+**Horarios:** no pongas hora en el preview. Al aprobar, el bot lo manda al próximo horario libre del fanclub (11:00,
+14:00, 17:00 o 20:00 de Bogotá; uno por horario), o al momento con «🚀 Publicar ya».
+
 ## Pasos
 1. Lee el pedido. Si trae `tuits` (el bot ya leyó X), el tuit oficial de ano o de su equipo es fuente primaria; sus
    fotos y video ya están en `archivos`. Si es un link de prensa o del radar, confírmalo en una fuente seria (Toy's

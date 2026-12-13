@@ -29,9 +29,23 @@ if (!TOKEN) { console.error('falta TELEGRAM_TOKEN'); process.exit(1); }
 // español y portugués con la plantilla del fanclub (scripts/ano-render.mjs) y solo MANDA las piezas: nunca publica.
 const ANO_CFG = join(RAIZ, 'noticias', 'ano', 'config.json');
 const anoCfg = existsSync(ANO_CFG) ? JSON.parse(readFileSync(ANO_CFG, 'utf8')) : {};
-const esAno = (chat) => !!anoCfg.grupo && String(chat) === String(anoCfg.grupo);
+// el grupo de JSpace NUNCA es «el del fanclub», aunque alguien mande /fanclub ahí (13 dic 2026: pasó y todo lo de JSpace
+// se volvía del fanclub); en ese grupo, lo del fanclub se pide empezando con «ano» / «fanclub» (pideAno)
+const esAno = (chat) => !!anoCfg.grupo && String(chat) === String(anoCfg.grupo) && String(chat) !== String(GRUPO);
 // por ahora todo va en el grupo de JSpace (Kazuo, 11 dic 2026): un mensaje que empieza con «ano», «#ano», «fanclub» o
 // «あの» es un pedido del fanclub aunque llegue por ese grupo
+// horarios del fanclub (Bogotá; en Brasil son +2 h): 11:00, 14:00, 17:00 y 20:00 → el próximo libre a más de 20 min,
+// sin repetir hora con otra pieza del fanclub ya programada
+function horaAno() {
+  const tomadas = new Set();
+  const dir = join(RAIZ, 'noticias', 'ano');
+  if (existsSync(dir)) for (const c of readdirSync(dir)) { try { const p = JSON.parse(readFileSync(join(dir, c, 'programado.json'), 'utf8')); if (!existsSync(join(dir, c, 'publicado.json'))) tomadas.add(+new Date(p.hora)); } catch {} }
+  for (let d = 0; d < 7; d++) for (const hh of [16, 19, 22, 25]) { // UTC = Bogotá + 5
+    const t = new Date(); t.setUTCHours(0, 0, 0, 0); t.setUTCDate(t.getUTCDate() + d - 1); t.setUTCMinutes(hh * 60);
+    if (+t > Date.now() + 20 * 60e3 && !tomadas.has(+t)) return t.toISOString();
+  }
+  return new Date(Date.now() + 5 * 60e3).toISOString();
+}
 const pideAno = (chat, t = '') => esAno(chat) || /^\s*(#?ano|fanclub|あの)(\s|:|,|$)/i.test(t);
 mkdirSync(DIR, { recursive: true });
 
@@ -180,6 +194,7 @@ for (const u of updates) {
   if (/^\/fanclub(@\w+)?\b/.test(texto) && m.chat.type !== 'private') {
     const ok = GRUPO && await tg('getChatMember', { chat_id: GRUPO, user_id: m.from?.id }).then((r) => ['creator', 'administrator', 'member'].includes(r.status)).catch(() => false);
     if (!ok) { await tg('sendMessage', { chat_id: chat, text: 'Solo alguien del equipo de JSpace puede activarme aquí.' }); continue; }
+    if (String(chat) === String(GRUPO)) { await tg('sendMessage', { chat_id: chat, text: 'Este es el grupo de JSpace: aquí lo del fanclub ya funciona empezando el mensaje con «ano» o «fanclub». /fanclub es solo para un grupo aparte del fanclub.' }); continue; }
     Object.assign(anoCfg, { grupo: chat, titulo: m.chat.title || '', por: m.from?.first_name || '', fecha: new Date().toISOString() });
     mkdirSync(dirname(ANO_CFG), { recursive: true }); writeFileSync(ANO_CFG, JSON.stringify(anoCfg, null, 2));
     await tg('sendMessage', { chat_id: chat, text: AYUDA_ANO }); movimiento = true;
@@ -392,7 +407,8 @@ async function decide(accion, id, quien, chat, responderA, extra) {
   if (prev.marca === 'ano' && !['foto', 'corto', 'no', 'ok', 'ya'].includes(accion)) return no('Ese botón no es del fanclub.');
   const carpeta = join(RAIZ, prev.carpeta);
   // fanclub (Kazuo, 11 dic 2026): sin horarios; al aprobar sale ya en Instagram y Facebook del fanclub
-  if (prev.marca === 'ano' && (accion === 'ok' || accion === 'ya')) accion = 'anoya';
+  if (prev.marca === 'ano' && accion === 'ok') accion = 'anook';
+  if (prev.marca === 'ano' && accion === 'ya') accion = 'anoya';
   const aprobado = existsSync(join(DIR, `${id}.aprobado.json`)) ? lee(`${id}.aprobado.json`) : null;
   if (existsSync(join(carpeta, 'publicado.json'))) return no('Ese ya salió publicado.');
   if (existsSync(join(DIR, `${id}.descartado.json`))) return no(`Ese lo descartó ${lee(`${id}.descartado.json`).por}.`);
@@ -439,12 +455,19 @@ async function decide(accion, id, quien, chat, responderA, extra) {
     await decir(new Date(prev.hora) > new Date()
       ? `✅ Aprobado por ${quien}. Sale el ${hora(prev.hora)}`
       : `✅ Aprobado por ${quien}. Su hora ya pasó: sale en la próxima publicación (12:30, 3:00, 6:30 o 9:00 p. m.).`, cambiar);
+  } else if (accion === 'anook') {
+    // horarios del fanclub como en JSpace (Kazuo, 13 dic 2026): al aprobar, va al próximo horario libre
+    if (aprobado) return no(`Ya lo aprobó ${aprobado.por}: sale el ${hora(aprobado.hora)}.`);
+    const hh = horaAno();
+    writeFileSync(join(carpeta, 'programado.json'), JSON.stringify({ hora: hh }, null, 2));
+    escribe(`${id}.aprobado.json`, { modo: 'cola', por: quien, fecha, carpeta: prev.carpeta, hora: hh });
+    await decir(`✅ Aprobado por ${quien}. Sale el ${hora(hh)} en el Instagram y el Facebook del fanclub.`, [{ text: '🚀 Publicar ya', callback_data: `ya:${id}` }, { text: '❌ Cancelar', callback_data: `no:${id}` }]);
   } else if (accion === 'anoya') {
-    if (aprobado) return no(`Ya lo aprobó ${aprobado.por}: está saliendo.`);
+    if (aprobado?.modo === 'ya') return no(`${aprobado.por} ya pidió publicarlo ya: está saliendo.`);
     const ahora = new Date().toISOString();
     writeFileSync(join(carpeta, 'programado.json'), JSON.stringify({ hora: ahora }, null, 2));
-    escribe(`${id}.aprobado.json`, { modo: 'cola', por: quien, fecha, carpeta: prev.carpeta, hora: ahora });
-    await decir(`✅ Aprobado por ${quien}. Sale en un par de minutos en el Instagram y el Facebook del fanclub; les mando los links.`, [{ text: '❌ Cancelar', callback_data: `no:${id}` }]);
+    escribe(`${id}.aprobado.json`, { modo: 'ya', por: quien, fecha, carpeta: prev.carpeta, hora: ahora });
+    await decir(`🚀 ${quien} pidió publicarlo ya. Sale en un par de minutos en el Instagram y el Facebook del fanclub; les mando los links.`, [{ text: '❌ Cancelar', callback_data: `no:${id}` }]);
   } else if (accion === 'ya') {
     escribe(`${id}.aprobado.json`, { modo: 'ya', por: quien, fecha, carpeta: prev.carpeta });
     nuevas++;
@@ -529,9 +552,9 @@ async function previewAno(id, f, prev, chat, carpeta) {
   }
   const leyenda = existsSync(join(carpeta, 'leyenda.txt')) ? readFileSync(join(carpeta, 'leyenda.txt'), 'utf8').trim() : '(sin leyenda)';
   const tipo = slides.length > 1 ? `Carrusel de ${slides.length} slides` : slides.length ? 'Post de una imagen' : 'Reel';
-  const texto = `🎌 Preview del fanclub: ${prev.titular || basename(carpeta)}\n${tipo}${slides.length && existsSync(join(carpeta, 'reel.mp4')) ? ' + reel' : ''}. Si lo aprueban, sale al momento en el Instagram y el Facebook del fanclub.\n${prev.nota ? `📝 ${prev.nota}\n` : ''}Para cambios, respóndanme con lo que quieren.\n\n—— Leyenda ——\n${leyenda}`;
+  const texto = `🎌 Preview del fanclub: ${prev.titular || basename(carpeta)}\n${tipo}${slides.length && existsSync(join(carpeta, 'reel.mp4')) ? ' + reel' : ''}. Si lo aprueban, sale en el próximo horario del fanclub (11:00, 14:00, 17:00 o 20:00, hora de Bogotá), o al momento con «Publicar ya».\n${prev.nota ? `📝 ${prev.nota}\n` : ''}Para cambios, respóndanme con lo que quieren.\n\n—— Leyenda ——\n${leyenda}`;
   const msj = await tg('sendMessage', { chat_id: chat, text: texto.slice(0, 4000), disable_web_page_preview: true,
-    reply_markup: { inline_keyboard: [[{ text: '✅ Aprobar y publicar', callback_data: `ok:${id}` }, { text: '❌ Descartar', callback_data: `no:${id}` }],
+    reply_markup: { inline_keyboard: [[{ text: `✅ Aprobar (sale ${hora(horaAno()).split(',').pop().trim()})`, callback_data: `ok:${id}` }, { text: '🚀 Publicar ya', callback_data: `ya:${id}` }, { text: '❌ Descartar', callback_data: `no:${id}` }],
       [{ text: '🖼 Otra foto', callback_data: `foto:${id}` }, { text: '✂️ Más corto', callback_data: `corto:${id}` }]] } });
   escribe(`${id}.preview.enviado.json`, { ...prev, chat, mensaje: msj.message_id, album });
   unlinkSync(join(DIR, f));

@@ -194,7 +194,7 @@ automáticos.
 registrado con `/fanclub` (`noticias/ano/config.json`). **Por ahora (Kazuo, 11 dic 2026) todo va en el grupo de JSpace:** sin `config.json`, el radar de ano y los avisos de «ya salió» del fanclub van ahí, y un mensaje que empieza con «ano», «#ano», «fanclub» o «あの» es un pedido del fanclub. Todo pedido con `"marca": "ano"` se arma con
 `plantilla/ano/GUIA.md` (léela antes): piezas bilingües español + portugués con la plantilla del fanclub
 (`scripts/ano-render.mjs`), en `noticias/ano/<carpeta>`, y preview con `"marca": "ano"`. **Sale solo con aprobación
-del grupo del fanclub** («✅ Aprobar y publicar»): el bot deja `programado.json` y `publicar.mjs --cola` lo publica en
+del grupo** («✅ Aprobar» → próximo horario del fanclub: 11:00, 14:00, 17:00 o 20:00 de Bogotá; «🚀 Publicar ya» → al momento): el bot deja `programado.json` y `publicar.mjs --cola` lo publica en
 @anofanclub.latam y en la página «Ano-chan Fanclub Latam» (cuentas según `"marca": "ano"`), nunca en JSpace. Su radar (`scripts/ano-radar.mjs`, dentro de radar.mjs)
 mira Toy's Factory, su YouTube oficial y Google Noticias en japonés; los tuits de X los lee el bot (fxtwitter) cuando
 alguien pega el link, y llegan en `tuits` del pedido con sus fotos y video en `archivos`.

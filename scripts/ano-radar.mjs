@@ -2,7 +2,7 @@
 // en cada vuelta (cada 2 h), sin Claude. X no se puede leer gratis desde un bot, así que mira las fuentes que repiten lo
 // que ella anuncia: las noticias de Toy's Factory (su disquera), su canal oficial de YouTube y Google Noticias en
 // japonés. Lo que solo sale en X lo pega el fanclub en su grupo (el bot lee el tuit).
-// Avisa al grupo del fanclub (noticias/ano/config.json → "grupo") con «✅ Ármalo» / «❌ No»; máximo 4 por vuelta y 8
+// Avisa al grupo del fanclub (noticias/ano/config.json → "grupo") con «✅ Ármalo» / «❌ No»; máximo 5 por vuelta y 14
 // al día. Su estado va dentro de noticias/entrada/radar.json, en "ano" (el workflow del radar ya guarda ese archivo).
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -37,7 +37,10 @@ async function hallazgos() {
     if (id && Date.now() - fecha < 3 * 86400e3) out.push({ clave: `yt${id}`, titulo: `🎬 ${titulo}`, link: `https://www.youtube.com/watch?v=${id}`, fuente: 'YouTube oficial' });
   }
   // 3. prensa japonesa (Natalie, Oricon, Billboard Japan, Real Sound…) por Google Noticias
-  for (const q of ['あのちゃん when:1d', '"ano" (あの OR あのちゃん) when:1d']) {
+  // no solo noticias: TV, radio, dramas, revistas, entrevistas, publicidad, eventos, todo lo de ano (Kazuo, 13 dic 2026)
+  for (const q of ['あのちゃん when:1d', '"ano" (あの OR あのちゃん) when:1d', 'あのちゃん (出演 OR テレビ OR 番組 OR ラジオ) when:1d',
+    'あのちゃん (ドラマ OR 映画 OR 声優 OR 主演) when:1d', 'あのちゃん (雑誌 OR 表紙 OR インタビュー OR グラビア) when:1d',
+    'あのちゃん (CM OR コラボ OR イベント OR ライブ) when:1d']) {
     const xml = await lee(gn(q));
     for (const it of xml.split(/<item[\s>]/).slice(1)) {
       const titulo = limpia((it.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
@@ -63,7 +66,7 @@ export async function radarAno(estado, { TOKEN, PRUEBA, GRUPO }) {
   for (const h of nuevos) {
     a.vistos[h.clave] = new Date().toISOString();
     // la primera vez solo memoriza lo que ya hay; luego, sin repetir la misma nota con otro titular
-    if (primera || avisar.length >= 4 || a.avisos + avisar.length >= 8) continue;
+    if (primera || avisar.length >= 5 || a.avisos + avisar.length >= 14) continue;
     if ([...avisar, ...Object.values(a.pendientes)].some((p) => norm(p.titulo).slice(0, 24) === norm(h.titulo).slice(0, 24))) continue;
     avisar.push(h);
   }
