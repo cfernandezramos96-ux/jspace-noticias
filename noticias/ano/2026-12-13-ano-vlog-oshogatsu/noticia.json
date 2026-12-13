@@ -1,0 +1,24 @@
+{
+ "titular": "Nuevo vlog de ano: «Perdón, diciembre, pero ya llegó el Año Nuevo»",
+ "link": "https://youtu.be/sbiwR2OIZ-M",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "miniatura-vlog.jpg",
+   "encuadre": "35% 30%",
+   "forma": "ancha",
+   "tinte": false,
+   "etiqueta": [
+    "NUEVO VLOG",
+    "NOVO VLOG"
+   ],
+   "titulo": "AÑO NUEVO",
+   "subtitulo": "EN SU CANAL あのちゅーる",
+   "texto": [
+    "Perdón, diciembre, pero ya llegó el Año Nuevo: nuevo video en YouTube",
+    "Desculpa, dezembro, mas o Ano Novo chegou: novo vídeo no YouTube"
+   ]
+  }
+ ],
+ "marca": "ano"
+}
