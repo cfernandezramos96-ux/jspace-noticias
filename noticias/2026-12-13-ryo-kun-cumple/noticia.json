@@ -1,0 +1,21 @@
+{
+  "formato": "imagen",
+  "franja": "extra",
+  "efemeride": true,
+  "reel_prueba": false,
+  "titular": "Feliz cumpleaños, Ryo-kun",
+  "link": "https://www.maximumthehormone.jp/",
+  "temas": [
+    "jmusic"
+  ],
+  "slides": [
+    {
+      "tipo": "efemeride",
+      "imagen": "ryo-kun.jpg",
+      "encuadre": "53% 0%",
+      "etiqueta": "Cumpleaños",
+      "titulo": "Feliz cumpleaños, **Ryo‑kun**",
+      "subtitulo": "Maximum The Hormone · 48 años"
+    }
+  ]
+}
