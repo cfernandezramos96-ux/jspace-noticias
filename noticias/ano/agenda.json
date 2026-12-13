@@ -1,410 +1,4 @@
 {
-<<<<<<< Updated upstream
- "nota": "Agenda del fanclub. Lista de efemérides de Kazuo (13 dic 2026), aprobada. Solo se arman las de estado aprobada; \"ya\": \"AAAA-MM-DD\" = esa fecha se pide de una vez (no 3 días antes). Lo lee scripts/ano-agenda.mjs.",
- "fijos": [
-  {
-   "tipo": "fanart",
-   "cada": 15,
-   "desde": "2026-12-19"
-  },
-  {
-   "tipo": "encuesta",
-   "cada": 15,
-   "desde": "2026-12-26"
-  }
- ],
- "fechas": [
-  {
-   "fecha": "2024-01-01",
-   "tipo": "lanzamiento",
-   "titulo_ja": "YOU&愛Heaven",
-   "titulo": "You & I Heaven",
-   "detalle": "Sencillo digital",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-01-14",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "Super Nyang Oeeee-chan Happyōkai",
-   "detalle": "Show especial en el NHK Hall donde anunció su primer Budokan",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-01-14",
-   "tipo": "lanzamiento",
-   "titulo_ja": "ピカレスクヒーロー",
-   "titulo": "Picaresque Hero",
-   "detalle": "Sencillo digital",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-01-15",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "-ABSOLUTE SANCTUARY-",
-   "detalle": "Blu-ray de su show en vivo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2021-02-12",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "SWEETSIDE SUICIDE",
-   "detalle": "Sencillo de su etapa independiente",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-02-14",
-   "tipo": "lanzamiento",
-   "titulo_ja": "この世界に二人だけ",
-   "titulo": "Kono Sekai ni Futari Dake",
-   "detalle": "Sencillo escrito por ano",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-02-18",
-   "tipo": "lanzamiento",
-   "titulo_ja": "呪いをかけて、まぼろしをといて。",
-   "titulo": "Noroi wo Kakete, Maboroshi wo Toite",
-   "detalle": "Blu-ray de su concierto en el Nippon Budokan",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-03-20",
-   "tipo": "lanzamiento",
-   "titulo_ja": "絶絶絶絶対聖域",
-   "titulo": "Zezezezettai Seiiki",
-   "detalle": "Con Lilas Ikuta para la película Dead Dead Demon's Dededede Destruction, donde ano es Kadode Koyama",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-03-19",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "MTV VMAJ 2025",
-   "detalle": "Participación en los premios MTV VMAJ",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-03-07",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "ano HALL TOUR 2026",
-   "detalle": "Arranca su gira de salas en Atsugi, Kanagawa",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2022-04-08",
-   "tipo": "lanzamiento",
-   "titulo_ja": "AIDA",
-   "titulo": "AIDA",
-   "detalle": "Su debut major con Toy's Factory · ending de TIGER & BUNNY 2",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2023-04-04",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "ano no All Night Nippon 0",
-   "detalle": "Empieza su programa de radio",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-04-20",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "Nyang-Nyang Oeeee en vinilo",
-   "detalle": "Vinilo de su álbum y de From THE FIRST TAKE",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-04-08",
-   "tipo": "lanzamiento",
-   "titulo_ja": "愛晩餐",
-   "titulo": "Ai Bansan",
-   "detalle": "Sencillo digital",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2021-05-17",
-   "tipo": "is",
-   "titulo_ja": "",
-   "titulo": "I'S",
-   "detalle": "Nace su banda I'S, con ano en voz y guitarra",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2023-05-17",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "Chu, Tayōsei. en vinilo",
-   "detalle": "Edición en vinilo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-05-20",
-   "tipo": "hito",
-   "titulo_ja": "ハッピーラッキーチャッピー",
-   "titulo": "Happy Lucky Chappy",
-   "detalle": "Anuncian que es el opening de Takopi's Original Sin",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-06-03",
-   "tipo": "lanzamiento",
-   "titulo_ja": "貸しっぱなしデスティニー",
-   "titulo": "Kashippanashi Destiny",
-   "detalle": "Sencillo digital con «Mata Kaettekita Kero! to March»",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-06-04",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "BONE BORN BOMB",
-   "detalle": "Su segundo álbum de estudio",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2023-06-21",
-   "tipo": "lanzamiento",
-   "titulo_ja": "スマイルあげない",
-   "titulo": "Smile Agenai",
-   "detalle": "Colaboración con McDonald's Japón",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-06-28",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "Takopi's Original Sin",
-   "detalle": "Se estrena el anime con su opening Happy Lucky Chappy",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2014-07-09",
-   "tipo": "ymm",
-   "titulo_ja": "",
-   "titulo": "Unforgettable Final Odyssey",
-   "detalle": "Álbum de You'll Melt More! con ano",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-07-30",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "Music Splash!!",
-   "detalle": "Se presenta en KT Zepp Yokohama",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2021-08-04",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "F Wonderful World",
-   "detalle": "Sencillo independiente",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-08-21",
-   "tipo": "lanzamiento",
-   "titulo_ja": "愛してる、なんてね。",
-   "titulo": "Aishiteru, Nante ne.",
-   "detalle": "Sencillo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-08-28",
-   "tipo": "lanzamiento",
-   "titulo_ja": "社会の窓",
-   "titulo": "Shakai no Mado",
-   "detalle": "Su versión en el tributo a CreepHyp",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2021-08-31",
-   "tipo": "is",
-   "titulo_ja": "",
-   "titulo": "DON'T COMMIT SUICIDE",
-   "detalle": "Primer miniálbum de I'S",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-08-01",
-   "tipo": "is",
-   "titulo_ja": "",
-   "titulo": "I'S anuncia su final",
-   "detalle": "Anuncian que la banda se despide a fin de año",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "0000-09-04",
-   "tipo": "cumpleaños",
-   "titulo_ja": "あの",
-   "titulo": "Cumpleaños de ano",
-   "detalle": "",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2020-09-04",
-   "tipo": "lanzamiento",
-   "titulo_ja": "デリート",
-   "titulo": "Delete",
-   "detalle": "Su primer sencillo solista como ano",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2021-09-15",
-   "tipo": "lanzamiento",
-   "titulo_ja": "アパシー",
-   "titulo": "Apathy",
-   "detalle": "Sencillo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2013-09-21",
-   "tipo": "ymm",
-   "titulo_ja": "ゆるめるモ!",
-   "titulo": "Entra a You'll Melt More!",
-   "detalle": "Debut en vivo como integrante de la tercera generación",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2019-09-30",
-   "tipo": "ymm",
-   "titulo_ja": "ゆるめるモ!",
-   "titulo": "Se gradúa de You'll Melt More!",
-   "detalle": "Después de seis años en el grupo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-09-03",
-   "tipo": "hito",
-   "titulo_ja": "呪いをかけて、まぼろしをといて。",
-   "titulo": "Su primer Budokan",
-   "detalle": "Primer concierto propio en el Nippon Budokan",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2025-09-04",
-   "tipo": "lanzamiento",
-   "titulo_ja": "呪いをかけて、まぼろしをといて。",
-   "titulo": "Noroi wo Kakete, Maboroshi wo Toite",
-   "detalle": "Sencillo físico",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2022-10-12",
-   "tipo": "lanzamiento",
-   "titulo_ja": "ちゅ、多様性。",
-   "titulo": "Chu, Tayōsei.",
-   "detalle": "Ending de Chainsaw Man, uno de sus mayores éxitos internacionales (con «Fuhen» el mismo día)",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-10-09",
-   "tipo": "lanzamiento",
-   "titulo_ja": "許婚っきゅん",
-   "titulo": "Iinazukkyun",
-   "detalle": "Opening del remake de Ranma ½",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-10-28",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "Oshi no Ko",
-   "detalle": "Se estrena la serie en Prime Video, donde ano es MEM-cho",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2022-11-23",
-   "tipo": "lanzamiento",
-   "titulo_ja": "ちゅ、多様性。",
-   "titulo": "Chu, Tayōsei. en físico",
-   "detalle": "Sale en físico junto con «Fuhen»",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2024-11-15",
-   "tipo": "lanzamiento",
-   "titulo_ja": "",
-   "titulo": "SHINSEKAI Yori",
-   "detalle": "Colaboración con Lilas Ikuta",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2023-12-13",
-   "tipo": "lanzamiento",
-   "titulo_ja": "猫猫吐吐",
-   "titulo": "Nyang-Nyang Oeeee",
-   "detalle": "Su primer álbum de estudio como solista",
-   "estado": "aprobada",
-   "ya": "2026-12-13"
-  },
-  {
-   "fecha": "2023-12-31",
-   "tipo": "hito",
-   "titulo_ja": "NHK紅白歌合戦",
-   "titulo": "Su primer Kōhaku",
-   "detalle": "74.º Kōhaku Uta Gassen, cantó «Chu, Tayōsei.»",
-   "estado": "aprobada",
-   "ya": "2026-12-31"
-  },
-  {
-   "fecha": "2024-12-13",
-   "tipo": "is",
-   "titulo_ja": "",
-   "titulo": "Último día de I'S",
-   "detalle": "La banda cierra actividades",
-   "estado": "no va",
-   "ya": "2026-12-13",
-   "nota": "13 dic 2024 no se confirma: I'S anunció (1 ago 2024) que se disolvía a fin de año; último single 18 nov 2024; sin fuente del 13.12."
-  },
-  {
-   "fecha": "2025-12-31",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "COUNTDOWN JAPAN 25/26",
-   "detalle": "Despidió el año en Makuhari Messe",
-   "estado": "aprobada",
-   "ya": "2026-12-31"
-  },
-  {
-   "fecha": "2026-01-25",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "FUKUOKA MUSIC FES. 2026",
-   "detalle": "Participación en el festival",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-05-03",
-   "tipo": "hito",
-   "titulo_ja": "",
-   "titulo": "JAPAN JAM 2026",
-   "detalle": "Participación en el festival",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-09-05",
-   "tipo": "lanzamiento",
-   "titulo_ja": "ラブにダイブ",
-   "titulo": "Love ni Dive",
-   "detalle": "Sencillo",
-   "estado": "aprobada"
-  },
-  {
-   "fecha": "2026-11-18",
-   "tipo": "lanzamiento",
-   "titulo_ja": "キライのちスキ！",
-   "titulo": "Kirai no Chi Suki!",
-   "detalle": "EP de seis canciones",
-   "estado": "aprobada"
-  }
- ]
-=======
   "nota": "Agenda del fanclub. Lista de efemérides de Kazuo (13 dic 2026), aprobada. Solo se arman las de estado aprobada; \"ya\": \"AAAA-MM-DD\" = esa fecha se pide de una vez (no 3 días antes). Lo lee scripts/ano-agenda.mjs.",
   "fijos": [
     {
@@ -510,15 +104,6 @@
       "estado": "aprobada"
     },
     {
-      "fecha": "2022-03-07",
-      "tipo": "is",
-      "titulo_ja": "",
-      "titulo": "Analog Memory",
-      "detalle": "Single de I'S",
-      "fuente": "https://jpop.fandom.com/wiki/I%27s",
-      "estado": "aprobada"
-    },
-    {
       "fecha": "2017-03-15",
       "tipo": "ymm",
       "titulo_ja": "孤独と逆襲EP",
@@ -550,6 +135,15 @@
       "titulo_ja": "絶絶絶絶対聖域",
       "titulo": "Zezezezettai Seiiki",
       "detalle": "Con Lilas Ikuta para la película Dead Dead Demon's Dededede Destruction, donde ano es Kadode Koyama",
+      "estado": "aprobada"
+    },
+    {
+      "fecha": "2015-03-25",
+      "tipo": "ymm",
+      "titulo_ja": "",
+      "titulo": "Hamidasumo!",
+      "detalle": "Sencillo de You'll Melt More!",
+      "fuente": "Lista de Kazuo (13 dic 2026)",
       "estado": "aprobada"
     },
     {
@@ -762,15 +356,6 @@
       "estado": "aprobada"
     },
     {
-      "fecha": "2022-08-10",
-      "tipo": "is",
-      "titulo_ja": "不毛戦争",
-      "titulo": "Fumou Sensou",
-      "detalle": "Segundo EP de I'S",
-      "fuente": "https://jpop.fandom.com/wiki/I%27s",
-      "estado": "aprobada"
-    },
-    {
       "fecha": "2015-08-12",
       "tipo": "ymm",
       "titulo_ja": "文学と破壊EP",
@@ -785,6 +370,24 @@
       "titulo_ja": "愛してる、なんてね。",
       "titulo": "Aishiteru, Nante ne.",
       "detalle": "Sencillo",
+      "estado": "aprobada"
+    },
+    {
+      "fecha": "2016-08-24",
+      "tipo": "collab",
+      "titulo_ja": "勹″ッと＜るSUMMER",
+      "titulo": "Guttokuru SUMMER · Seiko Oomori",
+      "detalle": "ano canta como invitada y coprotagoniza el MV",
+      "fuente": "Lista de Kazuo (13 dic 2026)",
+      "estado": "aprobada"
+    },
+    {
+      "fecha": "2015-08-26",
+      "tipo": "collab",
+      "titulo_ja": "ハッピーエンド",
+      "titulo": "Happy End · Goodbye Fujiyama",
+      "detalle": "ano sale en la portada, protagoniza el MV y hace los coros",
+      "fuente": "Lista de Kazuo (13 dic 2026)",
       "estado": "aprobada"
     },
     {
@@ -809,7 +412,7 @@
       "tipo": "is",
       "titulo_ja": "",
       "titulo": "DON'T COMMIT SUICIDE",
-      "detalle": "Primer miniálbum de I'S",
+      "detalle": "Primer mini álbum de I'S, con «Analog Memory»",
       "estado": "aprobada"
     },
     {
@@ -859,6 +462,15 @@
       "titulo_ja": "ラブにダイブ",
       "titulo": "Love ni Dive",
       "detalle": "Sencillo",
+      "estado": "aprobada"
+    },
+    {
+      "fecha": "2022-09-14",
+      "tipo": "is",
+      "titulo_ja": "不毛戦争",
+      "titulo": "Fumou Sensou",
+      "detalle": "Sencillo digital de I'S (luego en el mini álbum Boku no Haru wa Do-Natsu-Chū)",
+      "fuente": "https://jpop.fandom.com/wiki/I%27s",
       "estado": "aprobada"
     },
     {
@@ -917,6 +529,15 @@
       "titulo_ja": "ちゅ、多様性。",
       "titulo": "Chu, Tayōsei.",
       "detalle": "Ending de Chainsaw Man, uno de sus mayores éxitos internacionales (con «Fuhen» el mismo día)",
+      "estado": "aprobada"
+    },
+    {
+      "fecha": "2023-10-25",
+      "tipo": "collab",
+      "titulo_ja": "僕は頑張るよっ feat. ano",
+      "titulo": "Boku wa Ganbaru yo feat. ano · Shinsei Kamattechan",
+      "detalle": "Tema de la película Nokorimono ni wa Fuku ga Aru",
+      "fuente": "Lista de Kazuo (13 dic 2026)",
       "estado": "aprobada"
     },
     {
@@ -1002,8 +623,9 @@
       "titulo_ja": "",
       "titulo": "Último día de I'S",
       "detalle": "La banda cierra actividades",
-      "estado": "aprobada",
-      "ya": "2026-12-13"
+      "estado": "no va",
+      "ya": "2026-12-13",
+      "nota": "13 dic 2024 no se confirma: I'S anunció (1 ago 2024) que se disolvía a fin de año; último single 18 nov 2024; sin fuente del 13.12."
     },
     {
       "fecha": "2014-12-17",
@@ -1051,5 +673,4 @@
       "estado": "aprobada"
     }
   ]
->>>>>>> Stashed changes
 }
