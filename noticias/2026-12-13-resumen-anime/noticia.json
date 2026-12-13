@@ -1,0 +1,89 @@
+{
+ "titular": "anime",
+ "link": "",
+ "formato": "semanal",
+ "franja": "extra",
+ "tema": "anime",
+ "slides": [
+  {
+   "tipo": "semanal",
+   "imagen": "n2.jpg",
+   "encuadre": "50% 20%",
+   "titulo": "Lo más\n**destacado**\nde la semana",
+   "tema": "Anime",
+   "rango": "Semana 50 · 7 al 13 de diciembre"
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n0.png",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "titulo": "**Pokémon: Wild Card**\nllegará en el verano de 2027",
+   "texto": "Su segundo teaser la sitúa en la Fukuoka real."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n1.png",
+   "encuadre": "50% 0%",
+   "posicion": "abajo",
+   "tema": "claro",
+   "sombra": 1,
+   "titulo": "**Shirobako** tendrá película live action en 2027",
+   "texto": "P.A. Works supervisará toda la producción."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n2.jpg",
+   "encuadre": "50% 0%",
+   "posicion": "abajo",
+   "tema": "claro",
+   "sombra": 1,
+   "titulo": "El anime de **JoJo** celebrará sus 15 años en 2027",
+   "texto": "Ya hay logo, teaser y web oficial del proyecto."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n3.png",
+   "encuadre": "22% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "titulo": "**Black Night Parade** tendrá anime en 2027",
+   "texto": "Hikaru Nakamura, autora de Saint Young Men, ya tiene tráiler."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n4.png",
+   "encuadre": "68% 50%",
+   "posicion": "abajo",
+   "sombra": 0.9,
+   "tema": "oscuro",
+   "titulo": "**Shin no Seijo** llegará el **10 de enero** con tráiler y temas musicales",
+   "texto": "El opening estará a cargo de H△G."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n5.jpg",
+   "encuadre": "50% 20%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "Muere **Jun Maeda**, creador de Clannad y Angel Beats!",
+   "texto": "Falleció el 28 de noviembre, a los 51 años."
+  },
+  {
+   "tipo": "mosaico",
+   "imagenes": [
+    "n2.jpg",
+    "n1.png",
+    "n3.png",
+    "n0.png"
+   ],
+   "texto": "¿Cuál fue tu **favorita**?"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

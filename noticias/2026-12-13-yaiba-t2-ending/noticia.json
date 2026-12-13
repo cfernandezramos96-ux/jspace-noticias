@@ -1,0 +1,39 @@
+{
+ "titular": "Usada Pekora y HoneyWorks ponen el ending de la T2 de YAIBA",
+ "link": "https://animecorner.me/yaiba-samurai-legend-season-2-reveals-main-trailer-ending-song-by-usada-pekora-and-honeyworks/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "a.png",
+   "encuadre": "85% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "titulo": "Usada Pekora y HoneyWorks ponen el ending de **YAIBA**",
+   "texto": "La segunda temporada llegará el 9 de enero de 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "b.jpg"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Los **temas** de la T2",
+   "subtitulo": "Samurai Legend · Episodio 25",
+   "texto": "**Opening:** «CHASE!», de CHiCO with HoneyWorks\n**Ending:** «Hana mo Dango mo Atomawashi», de HoneyWorks y Usada Pekora\n**Estudio:** WIT STUDIO",
+   "imagen": "c.jpg",
+   "proporcion": 1.33,
+   "encuadre": "50% 50%"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "titular": "jmusic",
+ "link": "",
+ "formato": "semanal",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "semanal",
+   "imagen": "n4.jpg",
+   "encuadre": "50% 50%",
+   "titulo": "Lo más\n**destacado**\nde la semana",
+   "tema": "J-Music",
+   "rango": "Semana 50 · 7 al 13 de diciembre"
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n0.jpg",
+   "encuadre": "50% 40%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "Kenshi Yonezu dibuja a Maomao para su nuevo tema",
+   "texto": "«Haru ga Tomori» llegará el 14 de diciembre."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n1.jpg",
+   "encuadre": "50% 30%",
+   "posicion": "abajo",
+   "sombra": 0.8,
+   "tema": "oscuro",
+   "titulo": "Kyary Pamyu Pamyu lanza álbum tras cinco años",
+   "texto": "«Harajuku no Mother» llegará el 29 de enero."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n2.jpg",
+   "encuadre": "41% 30%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "claro",
+   "titulo": "**Pink Lady** vuelve al Kōhaku por sus 50 años de carrera",
+   "texto": "Mie y Kei se presentarán juntas el 31 de diciembre."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n3.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "titulo": "**Godiego** interpreta «Monkey Magic» en THE FIRST TAKE",
+   "texto": "La canción de «Saiyuki», con banda en vivo."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n4.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1,
+   "titulo": "**BREAKERZ** pone el nuevo opening de Detective Conan",
+   "texto": "«Luv never die» llegará el 10 de febrero de 2027."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "**BRADIO** hará una pausa a finales de 2027",
+   "texto": "Antes de parar harán una gira nacional por Japón.",
+   "imagen": "n5.jpg",
+   "proporcion": 1.5,
+   "encuadre": "50% 50%"
+  },
+  {
+   "tipo": "mosaico",
+   "imagenes": [
+    "n0.jpg",
+    "n1.jpg",
+    "n3.jpg",
+    "n2.jpg"
+   ],
+   "texto": "¿Cuál fue tu **favorita**?"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
