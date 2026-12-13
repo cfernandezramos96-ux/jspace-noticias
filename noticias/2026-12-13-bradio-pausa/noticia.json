@@ -16,6 +16,12 @@
    "encuadre": "50% 50%"
   },
   {
+   "tipo": "texto",
+   "titulo": "El aviso, **traducido**",
+   "subtitulo": "Comunicado oficial · 13 dic 2026",
+   "texto": "BRADIO y su agencia agradecen a fans, staff y colaboradores por 17 años. La decisión llegó después de hablarlo entre los tres. Hasta la pausa seguirán sacando música y tocando en vivo. La fecha exacta aún se está definiendo."
+  },
+  {
    "tipo": "dato",
    "antes": "La banda de funk rock cerrará una etapa de",
    "dato": "17 años",
