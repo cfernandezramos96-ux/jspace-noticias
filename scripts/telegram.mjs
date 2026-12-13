@@ -46,6 +46,9 @@ function horaAno() {
   }
   return new Date(Date.now() + 5 * 60e3).toISOString();
 }
+// con grupo propio del fanclub (Kazuo, 13 dic 2026: «Anofanclub»), todo lo de ano va allá y nada al grupo de JSpace
+const anoAparte = () => !!anoCfg.grupo && String(anoCfg.grupo) !== String(GRUPO);
+const chatDe = (p, prev) => (anoAparte() && (p?.marca === 'ano' || prev?.marca === 'ano') ? anoCfg.grupo : p?.chat || GRUPO);
 const pideAno = (chat, t = '') => esAno(chat) || /^\s*(#?ano|fanclub|あの)(\s|:|,|$)/i.test(t);
 mkdirSync(DIR, { recursive: true });
 
@@ -316,7 +319,7 @@ for (const u of updates) {
   });
   if (m.media_group_id) albumes[m.media_group_id] = u.update_id;
   await tg('sendMessage', { chat_id: chat, reply_to_message_id: m.message_id, text: pideAno(chat, texto)
-    ? `📥 Recibido${x.tuits.length ? ` (leí ${x.tuits.length > 1 ? 'los tuits' : 'el tuit'})` : ''}. Armo las piezas en español y portugués y se las mando por aquí.`
+    ? `📥 Recibido${x.tuits.length ? ` (leí ${x.tuits.length > 1 ? 'los tuits' : 'el tuit'})` : ''}. Armo las piezas en español y portugués y ${anoAparte() && !esAno(chat) ? 'el preview llega al grupo del fanclub' : 'se las mando por aquí'}.`
     : '📥 Recibido. Lo armo y les mando el preview para que lo aprueben.' });
   console.log(`entrada guardada: ${u.update_id}`);
   nuevas++;
@@ -499,7 +502,7 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.preview\.json$/.test(n))) 
   const id = f.split('.')[0];
   const prev = lee(f);
   const pedido = existsSync(join(DIR, `${id}.json`)) ? lee(`${id}.json`) : null;
-  const chat = pedido?.chat || GRUPO;
+  const chat = chatDe(pedido, prev);
   if (!chat) continue;
   const carpeta = join(RAIZ, prev.carpeta);
   // un preview nuevo de un post ya aprobado (lo cambiaron): sale de la cola y hay que aprobarlo otra vez
@@ -566,7 +569,7 @@ async function previewAno(id, f, prev, chat, carpeta) {
 for (const f of readdirSync(DIR).filter((n) => n.endsWith('.resultado.txt'))) {
   const id = f.replace('.resultado.txt', '');
   const pedido = existsSync(join(DIR, `${id}.json`)) ? lee(`${id}.json`) : null;
-  const chat = pedido?.chat || GRUPO;
+  const chat = chatDe(pedido);
   if (!chat) continue;
   await tg('sendMessage', { chat_id: chat, text: readFileSync(join(DIR, f), 'utf8').slice(0, 4000), disable_web_page_preview: false });
   renameSync(join(DIR, f), join(DIR, `${id}.enviado.txt`));
@@ -583,9 +586,9 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.preview\.enviado\.json$/.t
 for (const { f, p } of Object.values(ultimoDe)) {
   const id = f.split('.')[0], hay = (s) => existsSync(join(DIR, `${id}.${s}`));
   if (hay('aprobado.json') || hay('descartado.json') || hay('manual.json') || existsSync(join(RAIZ, p.carpeta, 'publicado.json'))) continue;
-  const falta = new Date(p.hora) - Date.now(), chat = p.chat || GRUPO;
+  const falta = new Date(p.hora) - Date.now(), chat = chatDe(p);
   if (!chat || falta < -12 * 3600e3) continue;
-  const responder = p.mensaje ? { reply_to_message_id: p.mensaje, allow_sending_without_reply: 'true' } : {};
+  const responder = p.mensaje && String(chat) === String(p.chat) ? { reply_to_message_id: p.mensaje, allow_sending_without_reply: 'true' } : {};
   const solo = saleSolo(p);
   if (solo && falta <= 0 && falta > -60 * 60e3) {
     // el de mediodía sin video: llegó su hora y nadie decidió; se aprueba solo (como el botón ✅) y la sección 6 lo publica
@@ -685,7 +688,7 @@ for (const f of readdirSync(DIR).filter((n) => /^\d+\.json$/.test(n))) {
   // 9 nov 2026: también las instrucciones que terminan en un preview propio (antes daban la alarma falsa de demora)
   if (hay('preview.json') || hay('preview.enviado.json')) continue;
   if (!p.fecha || Date.now() - new Date(p.fecha) < LIMITE) continue;
-  const chat = p.chat || GRUPO;
+  const chat = chatDe(p);
   const r = hay('reintento.json') ? lee(`${id}.reintento.json`) : null;
   if (!r) {
     escribe(`${id}.reintento.json`, { fecha: new Date().toISOString() });

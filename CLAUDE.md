@@ -191,7 +191,7 @@ automáticos.
   el PC. No se usa Metricool para esto: no trae los posts a tiempo (Kazuo, 4 nov 2026).
 
 **AnoFanclub Latam (Kazuo, 11 dic 2026):** el mismo bot atiende el grupo del fanclub de ano (@anofanclub.latam),
-registrado con `/fanclub` (`noticias/ano/config.json`). **Por ahora (Kazuo, 11 dic 2026) todo va en el grupo de JSpace:** sin `config.json`, el radar de ano y los avisos de «ya salió» del fanclub van ahí, y un mensaje que empieza con «ano», «#ano», «fanclub» o «あの» es un pedido del fanclub. Todo pedido con `"marca": "ano"` se arma con
+registrado con `/fanclub` (`noticias/ano/config.json`). **Desde el 13 dic 2026 el fanclub tiene su grupo propio («Anofanclub»):** radar de ano, previews, aprobaciones y avisos de «ya salió» van solo ahí, nunca al grupo de JSpace. Un mensaje en el grupo de JSpace que empieza con «ano», «#ano», «fanclub» o «あの» sigue siendo un pedido del fanclub, pero su preview llega al grupo del fanclub. Todo pedido con `"marca": "ano"` se arma con
 `plantilla/ano/GUIA.md` (léela antes): piezas bilingües español + portugués con la plantilla del fanclub
 (`scripts/ano-render.mjs`), en `noticias/ano/<carpeta>`, y preview con `"marca": "ano"`. **Sale solo con aprobación
 del grupo** («✅ Aprobar» → próximo horario del fanclub: 11:00, 14:00, 17:00 o 20:00 de Bogotá; «🚀 Publicar ya» → al momento): el bot deja `programado.json` y `publicar.mjs --cola` lo publica en
