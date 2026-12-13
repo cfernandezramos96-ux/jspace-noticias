@@ -1,11 +1,5 @@
 {
   "vistos": {
-    "db0293fffa": "2026-12-06T13:57:02.378Z",
-    "851f8e4bf5": "2026-12-06T13:57:02.378Z",
-    "91a6a9af70": "2026-12-06T13:57:02.378Z",
-    "f8b5b08a11": "2026-12-06T22:04:07.566Z",
-    "0709fbf388": "2026-12-06T22:04:07.567Z",
-    "ba3731f8bd": "2026-12-06T22:04:07.567Z",
     "1287b81c3f": "2026-12-07T03:48:30.998Z",
     "b22cad6916": "2026-12-07T03:48:30.998Z",
     "2acaddab09": "2026-12-07T16:16:11.211Z",
@@ -20,14 +14,7 @@
     "a7f034a265": "2026-12-11T06:10:09.329Z",
     "815651d88b": "2026-12-11T14:28:18.001Z"
   },
-  "pendientes": {
-    "815651d88b": {
-      "titulo": "「劇場版 薬屋のひとりごと」米津玄師が猫猫を描き下ろし、主題歌ジャケット公開 - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtU2d5U0VqSG0tU0NQakdlZlN2Ql9MbGJHVnJtS3ZzSHN2YlFacFN6Q211UjdsdGhHYU5BWTVfWm1UdlR0RFF2OTBBSFI?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-12-11T14:28:18.001Z"
-    }
-  },
+  "pendientes": {},
   "dia": "2026-12-13",
   "avisos": 0,
   "ano": {
@@ -63,7 +50,20 @@
       "gn273c26a3e4": "2026-12-13T06:40:10.587Z",
       "gn89d0d84294": "2026-12-13T06:40:10.587Z",
       "gn303e5add32": "2026-12-13T06:40:10.587Z",
-      "gnbfc44ba884": "2026-12-13T06:40:10.587Z"
+      "gnbfc44ba884": "2026-12-13T06:40:10.587Z",
+      "ytKNIIUo5tw7o": "2026-12-13T22:18:56.736Z",
+      "yt9j8BKO-px6Q": "2026-12-13T22:18:56.737Z",
+      "gnbc8bb42b43": "2026-12-13T22:18:56.737Z",
+      "gnd9dc6162b7": "2026-12-13T22:18:56.737Z",
+      "gnea5dc4763c": "2026-12-13T22:18:56.737Z",
+      "gn75e009b07b": "2026-12-13T22:18:56.737Z",
+      "gn0ad2d46258": "2026-12-13T22:18:56.737Z",
+      "gne5d41fb3d2": "2026-12-13T22:18:56.737Z",
+      "gnfc3e859b9b": "2026-12-13T22:18:56.737Z",
+      "gn5ce2f97f6d": "2026-12-13T22:18:56.737Z",
+      "gnba06230550": "2026-12-13T22:18:56.737Z",
+      "gn8d37dd5dcb": "2026-12-13T22:18:56.737Z",
+      "gnbd05e0a619": "2026-12-13T22:18:56.737Z"
     },
     "pendientes": {
       "ytGpf2Iuj05NI": {
@@ -119,16 +119,48 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aZU5ldGlMbXhRRHIyUlJSLWdYa0pTenpoeTdybTRoT19hRm95SUhKUDd4OEJma0lyS09FaTlnWk05UkhFUDlnZVZ6aC1mQnVlbzVuaE5iSWpoOGczM0E?oc=5",
         "fuente": "山陽新聞",
         "fecha": "2026-12-13T06:40:11.919Z"
+      },
+      "yt9j8BKO-px6Q": {
+        "titulo": "🎬 【クローゼット】人間関係のように簡単にはいかない断捨離【大量洋服紹介】",
+        "link": "https://www.youtube.com/watch?v=9j8BKO-px6Q",
+        "fuente": "あのちゅーる (vlogs)",
+        "desc": "あのだ\n人間関係ぐらい簡単に洋服も断捨離できたらいいのに。\n\n結局別の倉庫にも入らなかった洋服が発生しそれらは売りましたyo.\n勿論超倍速推薦",
+        "fecha": "2026-12-13T22:18:56.737Z"
+      },
+      "gnbc8bb42b43": {
+        "titulo": "関連写真 | あのちゃん、島崎和歌子らと『オールスター感謝祭’26秋』“祝勝会” 安藤なつがオフショット公開「優勝おめでとう」 - オリコンニュース",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aWng5YkhHakxwMXg0cVZLTmxVM01IRDBKYnI4b1l0MHoya3JKazZjT2ZGNUprUHgxWURKc2g4QlM1WVVXc0JJX184dmRlMGNFQUx5RklqaFpnTEtUSGJjQk9JTF9fUThwenc?oc=5",
+        "fuente": "オリコンニュース",
+        "fecha": "2026-12-13T22:18:57.283Z"
+      },
+      "gnd9dc6162b7": {
+        "titulo": "あのちゃん、実は全然飲まないものとは？「“体に悪いからやめろ”って言われがちで…」（スポニチアネックス） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZjZDbzI1djRXRDZMVnVhbjN6XzhwcUpqcGh4aFl5X3BOd0NhU0U5Q0hsdHZCcE5HMHJBdnVmLVdPNjlhaGk3dlVVRkQxdFAyRWk4cmY3TmNkY0xMTlVaRVRXSk5WOEJnT2FPUlVmZkpiamhxZWFQaVJCNlVvTU0?oc=5",
+        "fuente": "Yahoo!ニュース",
+        "fecha": "2026-12-13T22:18:57.808Z"
+      },
+      "gn75e009b07b": {
+        "titulo": "「おじさんの自覚あるのに」困惑するファンも…丸山隆平、あのちゃんの楽屋に「別収録で訪問＆オーラ診断」告白で指摘された“距離感” - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlcxaUpKTXBFeU1uQUZnazdCTDFzUGVzYTVHY05nd0pJUE0xejRoNWtSR0Y4cTlhUGVtZWFpUk9VTDl0YTUzNDNXdzh0VVRhc2dWSjhvQ1FxOG5KM05EYjZXaVlkLU5BQ2hQVTRxQ2p6TV9UeE5va3FiX1lHTndmaTRWdTlqdXhPS1BYMF9HeU8wRFnSAY8BQVVfeXFMT01SRG5OaFBqbEtLQWU5NDh1b0ljcjZ2Nzh5QV8wa2ZnSXBkNWFWSXkxenNyWEFkRlp2TWRRdVplcGNrV2JYcXk3b192ZjVTSkNfbG9XWVIwOUtSU2pwVHNydTk5RVQ5RjVJTlZmb2NPdWhEUU1EQ003ZGxFUmVuaVo0Vmc4RldZdFd4elFBVWs?oc=5",
+        "fuente": "ｄメニューニュース",
+        "fecha": "2026-12-13T22:18:58.069Z"
+      },
+      "gn8d37dd5dcb": {
+        "titulo": "あの STAFF (@ano_staff) on X - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kWFdQd3Y2YVFpODVOcFZZa2tKbWk4bW5vMEh5M3AtQjRLbHFWRFhZMWJZMUJya0kzWjV3?oc=5",
+        "fuente": "Howl.Link",
+        "fecha": "2026-12-13T22:18:58.330Z"
       }
     },
     "dia": "2026-12-13",
-    "avisos": 4
+    "avisos": 9
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-13T06:40:09.263Z",
     "hachi_08": "2026-12-13T06:40:04.384Z",
     "RADWIMPS": "2026-12-13T06:40:07.204Z",
-    "ONEOKROCK_japan": "2026-12-13T06:40:09.680Z"
+    "ONEOKROCK_japan": "2026-12-13T06:40:09.680Z",
+    "utadahikaru": "2026-12-13T22:18:50.899Z"
   },
   "diaX": "2026-12-13",
   "avisosX": 0
