@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T17:31:43.057Z",
+  "actualizado": "2026-12-13T23:31:38.693Z",
   "posts": [
     {
       "externo": true,
@@ -2783,16 +2783,21 @@
       "carpeta": "noticias/2026-12-13-matsurika",
       "titular": "Tales of Matsurika llegará el 5 de enero con opening de Kana Boon",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-13T23:30:00.000Z",
+      "hora": "2026-12-13T23:30:43.274Z",
       "programado": "2026-12-13T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-matsurika/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg6ECZBoWX0/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1907866994328764",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-resumen-anime",
