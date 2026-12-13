@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T15:30:54.136Z",
+  "actualizado": "2026-12-13T17:31:43.057Z",
   "posts": [
     {
       "externo": true,
@@ -2749,16 +2749,21 @@
       "carpeta": "noticias/2026-12-13-yaiba-t2-ending",
       "titular": "Usada Pekora y HoneyWorks ponen el ending de la T2 de YAIBA",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-13T17:30:00.000Z",
+      "hora": "2026-12-13T17:30:44.480Z",
       "programado": "2026-12-13T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-yaiba-t2-ending/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg5a2EJDEWZ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1907546084360855",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-13-resumen-jmusic",
