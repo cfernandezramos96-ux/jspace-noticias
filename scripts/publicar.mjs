@@ -137,6 +137,14 @@ async function publica(carpeta) {
   // Etiquetas (Kazuo, 4 nov 2026): en eventos se etiqueta a la productora que lo organiza y al artista.
   // noticia.json "etiquetas": ["breakfast_live", "otobokebeaver"] → van en la primera imagen del post al publicar.
   // Hay que ponerlas aquí: si después se etiqueta desde la app editando el post, Instagram quita la collab.
+  // encuesta nativa de Instagram (Kazuo, 13 dic 2026): "encuesta": ["opción A", "opción B", …] en noticia.json, de 2 a 4
+  // opciones de 1-25 caracteres; va en el contenedor del post (en un carrusel, en el del carrusel) y la leyenda es la
+  // pregunta. Queda abierta sin límite de tiempo. Solo con la API de inicio de sesión con Facebook (graph.facebook.com).
+  let conEncuesta = {};
+  try {
+    const op = (JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8')).encuesta || []).map((x) => String(x).trim().slice(0, 25)).filter(Boolean).slice(0, 4);
+    if (op.length >= 2) conEncuesta = { poll_attachment: JSON.stringify(Object.fromEntries(op.map((x, i) => [`option_${'abcd'[i]}`, x]))), is_poll_duration_extended: 'true' };
+  } catch {}
   let etiquetas = [];
   try { etiquetas = JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8')).etiquetas || []; } catch {}
   const tags = etiquetas.slice(0, 20).map((u, i) => ({ username: u.replace(/^@/, ''), x: 0.15 + 0.7 * ((i % 3) / 2), y: 0.12 + 0.1 * Math.floor(i / 3) }));
@@ -145,9 +153,9 @@ async function publica(carpeta) {
   const media = (url, extra) => url.endsWith('.mp4') ? { media_type: 'VIDEO', video_url: url, ...extra } : { image_url: url, ...extra };
   let contenedor;
   if (soloReel) {
-    contenedor = (await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: await sube(join(carpeta, 'reel.mp4')), caption: leyenda, share_to_feed: 'true' })).id;
+    contenedor = (await api('POST', `${USER}/media`, { media_type: 'REELS', video_url: await sube(join(carpeta, 'reel.mp4')), caption: leyenda, share_to_feed: 'true', ...conEncuesta })).id;
   } else if (slides.length === 1) {
-    contenedor = (await api('POST', `${USER}/media`, media(urls[0], { caption: leyenda, ...conColab, ...conTags(0) }))).id;
+    contenedor = (await api('POST', `${USER}/media`, media(urls[0], { caption: leyenda, ...conColab, ...conTags(0), ...conEncuesta }))).id;
   } else {
     const hijos = [];
     for (let i = 0; i < urls.length; i++) {
@@ -155,7 +163,7 @@ async function publica(carpeta) {
       await listo(id, `slide ${i + 1}`);
       hijos.push(id);
     }
-    contenedor = (await api('POST', `${USER}/media`, { media_type: 'CAROUSEL', children: hijos.join(','), caption: leyenda, ...conColab })).id;
+    contenedor = (await api('POST', `${USER}/media`, { media_type: 'CAROUSEL', children: hijos.join(','), caption: leyenda, ...conColab, ...conEncuesta })).id;
   }
   await listo(contenedor, 'post');
   const { id } = await api('POST', `${USER}/media_publish`, { creation_id: contenedor });
@@ -283,7 +291,10 @@ async function enFacebook(carpeta, registro, leyenda, urlDe = {}) {
       const url = urlDe[f] || await sube(join(carpeta, f));
       fotos.push((await api('POST', `${PAGINA}/photos`, { url, published: 'false', access_token: pt })).id);
     }
-    const params = { message: leyenda, access_token: pt };
+    // Facebook no tiene la encuesta nativa de Instagram: allá se vota en comentarios
+    let enc = 0; try { enc = (JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8')).encuesta || []).length; } catch {}
+    const voto = enc >= 2 ? `\n\n🗳️ Comenta tu favorita: ${'ABCD'.slice(0, enc).split('').join(', ').replace(/, (\w)$/, ' o $1')} · Comente a sua favorita` : '';
+    const params = { message: leyenda + voto, access_token: pt };
     fotos.forEach((fbid, i) => { params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: fbid }); });
     const { id } = await api('POST', `${PAGINA}/feed`, params);
     // el permalink_url de la API trae un id viejo de la página (1856998409415623) que la app del celular no abre
