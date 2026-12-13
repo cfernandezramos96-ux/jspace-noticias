@@ -97,6 +97,12 @@ imagen salvo que se diga otra cosa. Comunidad y aniversarios siempre en los dos 
   el hito, `subtitulo` (single, tie-up), `texto` [es, pt] de una línea («Hace 3 años salió…»), `imagen` = la portada
   oficial del single (sin tinte) o una foto de prensa de esa época (con tinte). Cumpleaños de ano: `portada`
   `"estilo": "foto"` con su mejor foto. Leyenda: invita a contar su recuerdo con esa canción.
+- **Portadas de singles y álbumes** (Kazuo, 13 dic 2026: no la encontré y él la sacó buscando el nombre en Google):
+  primero la búsqueda de iTunes, que da la portada oficial en alta y confirma la fecha:
+  `https://itunes.apple.com/search?term=<nombre en japonés>&country=jp&entity=album` → `artworkUrl100` cambiando
+  `100x100bb` por `1200x1200bb`. Si hay varias ediciones, usa la que sale con ano (mírala con Read): en collabs suele
+  haber una edición sin ella. Si no aparece, busca en Tower Records, Natalie, Oricon o la disquera. No uses fotos de
+  relleno.
 - **Aniversarios de MVs** (un MV, una collab con video o un single con MV oficial; Kazuo, 13 dic 2026): antes de armar,
   PÍDELE EL VIDEO a Kazuo: escribe en `noticias/entrada/<id>.resultado.txt` (el bot lo manda al grupo del fanclub)
   qué video es, el link oficial de YouTube y qué tramo sirve («🎬 Para el aniversario de X (sale el DD.MM) necesito el
