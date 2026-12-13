@@ -1,0 +1,1 @@
+Listo, ya corregí el espacio en blanco: la foto ahora ocupa todo el ancho. Te mando el preview nuevo con botones.

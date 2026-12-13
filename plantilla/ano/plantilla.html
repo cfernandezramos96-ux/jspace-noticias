@@ -129,8 +129,9 @@ const TIPOS = {
     const fl = h('div', 'flujo', '', 'top:190px');
     const et = etiquetas(d.etiqueta); if (et) fl.append(et);
     const lado = col(grande(d.fecha, 150, 300), d.cuando ? T(par(d.cuando).join(' · '), 'bl u', 22) : null);
-    const f = d.imagen ? FOTO(d, d.forma === 'vertical' ? 420 : 520, 520, base) : null;
-    fl.append(f ? fila(f, lado) : lado);
+    const sinLado = !d.fecha && !d.cuando; // sin fecha, la foto ocupa todo el ancho (Kazuo, 13 dic 2026: espacio en blanco a la derecha)
+    const f = d.imagen ? (sinLado && d.forma !== 'vertical' ? FOTO(d, 936, 526, base) : FOTO(d, d.forma === 'vertical' ? 420 : 520, 520, base)) : null;
+    fl.append(f ? (sinLado && d.forma !== 'vertical' ? f : fila(f, lado)) : lado);
     if (!f) fl.classList.add('centro');
     fl.append(P(d.titulo, '', 160, { min: 80, rojo: !d.fecha }));
     if (d.subtitulo) fl.append(P(d.subtitulo, 'ce', 64, { off: 38 }));
