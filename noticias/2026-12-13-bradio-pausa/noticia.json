@@ -1,0 +1,28 @@
+{
+ "titular": "BRADIO anuncia que hará una pausa a finales de 2027",
+ "link": "https://natalie.mu/music/news/702618",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "texto",
+   "titulo": "**BRADIO** hará una pausa a finales de 2027",
+   "subtitulo": "Pausa · 2027",
+   "texto": "Antes de parar harán una gira nacional por Japón.",
+   "imagen": "bradio.jpg",
+   "proporcion": 1.5,
+   "encuadre": "50% 50%"
+  },
+  {
+   "tipo": "dato",
+   "antes": "La banda de funk rock cerrará una etapa de",
+   "dato": "17 años",
+   "texto": "desde que se formó en 2010. Más detalles de 2027, el 18 de diciembre."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
