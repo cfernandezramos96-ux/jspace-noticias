@@ -204,6 +204,25 @@ const TIPOS = {
     if (d.texto) fl.append(DUO(par(d.texto)[0], par(d.texto)[1], 25, { cls: '' }));
     capa.append(fl, pie());
   },
+  // encuesta de canciones (Kazuo, 13 dic 2026): pregunta + las 3 o 4 canciones con su portada, letra y nombre en romaji
+  canciones(d, base, capa, i, total) {
+    capa.append(logo(153, 60, 22), T(`${String(i + 1).padStart(2, '0')}/${String(total).padStart(2, '0')}`, 'ce num', 20, { rot: 0 }));
+    capa.lastChild.style.position = 'absolute';
+    const fl = h('div', 'flujo centro', '', 'top:170px;gap:12px');
+    const [es, pt] = par(d.titulo || ['¿CUÁL ES TU FAVORITA?', 'QUAL É SUA FAVORITA?']);
+    fl.append(P(es, '', 76, { min: 44, rojo: true }), P(pt, 'p br', 60, { min: 36 }));
+    const c = d.canciones || [], dos = c.length > 3, lado = dos ? 300 : 270;
+    const g = h('div', '', '', `display:grid;grid-template-columns:repeat(${dos ? 2 : c.length},${lado + 40}px);gap:30px 40px;margin-top:26px;justify-items:center`);
+    c.forEach((x, j) => {
+      const cel = h('div', '', '', 'display:flex;flex-direction:column;align-items:center;gap:14px;position:relative');
+      const f = FOTO({ imagen: x.imagen, encuadre: x.encuadre || 'center' }, lado, lado, base); f.dataset.cinta = 'no';
+      const letra = T('ABCD'[j], 'ce', 44, { rot: -4 }); letra.style.cssText += ';position:absolute;left:-6px;top:-18px;z-index:5'; letra.dataset.sobre = '1';
+      cel.append(f, letra, T(esc(x.nombre), ['', 'ce', 'bl'][j % 3], 26, { html: 1, max: lado + 40 }));
+      g.append(cel);
+    });
+    fl.append(g);
+    capa.append(fl, pie());
+  },
   // cierre: pregunta o llamado + lista para guardar, comentar y seguir
   cierre(d, base, capa) {
     // logo, pregunta y lista en un solo eje, centrados (Kazuo, 11 dic 2026)
@@ -325,6 +344,7 @@ window.arma = async (n, base) => {
     const o = sec.getBoundingClientRect(), capa = sec.querySelector('.capa');
     sec.querySelectorAll('[data-foto]').forEach((f, j) => {
       const r = f.getBoundingClientRect();
+      if (f.dataset.cinta === 'no') return; // cuadrícula de la encuesta: sin cinta (taparía las letras)
       if (f.dataset.cinta === 'abajo') { capa.append(h('div', 'cinta', '', `left:${r.left - o.left - 50}px;top:${r.bottom - o.top - 40}px;transform:rotate(32deg)`)); return; }
       capa.append(h('div', 'cinta', '', j % 2 ? `left:${r.left - o.left - 60}px;top:${r.top - o.top + 10}px;transform:rotate(-32deg)` : `left:${r.right - o.left - 120}px;top:${r.top - o.top - 22}px;transform:rotate(30deg)`));
     });
@@ -334,7 +354,7 @@ window.arma = async (n, base) => {
     sec.querySelectorAll('.duo').forEach((e) => { if (e.offsetHeight > 300) AVISOS.push(`${sec.id}: el texto «${e.textContent.trim().slice(0, 40)}» es demasiado largo para ir en dos columnas (máx. ~140 caracteres por idioma)`); });
     // REGLA (Kazuo, 11 dic 2026): ningún texto pisa una foto
     const fotos = [...sec.querySelectorAll('[data-foto]')].map((f) => f.getBoundingClientRect());
-    for (const e of sec.querySelectorAll('.flujo .w, .flujo .t')) {
+    for (const e of sec.querySelectorAll('.flujo .w, .flujo .t')) { if (e.dataset.sobre) continue; // la letra de la encuesta va encima a propósito
       const r = e.getBoundingClientRect();
       if (fotos.some((f) => r.left < f.right - 6 && r.right > f.left + 6 && r.top < f.bottom - 6 && r.bottom > f.top + 6)) { AVISOS.push(`${sec.id}: «${e.textContent.trim().slice(0, 40)}» pisa la foto`); break; }
     }

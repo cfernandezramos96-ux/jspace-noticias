@@ -16,7 +16,7 @@ const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const carpeta = process.argv[2] && resolve(process.argv[2]);
 if (!carpeta) { console.error('uso: node scripts/ano-render.mjs noticias/ano/<carpeta>'); process.exit(1); }
 const n = JSON.parse(readFileSync(join(carpeta, 'noticia.json'), 'utf8'));
-for (const f of readdirSync(carpeta)) if (/^slide-\d+\.jpg$|^hoja\.png$|^reel(-marco)?\.(png|jpg|mp4)$/.test(f)) unlinkSync(join(carpeta, f));
+for (const f of readdirSync(carpeta)) if (/^slide-\d+\.(jpg|mp4)$|^hoja\.png$|^reel(-marco)?\.(png|jpg|mp4)$/.test(f)) unlinkSync(join(carpeta, f));
 const ff = (args) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: 'inherit' });
 
 // reel: fotograma para la vista previa y para saber si el video es vertical
@@ -68,5 +68,17 @@ if (r) {
     '-map', '[v]', ...(conAudio ? ['-map', '[au]', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000'] : []),
     '-r', '30', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-movflags', '+faststart', join(carpeta, 'reel.mp4')]);
   console.log('✓ reel.mp4');
+}
+// slide con fragmento de canción (Kazuo, 13 dic 2026: encuestas de canciones): "audio", "desde", "segundos" → slide-NN.mp4
+// (la misma imagen con el audio, −14 LUFS y fundidos); en Instagram va como video dentro del carrusel, en Facebook la imagen
+for (const [i, s] of (n.slides || []).entries()) {
+  if (!s.audio) continue;
+  if (!existsSync(join(carpeta, s.audio))) { console.error(`slide ${i + 1}: falta el audio ${s.audio}`); process.exit(1); }
+  const base = join(carpeta, `slide-${String(i + 1).padStart(2, '0')}`), seg = Math.min(s.segundos || 15, 59);
+  ff(['-loop', '1', '-framerate', '30', '-i', base + '.jpg', '-ss', String(s.desde || 0), '-t', String(seg), '-i', join(carpeta, s.audio),
+    '-filter_complex', `[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=in:d=0.5,afade=t=out:st=${seg - 1.2}:d=1.2[a]`, '-map', '0:v', '-map', '[a]',
+    '-t', String(seg), '-c:v', 'libx264', '-tune', 'stillimage', '-pix_fmt', 'yuv420p', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+    '-movflags', '+faststart', base + '.mp4']);
+  console.log(`✓ slide ${i + 1} con audio (${seg} s)`);
 }
 if (avisos.length) { console.error('⚠️ Se sale de la zona segura (acorta el texto y vuelve a renderizar):\n' + avisos.join('\n')); process.exit(3); }

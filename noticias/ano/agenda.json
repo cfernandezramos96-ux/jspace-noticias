@@ -1,5 +1,5 @@
 {
-  "nota": "Agenda del fanclub (Kazuo, 13 dic 2026). Solo se arman las fechas con estado aprobada; las propuestas esperan su OK. Lo lee scripts/ano-agenda.mjs.",
+  "nota": "Agenda del fanclub (Kazuo, 13 dic 2026). Solo se arman las fechas con estado aprobada; Kazuo aprobó la lista el 13 dic 2026. Lo lee scripts/ano-agenda.mjs.",
   "fijos": [
     {
       "tipo": "fanart",
@@ -20,7 +20,7 @@
       "titulo": "Cumpleaños de ano",
       "detalle": "Día y mes según Wikipedia en inglés; confirmar en fuente japonesa",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2019-09-30",
@@ -29,7 +29,7 @@
       "titulo": "Su último día en You'll Melt More!",
       "detalle": "Salida del grupo (Wikipedia en inglés; confirmar en Natalie)",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2020-09-04",
@@ -38,7 +38,7 @@
       "titulo": "Delete",
       "detalle": "Su primer single solista (digital)",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2022-04-08",
@@ -47,7 +47,7 @@
       "titulo": "Aida",
       "detalle": "Debut en Toy's Factory · ending de Tiger & Bunny 2",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2022-11-23",
@@ -56,7 +56,7 @@
       "titulo": "Chu, Tayōsei",
       "detalle": "Ending del episodio 7 de Chainsaw Man",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2023-12-13",
@@ -65,7 +65,7 @@
       "titulo": "Nyang Nyang Oeeee",
       "detalle": "Álbum solista",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2023-12-31",
@@ -74,7 +74,7 @@
       "titulo": "Su primer Kōhaku",
       "detalle": "74.º Kōhaku Uta Gassen, cantó «ちゅ、多様性。»",
       "fuente": "https://www.oricon.co.jp/news/2302357/full/",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2024-01-01",
@@ -83,7 +83,7 @@
       "titulo": "You & I Heaven",
       "detalle": "Single",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2024-02-09",
@@ -92,7 +92,7 @@
       "titulo": "Nace あのちゅーる",
       "detalle": "Abre su canal de vlogs en YouTube",
       "fuente": "https://news.allabout.co.jp/articles/o/76072/",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2024-03-20",
@@ -101,7 +101,7 @@
       "titulo": "Zezezezettai Seiiki",
       "detalle": "Single con Lilas Ikuta (YOASOBI)",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2024-08-21",
@@ -110,7 +110,7 @@
       "titulo": "Aishiteru, Nante ne",
       "detalle": "Single",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2024-10-09",
@@ -119,7 +119,7 @@
       "titulo": "Iinazukkyun",
       "detalle": "Opening de Ranma ½ (2024)",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2025-06-04",
@@ -128,7 +128,7 @@
       "titulo": "Bone Born Bomb",
       "detalle": "Álbum solista",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2025-09-03",
@@ -137,7 +137,7 @@
       "titulo": "Su primer Budokan",
       "detalle": "Primer concierto propio en el Nippon Budokan",
       "fuente": "https://www.fashion-press.net/news/128914",
-      "estado": "propuesta"
+      "estado": "aprobada"
     },
     {
       "fecha": "2026-06-03",
@@ -146,7 +146,7 @@
       "titulo": "Kashippanashi Destiny",
       "detalle": "Single digital, con la marcha de Keroro",
       "fuente": "https://en.wikipedia.org/wiki/Ano_(singer)",
-      "estado": "propuesta"
+      "estado": "aprobada"
     }
   ]
 }

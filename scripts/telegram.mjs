@@ -164,6 +164,9 @@ function adjuntoDe(m) {
   if (m.document && /^(video|image)\//.test(m.document.mime_type || '')) {
     return { ...m.document, ext: (m.document.file_name || '').split('.').pop().toLowerCase() || (m.document.mime_type.startsWith('video') ? 'mp4' : 'jpg') };
   }
+  // audios (fragmentos de canciones para las encuestas del fanclub, Kazuo, 13 dic 2026)
+  if (m.audio) return { ...m.audio, ext: (m.audio.file_name || '').split('.').pop().toLowerCase() || 'mp3' };
+  if (m.document && /^audio\//.test(m.document.mime_type || '')) return { ...m.document, ext: (m.document.file_name || '').split('.').pop().toLowerCase() || 'mp3' };
   if (m.photo?.length) return { ...m.photo.at(-1), ext: 'jpg' }; // la foto más grande
   return null;
 }

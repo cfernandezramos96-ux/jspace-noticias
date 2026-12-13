@@ -102,7 +102,16 @@ imagen salvo que se diga otra cosa. Comunidad y aniversarios siempre en los dos 
   @anofanclub.latam, usa #AnoFanartLatam, los elegidos salen en el fanclub. Cuando el grupo mande un fanart (imagen o
   link + @ del autor), slide `imagen` con «Fanart de @autor» en el `texto`: NUNCA sin el @ del autor ni de alguien
   que no aceptó.
-- **Encuestas** (cada 15 días, en la semana sin fanart): slide `cierre` con la pregunta en `titulo` y 3 opciones en
+- **Encuestas** (cada 15 días, en la semana sin fanart). Si es de CANCIONES (Kazuo, 13 dic 2026) es un carrusel:
+  1. slide `canciones`: `titulo` [es, pt] («¿CUÁL ES TU FAVORITA?») y `canciones` (3 o 4) con `imagen` = portada
+     oficial del single y `nombre` en romaji o en inglés, NUNCA en japonés («Chu, Tayōsei», «Iinazukkyun»);
+  2. una slide `imagen` por canción: la portada, `etiqueta` ["OPCIÓN A", "OPÇÃO A"], `titulo` (nombre), `texto` de una
+     línea (tie-up o dato) y el fragmento: `"audio"`, `"desde"`, `"segundos"` (15) → sale como video en el carrusel;
+  3. `cierre` «ELIGE TU / FAVORITA» con «Comenta A, B, C o D».
+  Los fragmentos los pasa Kazuo: en la `nota` del preview pídele el audio de cada canción (o el link de YouTube oficial
+  y el minuto); mientras, manda el preview sin audio. Cuando lleguen (archivos en `archivos`), ponlos en su slide y
+  vuelve a mandar el preview. La API no hace encuestas de Instagram: se vota en comentarios. Otras encuestas (look, MV,
+  aparición en TV): slide `cierre` con la pregunta en `titulo` y 3 opciones en
   `lista` («A · …», «B · …», «C · …»), leyenda «comenta A, B o C». Temas: canción favorita de una era, look, mejor MV,
   mejor aparición en TV, qué canción quieren en vivo… Anota la pregunta en `noticias/ano/agenda-hecho.json` →
   `"preguntas"` (lista) para no repetirla.
