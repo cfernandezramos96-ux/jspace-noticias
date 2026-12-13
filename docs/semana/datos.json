@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T17:31:19.629Z",
+  "actualizado": "2026-12-13T11:00:21.860Z",
   "posts": [
     {
       "externo": true,
@@ -2700,6 +2700,20 @@
       "programado": "2026-12-13T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-13-hide-homenaje/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-13-bradio-pausa",
+      "titular": "BRADIO anuncia que hará una pausa a finales de 2027",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-14T20:00:00.000Z",
+      "programado": "2026-12-14T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-13-bradio-pausa/slide-01.jpg",
       "video": false
     },
     {
