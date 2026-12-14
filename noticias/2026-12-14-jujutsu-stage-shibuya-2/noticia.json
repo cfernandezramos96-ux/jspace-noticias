@@ -16,6 +16,18 @@
    "encuadre": "50% 30%"
   },
   {
+   "tipo": "texto",
+   "titulo": "El **reparto** vuelve",
+   "subtitulo": "Sexta obra de la serie",
+   "texto": "**Yuji Itadori:** Ryuji Sato\n**Megumi:** Manabu Kumazawa\n**Nobara:** Nonoka Yamaguchi\n**Gojo:** Ryosuke Miura\n**Geto:** Ryo Fujita"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Dónde y **cuándo**",
+   "subtitulo": "Entradas desde el 21 de febrero",
+   "texto": "**Osaka:** Sky Theatre MBS, del 16 al 18 de abril\n**Tokio:** Shibuya LOVEZ, del 24 de abril al 2 de mayo"
+  },
+  {
    "tipo": "cierre"
   }
  ]

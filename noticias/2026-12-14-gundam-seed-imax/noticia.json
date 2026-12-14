@@ -6,10 +6,39 @@
  "tema": "anime",
  "reel_prueba": false,
  "slides": [
-  {"tipo":"portada","imagen":"visual.jpg","encuadre":"50% 30%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Película · IMAX",
-   "titulo":"**Gundam SEED Freedom Zero** llegará también en IMAX",
-   "texto":"Se proyectará en 66 salas de Japón desde el 15 de enero de 2027."},
-  {"tipo":"poster","imagen":"imax.jpg"},
-  {"tipo":"cierre"}
+  {
+   "tipo": "portada",
+   "imagen": "imax.jpg",
+   "encuadre": "50% 0%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Película · IMAX",
+   "titulo": "**Gundam SEED Freedom Zero** llegará también en IMAX",
+   "texto": "Se proyectará en 66 salas de Japón desde el 15 de enero de 2027."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "visual.jpg",
+   "encuadre": "50% 15%",
+   "texto": "La película es la **precuela** de «Mobile Suit Gundam SEED Freedom» y se estrena el **15 de enero**",
+   "nota": "Estreno en Japón | 15 de enero de 2027"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "imax.jpg",
+   "encuadre": "50% 75%",
+   "texto": "En IMAX habrá proyección simultánea y un **visual exclusivo** con el Strike Freedom y el Infinite Justice"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "visual.jpg",
+   "encuadre": "50% 0%",
+   "texto": "Quienes la vean en IMAX recibirán un **póster A3** con ese visual, hasta agotar existencias",
+   "nota": "El regalo de la función estándar se anunciará luego"
+  },
+  {
+   "tipo": "cierre"
+  }
  ]
 }
