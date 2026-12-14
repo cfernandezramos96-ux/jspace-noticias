@@ -1,0 +1,22 @@
+{
+ "titular": "La obra de Jujutsu Kaisen continuará con «Shibuya Incident» parte 2 en abril de 2027",
+ "link": "https://mantan-web.jp/article/20261211dog00m200121000a.html",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "texto",
+   "titulo": "La obra de **Jujutsu Kaisen** estrenará la segunda parte de Shibuya",
+   "subtitulo": "Teatro · Abril de 2027",
+   "texto": "Osaka del 16 al 18 de abril; Tokio del 24 de abril al 2 de mayo.",
+   "imagen": "visual.jpg",
+   "proporcion": 0.71,
+   "encuadre": "50% 30%"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

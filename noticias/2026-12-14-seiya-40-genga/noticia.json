@@ -1,0 +1,27 @@
+{
+ "titular": "Saint Seiya tendrá una gran exposición de originales por sus 40 años",
+ "link": "https://prtimes.jp/main/html/rd/p/000000939.000040601.html",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "arte.jpg",
+   "encuadre": "50% 40%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**Saint Seiya** celebrará sus 40 años con una gran exposición de originales",
+   "texto": "Tokio, desde el 24 de abril; Osaka, desde el 1 de julio de 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "poster.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

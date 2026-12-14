@@ -1,0 +1,15 @@
+{
+ "titular": "Gundam SEED Freedom Zero llegará también en IMAX a 66 salas de Japón",
+ "link": "https://www.oricon.co.jp/news/2499598/full/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {"tipo":"portada","imagen":"visual.jpg","encuadre":"50% 30%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Película · IMAX",
+   "titulo":"**Gundam SEED Freedom Zero** llegará también en IMAX",
+   "texto":"Se proyectará en 66 salas de Japón desde el 15 de enero de 2027."},
+  {"tipo":"poster","imagen":"imax.jpg"},
+  {"tipo":"cierre"}
+ ]
+}
