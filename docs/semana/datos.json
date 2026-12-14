@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T17:31:13.562Z",
+  "actualizado": "2026-12-14T20:01:28.821Z",
   "posts": [
     {
       "externo": true,
@@ -2839,15 +2839,20 @@
       "carpeta": "noticias/2026-12-14-seiya-40-genga",
       "titular": "Saint Seiya tendrá una gran exposición de originales por sus 40 años",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-14T20:00:00.000Z",
+      "hora": "2026-12-14T20:00:37.800Z",
       "programado": "2026-12-14T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-14-seiya-40-genga/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg8Qy2Jl0fa/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1908985074216956",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-14-kiyoshi",
