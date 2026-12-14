@@ -1,0 +1,21 @@
+{
+ "titular": "ano: 12 años de «Kaitaiteki Kōkan»",
+ "link": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%8B%E3%82%81%E3%82%8B%E3%83%A2!",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "dato",
+   "fecha": "12",
+   "imagen": "portada.jpg",
+   "forma": "cuadrada",
+   "tinte": false,
+   "etiqueta": ["ANIVERSARIO", "ANIVERSÁRIO"],
+   "titulo": "KAITAITEKI KŌKAN",
+   "subtitulo": "Hijokaidan feat. ゆるめるモ! · 17.12.2014",
+   "texto": [
+    "Hace 12 años salió este álbum en vivo, con ano en las voces de ゆるめるモ!",
+    "Há 12 anos saía este álbum ao vivo, com a ano nos vocais do ゆるめるモ!"
+   ]
+  }
+ ]
+}
