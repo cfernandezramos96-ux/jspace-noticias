@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T02:02:36.293Z",
+  "actualizado": "2026-12-14T13:17:06.546Z",
   "posts": [
     {
       "externo": true,
@@ -2817,6 +2817,30 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-14-ado-gata",
+      "titular": "Ado estrenará su versión en español de «La gata bajo la lluvia»",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-14T17:30:00.000Z",
+      "programado": "2026-12-14T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-14-ado-gata/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-14-kiyoshi",
+      "titular": "El manga Ultimate Exorcist Kiyoshi tendrá anime",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-14T23:30:00.000Z",
+      "programado": "2026-12-14T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-14-kiyoshi/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
