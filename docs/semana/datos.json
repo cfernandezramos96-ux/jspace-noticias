@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T14:02:43.053Z",
+  "actualizado": "2026-12-14T17:31:13.562Z",
   "posts": [
     {
       "externo": true,
@@ -2822,13 +2822,18 @@
       "carpeta": "noticias/2026-12-14-ado-gata",
       "titular": "Ado estrenará su versión en español de «La gata bajo la lluvia»",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-14T17:30:00.000Z",
+      "hora": "2026-12-14T17:30:33.435Z",
       "programado": "2026-12-14T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-14-ado-gata/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg7_nhJjd7e/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1908848734230590",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-14-seiya-40-genga",
