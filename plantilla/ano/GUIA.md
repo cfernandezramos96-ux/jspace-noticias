@@ -178,3 +178,5 @@ Tipos de slide:
 
 #ano #あの #anofanclub <1-2 más: canción o artista invitado>
 ```
+
+**Sufijo «-chan» (Kazuo, 14 dic 2026):** cuando en español suena «chistoso» (Aura de ano-Chan, ano-Chan no Denden Denpa, juegos de palabras o tono cariñoso), se deja el «-Chan». En titulares serios o informativos, solo «ano».

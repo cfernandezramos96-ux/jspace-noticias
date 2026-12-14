@@ -53,3 +53,6 @@ sección, y haz commit junto con la corrección. Si ya estaba, refuérzala con �
 
 ## Comunicados oficiales
 - **Cuando la fuente es un comunicado oficial (imagen/aviso de la banda, estudio o artista), añade una slide con el aviso traducido al español** y, a la próxima, pide el enlace de la imagen original para bajarla y traducirla encima tal cual (Kazuo, 13 dic 2026; B-Radio pausa).
+
+## AnoFanclub
+- **«-Chan» de ano:** si en español suena «chistoso» (títulos juguetones, como «Aura de ano-Chan»), se deja el -Chan; en lo serio, solo «ano» (Kazuo, 14 dic 2026).
