@@ -8,6 +8,16 @@ instagram_manage_insights).
 su alcance viene en parte de la otra cuenta) y los reels de prueba (`tipo: VIDEO`; solo los ven no seguidores). Compara
 carruseles sin collab contra carruseles sin collab. No juzgues los posts con menos de un día.
 
+## 2026-12-14 · informe de la semana del 7 al 13 de diciembre (23 piezas)
+- **Lo que rindió:** hide (homenaje, collab con Bunkawave, suzukinoradio y ElKazuoTV) 2.316 de alcance y 176 likes; Shonen Knife en Colombia
+  (collab) 250; Pink Lady 112 y Jun Maeda 104 (sin collab). Todo lo demás, 6-29.
+- **Lo que no:** anuncios de temporada sin collab (YAIBA T2 6, Matsurika 8, BREAKERZ 8), la efeméride de Ryo-kun sin collab (18) y el
+  resumen del domingo (10).
+- **Lectura (confianza media):** una pieza con collab múltiple hizo el 70 % del alcance; sin collab, mediana 14. Los homenajes a
+  músicos queridos y las noticias de impacto humano superan a los anuncios.
+- **Decisiones:** efemérides de músicos queridos con collab; noticias de impacto sobre anuncios planos; valorar retirar el resumen del domingo.
+- **Fijados:** hide (homenaje), reel de Skip and Loafer T2, Shonen Knife en Colombia (entran hide y Shonen Knife; salen Helian Evans y Hump Back).
+
 ## 2026-12-07 · informe de la semana del 30 de noviembre al 6 de diciembre (25 piezas)
 - **Lo que rindió:** King Gnu × Leviathan 24 de alcance; Joe Hisaishi 17; One Punch Man, ONE OK ROCK y Eir Aoi 16. Todo lo demás, 6-15.
 - **Lo que no:** efemérides de personajes (Lelouch 6, Megumin 6, Asuka 11). Semana sin collabs ni reels: mediana 13.

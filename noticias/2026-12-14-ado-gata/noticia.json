@@ -1,0 +1,29 @@
+{
+  "titular": "Ado estrenará su versión en español de «La gata bajo la lluvia»",
+  "link": "https://www.thefirsttimes.jp/news/0000937892/",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "portada.jpg",
+      "encuadre": "50% 30%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo sencillo",
+      "titulo": "**Ado** cantará en español",
+      "texto": "«La gata bajo la lluvia», de Rocío Dúrcal, saldrá el 16 de diciembre."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Un clásico de **Rocío Dúrcal**",
+      "subtitulo": "Sencillo digital · 16 de diciembre",
+      "texto": "Escogida por los fans entre sus peticiones, la canción de 1981 formará parte de su álbum de covers, que llegará el **23 de diciembre**."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}

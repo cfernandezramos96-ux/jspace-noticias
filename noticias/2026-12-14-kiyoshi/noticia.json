@@ -1,0 +1,35 @@
+{
+  "titular": "El manga Ultimate Exorcist Kiyoshi tendrá anime",
+  "link": "https://animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19/",
+  "formato": "carrusel",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "frame.png",
+      "encuadre": "54% 40%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "**Ultimate Exorcist Kiyoshi** tendrá anime",
+      "texto": "El manga de Weekly Shonen Jump presentará su primer teaser el 19 de diciembre."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "poster.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "El **autor** lo celebra",
+      "subtitulo": "Shoichi Usui",
+      "texto": "Antes asistente de Eiichiro Oda en **One Piece**, Usui agradeció a los lectores y se dijo felicísimo.",
+      "imagen": "autor.jpg",
+      "proporcion": 0.71,
+      "encuadre": "50% 30%"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
