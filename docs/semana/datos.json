@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T23:31:41.394Z",
+  "actualizado": "2026-12-15T02:01:12.918Z",
   "posts": [
     {
       "externo": true,
@@ -2875,15 +2875,20 @@
       "carpeta": "noticias/2026-12-14-gundam-seed-imax",
       "titular": "Gundam SEED Freedom Zero llegará también en IMAX a 66 salas de Japón",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-15T02:00:00.000Z",
+      "hora": "2026-12-15T02:00:43.139Z",
       "programado": "2026-12-15T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-14-gundam-seed-imax/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg86ABSDV65/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1909284504187013",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-14-jujutsu-stage-shibuya-2",
