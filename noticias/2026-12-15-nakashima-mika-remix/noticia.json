@@ -1,0 +1,30 @@
+{
+  "titular": "Mika Nakashima estrena el remix de «Yuki no Hana» con Night Tempo",
+  "link": "https://www.thefirsttimes.jp/news/0000938437/",
+  "formato": "post",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "m143006.jpg",
+      "encuadre": "50% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo remix",
+      "titulo": "**Mika Nakashima** renueva «Yuki no Hana»",
+      "texto": "Night Tempo hizo un remix piano house de su clásico de invierno."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Un clásico de **2003**",
+      "subtitulo": "Remix · 16 de diciembre",
+      "texto": "El tema se publicará en digital con motivo de los **25 años** de carrera de la cantante.",
+      "imagen": "m143004.jpg",
+      "proporcion": 1,
+      "encuadre": "50% 40%"
+    },
+    { "tipo": "cierre" }
+  ]
+}

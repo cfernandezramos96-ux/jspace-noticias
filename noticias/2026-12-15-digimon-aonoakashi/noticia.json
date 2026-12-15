@@ -1,0 +1,38 @@
+{
+  "titular": "Digimon Crest Azul: nuevo anime ambientado en una escuela para abril de 2027",
+  "link": "https://animecorner.me/new-digimon-anime-reveals-first-trailer-visual-staff-and-cast-ahead-of-april-2027-premiere/",
+  "formato": "carrusel",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "kv2.jpeg",
+      "encuadre": "50% 25%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo anime · Abril 2027",
+      "titulo": "**Digimon** tendrá un nuevo anime en una escuela",
+      "texto": "«Digimon Crest Azul» llegará el 4 de abril de 2027, por su 30.º aniversario."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿De qué **trata**?",
+      "subtitulo": "Academia Tsukuyomi",
+      "texto": "El estudiante Aochika Utsugi llega con su compañero **Doppelmon** a una academia de élite, donde aspira a ser el primero de la clase.",
+      "imagen": "s967665.jpg",
+      "proporcion": 1.78,
+      "encuadre": "50% 50%"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "El **equipo**",
+      "texto": "**Estudio:** Toei Animation\n**Emisión:** domingos, Fuji TV\n**Personajes:** Aki Minamino\n**Música:** Taro Umebayashi\n**Voz de Aochika:** Reiji Kawashima",
+      "imagen": "s967662.jpg",
+      "proporcion": 1.13,
+      "encuadre": "50% 30%"
+    },
+    { "tipo": "cierre" }
+  ]
+}
