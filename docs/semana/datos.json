@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T17:31:14.263Z",
+  "actualizado": "2026-12-15T20:01:20.422Z",
   "posts": [
     {
       "externo": true,
@@ -2911,15 +2911,20 @@
       "carpeta": "noticias/2026-12-14-jujutsu-stage-shibuya-2",
       "titular": "La obra de Jujutsu Kaisen continuará con «Shibuya Incident» parte 2 en abril de 2027",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-15T20:00:00.000Z",
+      "hora": "2026-12-15T20:00:45.760Z",
       "programado": "2026-12-15T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-14-jujutsu-stage-shibuya-2/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg-1mTkjfzA/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1910305387418258",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-15-digimon-aonoakashi",
