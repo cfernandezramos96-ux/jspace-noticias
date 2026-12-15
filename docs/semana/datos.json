@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T02:01:12.918Z",
+  "actualizado": "2026-12-15T13:13:32.330Z",
   "posts": [
     {
       "externo": true,
@@ -2891,6 +2891,18 @@
       "historia": false
     },
     {
+      "carpeta": "noticias/2026-12-15-nakashima-mika-remix",
+      "titular": "Mika Nakashima estrena el remix de «Yuki no Hana» con Night Tempo",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-15T17:30:00.000Z",
+      "programado": "2026-12-15T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-15-nakashima-mika-remix/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-14-jujutsu-stage-shibuya-2",
       "titular": "La obra de Jujutsu Kaisen continuará con «Shibuya Incident» parte 2 en abril de 2027",
       "franja": "extra",
@@ -2902,6 +2914,18 @@
       "programado": "2026-12-15T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-14-jujutsu-stage-shibuya-2/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-15-digimon-aonoakashi",
+      "titular": "Digimon Crest Azul: nuevo anime ambientado en una escuela para abril de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-15T23:30:00.000Z",
+      "programado": "2026-12-15T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-15-digimon-aonoakashi/slide-01.jpg",
       "video": false
     },
     {
