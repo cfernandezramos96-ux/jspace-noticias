@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:01:20.422Z",
+  "actualizado": "2026-12-15T23:31:24.736Z",
   "posts": [
     {
       "externo": true,
@@ -2930,13 +2930,18 @@
       "carpeta": "noticias/2026-12-15-digimon-aonoakashi",
       "titular": "Digimon Crest Azul: nuevo anime ambientado en una escuela para abril de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-15T23:30:00.000Z",
+      "hora": "2026-12-15T23:30:39.249Z",
       "programado": "2026-12-15T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-15-digimon-aonoakashi/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg_Nn4lD_ES/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1910487114066752",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-15-dia-otaku-konata",
