@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T16:02:37.087Z",
+  "actualizado": "2026-12-15T17:31:14.263Z",
   "posts": [
     {
       "externo": true,
@@ -2894,13 +2894,18 @@
       "carpeta": "noticias/2026-12-15-nakashima-mika-remix",
       "titular": "Mika Nakashima estrena el remix de «Yuki no Hana» con Night Tempo",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-15T17:30:00.000Z",
+      "hora": "2026-12-15T17:30:43.201Z",
       "programado": "2026-12-15T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-15-nakashima-mika-remix/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dg-kbueF7vN/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1910146864100777",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-14-jujutsu-stage-shibuya-2",
