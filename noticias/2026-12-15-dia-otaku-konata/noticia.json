@@ -1,5 +1,5 @@
 {
-  "titular": "Hoy es el Día del Otaku",
+  "titular": "Feliz Día del Otaku",
   "link": "https://www.infobae.com/peru/2025/12/14/dia-mundial-del-otaku-origen-expansion-y-razones-detras-de-la-celebracion-del-15-de-diciembre/",
   "formato": "post",
   "franja": "extra",
@@ -7,27 +7,12 @@
   "reel_prueba": false,
   "slides": [
     {
-      "tipo": "portada",
+      "tipo": "efemeride",
       "imagen": "konata-portada.jpg",
-      "encuadre": "50% 10%",
-      "posicion": "abajo",
-      "sombra": 1,
-      "tema": "oscuro",
-      "etiqueta": "15 de diciembre",
-      "titulo": "Hoy es el **Día del Otaku**",
-      "texto": "Y Konata, de Lucky Star, es su símbolo por excelencia."
-    },
-    {
-      "tipo": "texto",
-      "titulo": "La otaku de **Lucky Star**",
-      "subtitulo": "Konata Izumi",
-      "texto": "Konata vive para los juegos, el anime y el manga. Lucky Star se volvió una de las series más queridas del fandom otaku, y ella, su cara.",
-      "imagen": "konata.jpg",
-      "proporcion": 1,
-      "encuadre": "50% 30%"
-    },
-    {
-      "tipo": "cierre"
+      "encuadre": "50% 15%",
+      "etiqueta": "DÍA INTERNACIONAL",
+      "titulo": "Feliz **Día del Otaku**",
+      "subtitulo": "Hoy, 15 de diciembre, es el Día del Otaku"
     }
   ]
 }
