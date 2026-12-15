@@ -1,5 +1,5 @@
 {
-  "titular": "Día del Otaku: Konata, de Lucky Star",
+  "titular": "Hoy es el Día del Otaku",
   "link": "https://www.infobae.com/peru/2025/12/14/dia-mundial-del-otaku-origen-expansion-y-razones-detras-de-la-celebracion-del-15-de-diciembre/",
   "formato": "post",
   "franja": "extra",
@@ -8,14 +8,14 @@
   "slides": [
     {
       "tipo": "portada",
-      "imagen": "konata.jpg",
-      "encuadre": "50% 20%",
+      "imagen": "konata-portada.jpg",
+      "encuadre": "50% 10%",
       "posicion": "abajo",
       "sombra": 1,
       "tema": "oscuro",
-      "etiqueta": "Día del Otaku",
-      "titulo": "Feliz Día del Otaku de parte de **Konata**",
-      "texto": "La otaku más famosa de Lucky Star."
+      "etiqueta": "15 de diciembre",
+      "titulo": "Hoy es el **Día del Otaku**",
+      "texto": "Y Konata, de Lucky Star, es su símbolo por excelencia."
     },
     {
       "tipo": "texto",
@@ -26,6 +26,8 @@
       "proporcion": 1,
       "encuadre": "50% 30%"
     },
-    { "tipo": "cierre" }
+    {
+      "tipo": "cierre"
+    }
   ]
 }
