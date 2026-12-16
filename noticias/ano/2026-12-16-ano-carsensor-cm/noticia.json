@@ -1,0 +1,20 @@
+{
+ "titular": "ano protagoniza el nuevo comercial de Carsensor con «Winter, again» de GLAY",
+ "link": "https://prtimes.jp/main/html/rd/p/000003281.000011414.html",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "cm.png",
+   "encuadre": "50% 40%",
+   "forma": "ancha",
+   "etiqueta": ["COMERCIAL", "COMERCIAL"],
+   "titulo": "CARSENSOR",
+   "subtitulo": "WINTER, AGAIN · GLAY",
+   "texto": [
+    "ano en un paseo de invierno, con la canción de GLAY. Va en TV y web",
+    "ano num passeio de inverno, com a música do GLAY. Vai na TV e na web"
+   ]
+  }
+ ]
+}

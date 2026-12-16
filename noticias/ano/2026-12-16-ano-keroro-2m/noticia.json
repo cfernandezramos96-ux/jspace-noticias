@@ -1,0 +1,21 @@
+{
+ "titular": "El MV de «Kirai no Chi Suki!» de ano con Keroro supera los 2 millones de vistas",
+ "link": "https://www.youtube.com/watch?v=tBGU1u_AiiI",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "ano-visual.jpg",
+   "encuadre": "50% 40%",
+   "forma": "cuadrada",
+   "tinte": false,
+   "etiqueta": ["HITO EN YOUTUBE", "MARCO NO YOUTUBE"],
+   "titulo": "2.000.000 VIEWS",
+   "subtitulo": "KIRAI NO CHI SUKI! × KERORO GUNSO",
+   "texto": [
+    "El MV colaborativo con el anime Keroro pasó los 2 millones de vistas",
+    "O clipe em colaboração com o anime Keroro passou de 2 milhões de views"
+   ]
+  }
+ ]
+}
