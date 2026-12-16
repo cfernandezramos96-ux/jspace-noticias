@@ -1,0 +1,31 @@
+{
+ "titular": "Kenshi Yonezu estrena el MV animado de «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
+ "link": "https://animecorner.me/the-apothecary-diaries-movie-gets-anime-music-video-for-kenshi-yonezus-theme-song/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "temas": [
+  "jmusic",
+  "anime"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "jacket.jpg",
+   "encuadre": "50% 25%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "Kenshi Yonezu estrena el MV de **«Haru ga Tomori»**",
+   "texto": "Hecho con escenas de la película de The Apothecary Diaries."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "poster.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "titular": "YOASOBI e Ishibashi Shizuka tendrán una versión especial del programa sobre el tema de «Blossom»",
+ "link": "https://www.thefirsttimes.jp/news/0000933758/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "f2.jpg",
+   "encuadre": "92% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "claro",
+   "titulo": "**YOASOBI** cuenta cómo nació «Sakihokore» en un especial de NHK",
+   "texto": "Con charlas inéditas junto a Shizuka Ishibashi."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "f0.jpg"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "f3.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

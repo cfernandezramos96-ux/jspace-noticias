@@ -1,0 +1,68 @@
+{
+ "titular": "ano, sin filtro en «Ano to Aadaa Koodaa»: duerme 4-5 horas, paga tres casas y sube primero a la escalera mecánica",
+ "link": "https://news.yahoo.co.jp/articles/250b82f3bbcbcf20bd0c1c0ff3fa266d8ffd2126",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "portada",
+   "estilo": "foto",
+   "imagen": "descargas-retrato-rosa.jpg",
+   "encuadre": "50% 30%",
+   "etiqueta": "TV OSAKA · YOUTUBE",
+   "grande": "16.12",
+   "titulo": [
+    "ANO, SIN FILTRO",
+    "ANO, SEM FILTRO"
+   ]
+  },
+  {
+   "tipo": "dato",
+   "fecha": "4-5 H",
+   "imagen": "2025-02-sofa-azul.jpg",
+   "tinte": true,
+   "etiqueta": [
+    "SUEÑO",
+    "SONO"
+   ],
+   "titulo": "CASI NO DUERME",
+   "texto": [
+    "Se duerme hacia las 5 a. m. y descansa 4 o 5 horas; aun así asegura que no llega tarde.",
+    "Dorme por volta das 5h e descansa 4 ou 5 horas; mesmo assim garante que não se atrasa."
+   ]
+  },
+  {
+   "tipo": "dato",
+   "fecha": "3",
+   "imagen": "2025-12-cono.jpg",
+   "tinte": true,
+   "etiqueta": "CASAS",
+   "titulo": "3 ALQUILERES",
+   "texto": [
+    "Se queja de la renta en Tokio: tiene tres casas en contrato y dice que subirla de golpe es «injusto».",
+    "Reclama do aluguel em Tóquio: tem três casas em contrato e diz que subir de repente é «injusto»."
+   ]
+  },
+  {
+   "tipo": "dato",
+   "fecha": "1",
+   "imagen": "2025-09-velo.jpg",
+   "tinte": true,
+   "etiqueta": [
+    "ESCALERAS",
+    "ESCADAS"
+   ],
+   "titulo": "¿QUÉ LADO?",
+   "texto": [
+    "Sobre dejar libre un lado de la escalera mecánica, dice que ella va primero por el lado vacío y no se complica.",
+    "Sobre deixar um lado da escada rolante livre, diz que ela vai primeiro pelo lado vazio e não se preocupa."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": [
+    "¿TE PASA / LO MISMO?",
+    "VOCÊ TAMBÉM / É ASSIM?"
+   ]
+  }
+ ]
+}
