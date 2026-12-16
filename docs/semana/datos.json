@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T13:13:36.601Z",
+  "actualizado": "2026-12-16T15:46:56.876Z",
   "posts": [
     {
       "externo": true,
@@ -2975,6 +2975,21 @@
       "video": false
     },
     {
+      "carpeta": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori",
+      "titular": "Kenshi Yonezu estrena el MV animado de «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-16T20:00:00.000Z",
+      "programado": "2026-12-16T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-16-haikyu-pelicula-2",
       "titular": "Haikyu!! la película 2 muestra su visual de Karasuno contra Kamomedai",
       "franja": "anime",
@@ -2984,6 +2999,20 @@
       "programado": "2026-12-16T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-16-haikyu-pelicula-2/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-16-yoasobi-blossom-especial",
+      "titular": "YOASOBI e Ishibashi Shizuka tendrán una versión especial del programa sobre el tema de «Blossom»",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-17T02:00:00.000Z",
+      "programado": "2026-12-17T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-16-yoasobi-blossom-especial/slide-01.jpg",
       "video": false
     },
     {
