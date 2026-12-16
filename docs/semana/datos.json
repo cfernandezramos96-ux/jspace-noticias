@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T23:39:59.365Z",
+  "actualizado": "2026-12-16T13:13:36.601Z",
   "posts": [
     {
       "externo": true,
@@ -2961,6 +2961,30 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-16-yama-carpe-diem",
+      "titular": "yama lanzará su quinto álbum, «CARPE DIEM», el 24 de marzo de 2027",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-16T17:30:00.000Z",
+      "programado": "2026-12-16T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-16-yama-carpe-diem/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-16-haikyu-pelicula-2",
+      "titular": "Haikyu!! la película 2 muestra su visual de Karasuno contra Kamomedai",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-16T23:30:00.000Z",
+      "programado": "2026-12-16T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-16-haikyu-pelicula-2/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
