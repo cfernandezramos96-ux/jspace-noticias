@@ -1,9 +1,5 @@
 {
   "vistos": {
-    "b44517d172": "2026-12-08T19:04:05.455Z",
-    "f196a3f912": "2026-12-08T19:04:05.455Z",
-    "e5e4adbf28": "2026-12-08T19:04:05.455Z",
-    "84a795d571": "2026-12-08T19:04:05.455Z",
     "f7b230fcc3": "2026-12-09T05:03:33.297Z",
     "7bae454a5f": "2026-12-10T10:49:56.548Z",
     "dc1d59bebd": "2026-12-10T10:49:56.548Z",
@@ -14,7 +10,8 @@
     "x2132400451395956768": "2026-12-14T10:16:24.461Z",
     "01f9449f5f": "2026-12-14T10:16:28.990Z",
     "1fd6511f55": "2026-12-14T10:16:28.990Z",
-    "159055e5e9": "2026-12-14T10:16:28.991Z"
+    "159055e5e9": "2026-12-14T10:16:28.991Z",
+    "cddaaf70b3": "2026-12-16T03:57:55.713Z"
   },
   "pendientes": {
     "01f9449f5f": {
@@ -34,10 +31,16 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BeUNKaVlKclVSckN0U05sY01zak1sTE11VGJITXBvc0JIT2t4WFMybFlmeUFUMm9YV2VBOWxyVEpBbFRjenFTMzFiZGg?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-14T10:16:29.855Z"
+    },
+    "cddaaf70b3": {
+      "titulo": "「SAKAMOTO DAYS」シン、夏生、晶が放課後を過ごす「JCCトリオ ビジュアル」公開 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uNXlyRm5jQl9ZcDhTNmVUM281eEtaeW4zRkVUMVYyX2ZJOXY3MWJwRUY3cmJwQjRJNFFXMGZPYUVkUERrSTZWQlZYQm0?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-16T03:57:55.714Z"
     }
   },
   "dia": "2026-12-15",
-  "avisos": 0,
+  "avisos": 1,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -86,21 +89,11 @@
       "gn8d37dd5dcb": "2026-12-13T22:18:56.737Z",
       "gnbd05e0a619": "2026-12-13T22:18:56.737Z",
       "gne3125f8e2c": "2026-12-14T10:16:32.774Z",
-      "gn1c36649496": "2026-12-14T10:16:32.774Z"
+      "gn1c36649496": "2026-12-14T10:16:32.774Z",
+      "yttBGU1u_AiiI": "2026-12-16T03:57:58.200Z",
+      "gn1273d87fc5": "2026-12-16T03:57:58.201Z"
     },
     "pendientes": {
-      "ytn4QXeul4myo": {
-        "titulo": "🎬 #ano #キライのちスキ！TVアニメ『ケロロ軍曹☆』オープニングテーマ",
-        "link": "https://www.youtube.com/watch?v=n4QXeul4myo",
-        "fuente": "YouTube oficial",
-        "fecha": "2026-12-12T15:05:52.138Z"
-      },
-      "gn750f55f2e9": {
-        "titulo": "あのちゃん、涼しげな水色の浴衣姿披露に反響「浴衣ステキ」「本当に似合ってる」 - 山陽新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrVTlNRWRRTDc0ZTY0UXBRbTBUSXgzWWVNc0FmUHNyWXlGSzUwSHJTaVpSb0Y3RnVrTzZzT25heWhVVzNCaHBTTzJjWkFpMV81Qzd3cXR4WEJqLXVkdWc?oc=5",
-        "fuente": "山陽新聞",
-        "fecha": "2026-12-12T15:05:52.650Z"
-      },
       "gn2be6f2b37f": {
         "titulo": "【不満爆発】あのちゃんが考える「冷笑」＆「盗撮」の対処法／なぜネット炎上する？ - TVer",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTbGpBRDlzU3dHRnRhR1NRd3pmYmFrYk1ZNEJYdGpEQXd0RzVtVldrZ1ZtMndmdjEtdlNxNW01Y1N5MUZLUWdwU1BxTQ?oc=5",
@@ -161,10 +154,23 @@
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNThwdk1WWGVQbEt1SkhIYXdNTHI4Y1YtdFNtQ01zay0ta0UxY3BqMmFxbk1NMjdsVHg2Tmc5YlRsYmpEV0N6M2lEcTFpYzFMVXdlMy0wbDZWNnVkWllEdnpNcXhQQ1lkRF9tZXBjNGNxUmhiVWljdDQxUmZ4aXdDandB?oc=5",
         "fuente": "Google Noticias",
         "fecha": "2026-12-14T10:16:32.774Z"
+      },
+      "yttBGU1u_AiiI": {
+        "titulo": "🎬 Thank you for 2,000,000 views 🐸💫 #ano #キライのちスキ！",
+        "link": "https://www.youtube.com/watch?v=tBGU1u_AiiI",
+        "fuente": "YouTube oficial",
+        "desc": "[#ano ]\n🔥祝！200万回再生突破！🔥 \nThank you for 2,000,000 views on YouTube!!\n\n「#キライのちスキ！」× TVアニメ『ケロロ軍曹☆』Collaboration Music Video\n(TVアニメ『ケロロ軍曹☆』オープニングテーマ)\n\n🎥 https://youtu.be/GGQsVQqFkl0\n\n🎧STREAMING&DL\nhttps://tf.lnk.to/From_Hate_to_Love\n\n💿CDのご購入はこちら\nhttps://tf.lnk.to/From_Hate_to_Love_CD\n\n#ケロロ軍曹\n#FromHatetoLove",
+        "fecha": "2026-12-16T03:57:58.201Z"
+      },
+      "gn1273d87fc5": {
+        "titulo": "カーセンサー、あのちゃんが冬の雰囲気を助手席で再現する新CM解禁 音楽はGLAYの「Winter, again」を起用 - Car Watch",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrLXVBdVN5WmRmeDhid1l4VnlVUjNXRElnenRVcG83cFpZMFRsQUtFcGtTa2NfMjVKR2MydTMwcE9qdGhOM1JQSkZMdzJhd2JHZkN3UjVrdTg1SVJRN1VraUhqM0tvb1pIRkhHX2dJR1BtdHhzTDYyTHJpZmNCQQ?oc=5",
+        "fuente": "Car Watch",
+        "fecha": "2026-12-16T03:57:58.431Z"
       }
     },
     "dia": "2026-12-15",
-    "avisos": 0
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-14T10:16:28.323Z",
@@ -172,7 +178,7 @@
     "RADWIMPS": "2026-12-14T10:16:25.939Z",
     "ONEOKROCK_japan": "2026-12-14T10:16:28.990Z",
     "utadahikaru": "2026-12-14T10:16:27.273Z",
-    "YOASOBI_staff": "2026-12-15T07:57:55.879Z",
+    "YOASOBI_staff": "2026-12-16T03:57:50.049Z",
     "KingGnu_JP": "2026-12-14T10:16:24.461Z"
   },
   "diaX": "2026-12-15",
