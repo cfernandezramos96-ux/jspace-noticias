@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:30:01.854Z",
+  "actualizado": "2026-12-16T17:33:15.137Z",
   "posts": [
     {
       "externo": true,
@@ -2966,13 +2966,18 @@
       "carpeta": "noticias/2026-12-16-yama-carpe-diem",
       "titular": "yama lanzará su quinto álbum, «CARPE DIEM», el 24 de marzo de 2027",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-16T17:30:00.000Z",
+      "hora": "2026-12-16T17:31:15.459Z",
       "programado": "2026-12-16T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-16-yama-carpe-diem/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhBJSW1n4ZZ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1911450117303785",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori",
@@ -2993,7 +2998,7 @@
       "carpeta": "noticias/2026-12-16-haikyu-pelicula-2",
       "titular": "Haikyu!! la película 2 muestra su visual de Karasuno contra Kamomedai",
       "franja": "anime",
-      "estado": "pendiente",
+      "estado": "aprobado",
       "temas": [],
       "hora": "2026-12-16T23:30:00.000Z",
       "programado": "2026-12-16T23:30:00.000Z",
