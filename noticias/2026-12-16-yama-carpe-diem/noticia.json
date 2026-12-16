@@ -1,0 +1,36 @@
+{
+  "titular": "yama lanzará su quinto álbum, «CARPE DIEM», el 24 de marzo de 2027",
+  "link": "https://www.thefirsttimes.jp/news/0000939247/",
+  "formato": "carrusel",
+  "franja": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "foto.jpg",
+      "encuadre": "50% 40%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "etiqueta": "Nuevo álbum · 2027",
+      "titulo": "**yama** lanzará su quinto álbum, «CARPE DIEM»",
+      "texto": "Llegará el 24 de marzo de 2027, junto con su gira más grande."
+    },
+    {
+      "tipo": "historia",
+      "imagen": "zepp.jpg",
+      "encuadre": "50% 50%",
+      "texto": "Las ediciones especiales incluirán en **Blu-ray** el concierto de **Zepp Haneda**, cierre de su última gira nacional con máscara",
+      "nota": "Álbum | 24 de marzo de 2027"
+    },
+    {
+      "tipo": "historia",
+      "imagen": "publico.jpg",
+      "encuadre": "50% 50%",
+      "texto": "La gira **the meaning of life** recorrerá las **47 prefecturas** de Japón desde el **4 de febrero**",
+      "nota": "Primera gira por todo el país"
+    },
+    { "tipo": "poster", "imagen": "gira.jpg" },
+    { "tipo": "cierre" }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "titular": "Haikyu!! la película 2 muestra su visual de Karasuno contra Kamomedai",
+  "link": "https://animecorner.me/haikyu-movie-2-reveals-new-teaser-visual-featuring-karasuno-and-kamomedai-ahead-of-jump-festa-2027/",
+  "formato": "carrusel",
+  "franja": "anime",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "visual.jpg",
+      "encuadre": "50% 20%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "tema": "oscuro",
+      "titulo": "Haikyu!! revela el visual de su **película 2**",
+      "texto": "Karasuno se medirá con Kamomedai en 2027."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Hinata contra **Hoshiumi**",
+      "subtitulo": "Nacionales de primavera",
+      "texto": "El avance se centra en el duelo entre **Shoyo Hinata** y **Korai Hoshiumi**; cinco jugadores de Kamomedai debutarán en el anime.",
+      "imagen": "feat.png",
+      "proporcion": 1.78,
+      "encuadre": "50% 50%"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "El **equipo**",
+      "texto": "**Estudio:** Production I.G\n**Director:** Susumu Mitsunaka\n**Estreno:** 2027, en Japón\n**Jump Festa:** 20 de dic."
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
