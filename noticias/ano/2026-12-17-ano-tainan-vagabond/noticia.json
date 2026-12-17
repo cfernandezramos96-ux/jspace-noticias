@@ -3,9 +3,22 @@
  "link": "https://thetv.jp/news/detail/1455428/",
  "marca": "ano",
  "slides": [
-  { "tipo": "noticia", "imagen": "tainan-c.jpg", "encuadre": "75% 50%", "forma": "ancha", "tinte": false,
-    "etiqueta": ["EN VIVO", "AO VIVO"], "fecha": "07.11", "cuando": ["fue", "foi"],
-    "titulo": "TAINÁN", "subtitulo": "VAGABOND FESTIVAL 2026",
-    "texto": ["Primer show de ano en Tainán: cabeza de cartel, con «Chu, Tayōsei.» dos veces", "Primeiro show da ano em Tainan: headliner, com «Chu, Tayōsei.» duas vezes"] }
+  {
+   "tipo": "noticia",
+   "imagen": "tainan-full.jpg",
+   "encuadre": "75% 50%",
+   "forma": "ancha",
+   "tinte": false,
+   "etiqueta": [
+    "EN VIVO",
+    "AO VIVO"
+   ],
+   "titulo": "TAINÁN",
+   "subtitulo": "VAGABOND FESTIVAL 2026",
+   "texto": [
+    "7.11 · Su primer show en Tainán, de cabeza de cartel; «Chu, Tayōsei.» sonó dos veces",
+    "7.11 · Seu primeiro show em Tainan, como headliner; «Chu, Tayōsei.» tocou duas vezes"
+   ]
+  }
  ]
 }
