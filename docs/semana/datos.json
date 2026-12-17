@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:00:25.459Z",
+  "actualizado": "2026-12-17T04:02:57.069Z",
   "posts": [
     {
       "externo": true,
@@ -2980,21 +2980,6 @@
       "historia": false
     },
     {
-      "carpeta": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori",
-      "titular": "Kenshi Yonezu estrena el MV animado de «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
-      "franja": "extra",
-      "estado": "aprobado",
-      "temas": [
-        "jmusic",
-        "anime"
-      ],
-      "hora": "2026-12-16T20:00:00.000Z",
-      "programado": "2026-12-16T20:00:00.000Z",
-      "colaboradores": [],
-      "portada": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori/slide-01.jpg",
-      "video": false
-    },
-    {
       "carpeta": "noticias/2026-12-16-haikyu-pelicula-2",
       "titular": "Haikyu!! la película 2 muestra su visual de Karasuno contra Kamomedai",
       "franja": "anime",
@@ -3026,6 +3011,26 @@
       "video": false,
       "ig": "https://www.instagram.com/p/DhCDlEzDxFF/",
       "fb": "https://www.facebook.com/100053164456324/posts/1911853283930135",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori",
+      "titular": "Kenshi Yonezu estrena el MV animado de «Haru ga Tomori», el tema de la película de The Apothecary Diaries",
+      "franja": "extra",
+      "estado": "publicado",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-17T04:01:38.948Z",
+      "programado": "2026-12-16T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-16-yonezu-mv-haru-ga-tomori/slide-01.jpg",
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhCRbeWj7J4/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1911946520587478",
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
