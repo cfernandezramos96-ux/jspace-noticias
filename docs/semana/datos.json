@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:54:03.746Z",
+  "actualizado": "2026-12-17T20:02:28.971Z",
   "posts": [
     {
       "externo": true,
@@ -3059,16 +3059,21 @@
       "carpeta": "noticias/2026-12-17-goldenkamuy-yukimiku",
       "titular": "Golden Kamuy se une a Snow Miku en el Festival de la Nieve de Sapporo",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-17T20:00:00.000Z",
+      "hora": "2026-12-17T20:00:53.678Z",
       "programado": "2026-12-17T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-17-goldenkamuy-yukimiku/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhD_MuIgVmD/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1912788680503262",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-17-shinkai-mado",
