@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:30:04.297Z",
+  "actualizado": "2026-12-17T17:31:57.691Z",
   "posts": [
     {
       "externo": true,
@@ -3039,16 +3039,21 @@
       "carpeta": "noticias/2026-12-17-mygo-avemujica-secuela",
       "titular": "MyGO!!!!! y Ave Mujica estrenarán su secuela anime el 8 de enero con sus nuevos openings",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-17T17:30:00.000Z",
+      "hora": "2026-12-17T17:31:18.159Z",
       "programado": "2026-12-17T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-17-mygo-avemujica-secuela/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhDuFlOjvXy/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1912662337182563",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-17-shinkai-mado",
