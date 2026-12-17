@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:31:04.512Z",
+  "actualizado": "2026-12-17T02:01:04.974Z",
   "posts": [
     {
       "externo": true,
@@ -3015,15 +3015,20 @@
       "carpeta": "noticias/2026-12-16-yoasobi-blossom-especial",
       "titular": "YOASOBI e Ishibashi Shizuka tendrán una versión especial del programa sobre el tema de «Blossom»",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-17T02:00:00.000Z",
+      "hora": "2026-12-17T02:00:37.671Z",
       "programado": "2026-12-17T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-16-yoasobi-blossom-especial/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhCDlEzDxFF/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1911853283930135",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
