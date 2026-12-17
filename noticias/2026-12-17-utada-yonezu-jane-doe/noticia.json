@@ -1,0 +1,29 @@
+{
+ "titular": "Hikaru Utada sorprende en el cierre de la gira de Kenshi Yonezu y canta «JANE DOE» con él",
+ "link": "https://x.com/utadahikaru/status/2133610194441838844",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "temas": ["jmusic", "anime"],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "visual.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Sorpresa en vivo",
+   "titulo": "**Hikaru Utada** sorprende a Kenshi Yonezu en el cierre de su gira",
+   "texto": "Las dos voces de «JANE DOE» cantaron juntas en Yokohama."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "visual.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
