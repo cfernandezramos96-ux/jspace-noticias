@@ -1,0 +1,19 @@
+{
+ "titular": "Golden Kamuy se une a Snow Miku en el Festival de la Nieve de Sapporo",
+ "link": "https://natalie.mu/comic/news/703266",
+ "formato": "carrusel",
+ "franja": "extra",
+ "tema": "anime",
+ "temas": ["anime", "jmusic"],
+ "reel_prueba": false,
+ "slides": [
+  { "tipo": "portada", "imagen": "kv.jpg", "encuadre": "68% 50%", "posicion": "abajo", "sombra": 1, "tema": "oscuro",
+    "etiqueta": "Colaboración · Sapporo 2027",
+    "titulo": "**Golden Kamuy** se une a **Snow Miku**",
+    "texto": "Ilustración de KEI con Asirpa y Snow Miku." },
+  { "tipo": "historia", "imagen": "chibi.jpg", "encuadre": "50% 50%",
+    "texto": "Habrá una **estatua de nieve** de Asirpa, Snow Miku y Rabbit Yukine en el **Festival de la Nieve de Sapporo**, del **4 al 11 de febrero de 2027**, con mercancía a la venta.",
+    "nota": "Golden Kamuy × Snow Miku" },
+  { "tipo": "cierre" }
+ ]
+}

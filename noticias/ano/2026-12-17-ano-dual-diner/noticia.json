@@ -1,0 +1,17 @@
+{
+ "titular": "ano lanza en Blu-ray su show «DUAL DINER» el 24 de febrero",
+ "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7600",
+ "marca": "ano",
+ "slides": [
+  { "tipo": "portada", "estilo": "foto", "imagen": "descargas-live-rojo-vertical.jpg", "encuadre": "45% 15%", "tinte": false,
+    "grande": "24.02", "etiqueta": ["LIVE BLU-RAY", "LIVE BLU-RAY"],
+    "titulo": ["DUAL DINER EN BLU-RAY", "DUAL DINER EM BLU-RAY"] },
+  { "tipo": "imagen", "imagen": "bluray.jpg", "etiqueta": ["ARTE OFICIAL", "ARTE OFICIAL"],
+    "titulo": "DUAL DINER",
+    "texto": ["Blu-ray y álbum digital del show en el Tokyo Garden Theater", "Blu-ray e álbum digital do show no Tokyo Garden Theater"] },
+  { "tipo": "dato", "fecha": "19", "imagen": "descargas-live-rojo-vertical.jpg", "encuadre": "45% 15%", "forma": "vertical", "tinte": true,
+    "etiqueta": ["CANCIONES", "CANÇÕES"], "titulo": "+ DOCUMENTAL",
+    "texto": ["19 canciones del show más un documental, solo en el Blu-ray", "19 canções do show mais um documentário, só no Blu-ray"] },
+  { "tipo": "cierre" }
+ ]
+}
