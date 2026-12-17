@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:57:59.244Z",
+  "actualizado": "2026-12-17T19:53:36.213Z",
   "posts": [
     {
       "externo": true,
@@ -3080,6 +3080,21 @@
       "programado": "2026-12-17T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-17-shinkai-mado/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-17-utada-yonezu-jane-doe",
+      "titular": "Hikaru Utada sorprende en el cierre de la gira de Kenshi Yonezu y canta «JANE DOE» con él",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-18T02:00:00.000Z",
+      "programado": "2026-12-18T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-17-utada-yonezu-jane-doe/slide-01.jpg",
       "video": false
     },
     {
