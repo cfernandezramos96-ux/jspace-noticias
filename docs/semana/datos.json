@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:02:28.971Z",
+  "actualizado": "2026-12-17T23:31:05.535Z",
   "posts": [
     {
       "externo": true,
@@ -3079,13 +3079,18 @@
       "carpeta": "noticias/2026-12-17-shinkai-mado",
       "titular": "Makoto Shinkai presenta «Window between us», su nueva película para 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-17T23:30:00.000Z",
+      "hora": "2026-12-17T23:30:34.249Z",
       "programado": "2026-12-17T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-17-shinkai-mado/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhEXM_4jCNe/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1912943780487752",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-17-utada-yonezu-jane-doe",
