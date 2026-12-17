@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:02:57.069Z",
+  "actualizado": "2026-12-17T13:13:00.498Z",
   "posts": [
     {
       "externo": true,
@@ -3034,6 +3034,33 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-17-mygo-avemujica-secuela",
+      "titular": "MyGO!!!!! y Ave Mujica estrenarán su secuela anime el 8 de enero con sus nuevos openings",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-17T17:30:00.000Z",
+      "programado": "2026-12-17T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-17-mygo-avemujica-secuela/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-17-shinkai-mado",
+      "titular": "Makoto Shinkai presenta «Window between us», su nueva película para 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-17T23:30:00.000Z",
+      "programado": "2026-12-17T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-17-shinkai-mado/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
