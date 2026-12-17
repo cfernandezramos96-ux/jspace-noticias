@@ -1,5 +1,6 @@
 {
   "vistos": {
+    "3486298213": "2026-12-17T06:38:26.076Z",
     "7bae454a5f": "2026-12-10T10:49:56.548Z",
     "dc1d59bebd": "2026-12-10T10:49:56.548Z",
     "a7f034a265": "2026-12-11T06:10:09.329Z",
@@ -13,9 +14,20 @@
     "cddaaf70b3": "2026-12-16T03:57:55.713Z",
     "c28ac06c11": "2026-12-16T15:39:29.530Z",
     "65562d553b": "2026-12-16T15:39:29.531Z",
-    "c64d8859c3": "2026-12-16T15:39:29.531Z"
+    "c64d8859c3": "2026-12-16T15:39:29.531Z",
+    "760b6bd244": "2026-12-17T06:38:26.075Z",
+    "dbbd64e6b4": "2026-12-17T06:38:26.076Z",
+    "4f40c9c70c": "2026-12-17T06:38:26.076Z",
+    "22d424f30c": "2026-12-17T06:38:26.076Z",
+    "73ef212b9f": "2026-12-17T06:38:26.076Z"
   },
   "pendientes": {
+    "3486298213": {
+      "titulo": "「ゴールデンカムイ」×雪ミク（初音ミク）、KEIによるコラボビジュアルが公開 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZcjNQbzhhTDNCVWZLcFp2SXRNYXp0d3FjeGtmNUlqVUxQWGRCWlZ2UjNCSkNYWklUYmowZ1V3V0p1RXZrYkxyeEpuLVQ?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-17T06:38:27.267Z"
+    },
     "cddaaf70b3": {
       "titulo": "「SAKAMOTO DAYS」シン、夏生、晶が放課後を過ごす「JCCトリオ ビジュアル」公開 - ナタリー",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uNXlyRm5jQl9ZcDhTNmVUM281eEtaeW4zRkVUMVYyX2ZJOXY3MWJwRUY3cmJwQjRJNFFXMGZPYUVkUERrSTZWQlZYQm0?oc=5",
@@ -39,9 +51,21 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iRGt0eWIwQkRyZkV2Zmd6OURLaXJQZkxVM2h0d2Z3Y3VDUVE4cHFTOGU5Z3lndXA5TnFZb0FqN1pseFFyY2EyYzNLczg?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-16T15:39:30.353Z"
+    },
+    "760b6bd244": {
+      "titulo": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-17T06:38:26.076Z"
+    },
+    "22d424f30c": {
+      "titulo": "新海誠の新作アニメ映画「窓」2027年に公開 稲垣来泉がヒロインのイナホ役 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBibzY5bmJGWURkNzRIZ0JMY2ZhLWpMZzVrMU1SaDZWNjFxdi1ZRFpYQmYxZzdTclRYZkU1SGtVOWhEbTFXcGVkTHptZnY?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-17T06:38:26.688Z"
     }
   },
-  "dia": "2026-12-16",
+  "dia": "2026-12-17",
   "avisos": 3,
   "ano": {
     "vistos": {
@@ -170,18 +194,18 @@
         "fecha": "2026-12-16T23:16:11.400Z"
       }
     },
-    "dia": "2026-12-16",
-    "avisos": 6
+    "dia": "2026-12-17",
+    "avisos": 0
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-16T23:16:08.372Z",
-    "hachi_08": "2026-12-16T23:16:04.400Z",
-    "RADWIMPS": "2026-12-16T15:39:26.553Z",
-    "ONEOKROCK_japan": "2026-12-16T23:16:09.016Z",
-    "utadahikaru": "2026-12-16T23:16:07.930Z",
-    "YOASOBI_staff": "2026-12-16T15:39:24.841Z",
-    "KingGnu_JP": "2026-12-16T23:16:06.143Z"
+    "BABYMETAL_JAPAN": "2026-12-17T06:38:25.447Z",
+    "hachi_08": "2026-12-17T06:38:20.682Z",
+    "RADWIMPS": "2026-12-17T06:38:23.311Z",
+    "ONEOKROCK_japan": "2026-12-17T06:38:26.075Z",
+    "utadahikaru": "2026-12-17T06:38:24.258Z",
+    "YOASOBI_staff": "2026-12-17T06:38:21.118Z",
+    "KingGnu_JP": "2026-12-17T06:38:22.007Z"
   },
-  "diaX": "2026-12-16",
+  "diaX": "2026-12-17",
   "avisosX": 0
 }
