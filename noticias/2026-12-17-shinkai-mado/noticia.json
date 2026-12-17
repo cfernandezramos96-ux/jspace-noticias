@@ -1,0 +1,33 @@
+{
+ "titular": "Makoto Shinkai presenta «Window between us», su nueva película para 2027",
+ "link": "https://animecorner.me/makoto-shinkai-reveals-new-movie-window-between-us-in/",
+ "formato": "post",
+ "franja": "anime",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "teaser.png",
+   "encuadre": "50% 60%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Nueva película · 2027",
+   "titulo": "**Makoto Shinkai** presenta «Window between us», su nueva película",
+   "texto": "Su primera obra en cinco años llegará en 2027."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "feat.jpg",
+   "encuadre": "50% 50%",
+   "texto": "**Kurumi Inagaki**, de 15 años, será **Inaho**, la protagonista, elegida entre unas **1.400 aspirantes**",
+   "nota": "Window between us | 2027"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "teaser.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

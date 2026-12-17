@@ -1,0 +1,38 @@
+{
+ "titular": "MyGO!!!!! y Ave Mujica estrenarán su secuela anime el 8 de enero con sus nuevos openings",
+ "link": "https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "kv.png",
+   "encuadre": "0% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Nuevo tráiler · Enero 2027",
+   "titulo": "**MyGO!!!!!** y **Ave Mujica** vuelven el 8 de enero",
+   "texto": "Nuevo tráiler y un opening para cada banda."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "kv.png",
+   "encuadre": "100% 50%",
+   "texto": "**MyGO** pondrá «**Ijiwaru**» y **Ave Mujica**, «**Vertigo**»: ambos temas suenan en el nuevo tráiler",
+   "nota": "Openings | Secuela de 2027"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "kv.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
