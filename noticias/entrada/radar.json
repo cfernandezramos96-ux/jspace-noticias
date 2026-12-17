@@ -1,8 +1,6 @@
 {
   "vistos": {
     "3486298213": "2026-12-17T06:38:26.076Z",
-    "7bae454a5f": "2026-12-10T10:49:56.548Z",
-    "dc1d59bebd": "2026-12-10T10:49:56.548Z",
     "a7f034a265": "2026-12-11T06:10:09.329Z",
     "815651d88b": "2026-12-11T14:28:18.001Z",
     "x2132357770275946684": "2026-12-14T10:16:23.533Z",
@@ -134,15 +132,17 @@
       "gn77b5f0b6fa": "2026-12-16T23:16:11.399Z",
       "gna303b44727": "2026-12-16T23:16:11.399Z",
       "gn7af29a5c9e": "2026-12-16T23:16:11.399Z",
-      "gnd00519cac1": "2026-12-16T23:16:11.400Z"
+      "gnd00519cac1": "2026-12-16T23:16:11.400Z",
+      "tf7602": "2026-12-17T13:47:11.436Z",
+      "tf7601": "2026-12-17T13:47:11.437Z",
+      "tf7600": "2026-12-17T13:47:11.437Z",
+      "ytcWEohNhK7ug": "2026-12-17T13:47:11.438Z",
+      "ytKfZc7ZyQIBQ": "2026-12-17T13:47:11.438Z",
+      "gnc706758df1": "2026-12-17T13:47:11.438Z",
+      "gnd82173ed08": "2026-12-17T13:47:11.438Z",
+      "gn13ce3a0b65": "2026-12-17T13:47:11.438Z"
     },
     "pendientes": {
-      "gne3125f8e2c": {
-        "titulo": "あのちゃんの電電電波♪(テレ東、2026/12/15 26:00 OA)の番組情報ページ - tv-tokyo.co.jp",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNThwdk1WWGVQbEt1SkhIYXdNTHI4Y1YtdFNtQ01zay0ta0UxY3BqMmFxbk1NMjdsVHg2Tmc5YlRsYmpEV0N6M2lEcTFpYzFMVXdlMy0wbDZWNnVkWllEdnpNcXhQQ1lkRF9tZXBjNGNxUmhiVWljdDQxUmZ4aXdDandB?oc=5",
-        "fuente": "Google Noticias",
-        "fecha": "2026-12-14T10:16:32.774Z"
-      },
       "yttBGU1u_AiiI": {
         "titulo": "🎬 Thank you for 2,000,000 views 🐸💫 #ano #キライのちスキ！",
         "link": "https://www.youtube.com/watch?v=tBGU1u_AiiI",
@@ -192,19 +192,50 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczVvUGxCREk1N1dpY0NZZWZlUHpYcFM4U2ZTQmp0bWtUYVdqVEd3SXhWUW81RS12dTJpdU5XQzRKcVNLMVZhUWhrUHU2cVJiZk9xdk5iUThnNUVDWXVaV3RtQ1pCNkg4bl9nOEt4Snp5VVVIWlpObEgycjN0dkYwUXh0bkxzMGVyM2fSAYYBQVVfeXFMUFB2OEo0MzdwUE04Mk1YSjctVjd0TDBnS0FyMkN1a09aVkszb1NFVjNPeFBoU3BBdjJtQ1dVSkptemFhTHVBeEI0YXlqX1VMTWhzZTZQV09MOXR1RUxUaXZjQVVGLUstVWFHSWkzeXA4NkdBM3g5ejVzVWQ3NVZWWlhoRTdIMEE?oc=5",
         "fuente": "ｄメニューニュース",
         "fecha": "2026-12-16T23:16:11.400Z"
+      },
+      "tf7602": {
+        "titulo": "2027年2月24日（水）発売のLive Blu-ray 「ano HALL TOUR 2026 DUAL DINER」のTrailerを公開！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7602",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-17T13:47:11.438Z"
+      },
+      "tf7601": {
+        "titulo": "2027年2月24日（水）発売、Live Blu-ray「ano HALL TOUR 2026 DUAL DINER」の店舗別購入者特典が決定",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7601",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-17T13:47:11.947Z"
+      },
+      "tf7600": {
+        "titulo": "自身初のホールツアー「ano HALL TOUR 2026 DUAL DINER」の\n東京ガーデンシアターで行われた追加公演の映像化 & 音源化が決定！2027年2月24日に発売！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7600",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-17T13:47:12.377Z"
+      },
+      "ytcWEohNhK7ug": {
+        "titulo": "🎬 #ano Live Blu-ray & Digital Live Album「ano HALL TOUR 2026 DUAL DINER」2027.2.24 Release - Trailer",
+        "link": "https://www.youtube.com/watch?v=cWEohNhK7ug",
+        "fuente": "YouTube oficial",
+        "desc": "Live Blu-ray & Digital Live Album「ano HALL TOUR 2026 DUAL DINER」\n2027.2.24 Release\nLive Blu-rayご予約：https://TF.lnk.to/ano_DD_BD\nPre-add / Pre-save：https://tf.lnk.to/ano_DD_Live\n\n■「ano HALL TOUR 2026 DUAL DINER」特設サイト\nhttps://ano-special.com/halltour2026/\n\n【商品概要】 \nLive Blu-ray & Digital Live Album\n発売日：2027年2月24日（水）\n※後日iTunesにてコンサートフィルム販売も予定。\nタイトル：「ano HALL TOUR 2026 DUAL DINER」\n\n＜Live Blu-ray＞\n①【TOY’S STORE限定盤（完全生産限定盤）】\nセット内容：Blu-ray（1枚 / Live Movie（全19曲収録）+Documentary Film）、DUAL DINER晩餐セット、\nライブフォトブック、ライブフォトカード　※特殊パッケージ仕様\n価格：¥14,300 (tax in)　品番：PPTF-7178\n\n②【通常盤】\nBlu-ray（1枚 / Live Movie（全19曲収録）+Documentary Film）、ブックレットとライブフォトカード封入\n価格：￥7,700 (tax in)　品番：TFXQ-78329　\n\n＜Digital Live Album＞\n品番：TFDS-01462\n\n【収録内容】\n※TOY’S STORE限定盤(完全生産限定盤)・通常盤・Digital Live Album共通\n（PPTF-7178 / TFXQ-78329 / TFDS-01462）\n1. Past die Future\n2. ちゅ、多様性。\n3. スマイルあげない\n4. 涙くん、今日もおはようっ\n5. 普変\n6. KILL LOVE\n7. ハッピーラッキーチャッピー\n8. この世界に二人だけ\n9. SWEETSIDE SUICIDE\n10. 愛してる、なんてね。 (unplugged)\n11. AIDA\n12. 愛晩餐\n13. 貸しっぱなしデスティニー\n14. 骨バキ☆ゆうぐれダイアリー\n15. Bubble Me Face\n16. 絶絶絶絶対聖域\n17. ラブにダイブ\n18. YOU&愛Heaven\n19. ミッドナイト全部大丈夫\n+\nDocumentary Film\n※TOY’S STORE限定盤(完全生産限定盤)・通常盤にのみ収録\n（PPTF-7178 / TFXQ-78329）\n\n【Blu-ray店舗別予約･購入者特典】\n【対象商品】「ano HALL TOUR 2026 DUAL DINER」\n（PPTF-7178 / TFXQ-78329）\n2月24日発売ano「ano HALL TOUR 2026 DUAL DINER」を下記ショップにてご予約･ご購入の方に先着でオリジナル特典をプレゼントいたします。\n特典は数がなくなり次第終了となりますので、ご希望の方は是非お早めにご予約ください。\n\n・TOY’S STORE：トレカ（全2種ランダム）85x54mm\n※裏面には本人の手書きメッセージ入り！\n\n・Amazon.co.jp：ビジュアルシート（2枚セット）\n\n・その他応援店：アクリルキーホルダー\n※他のオリジナル特典対象店舗は対象外となります。\n",
+        "fecha": "2026-12-17T13:47:12.600Z"
+      },
+      "gnd82173ed08": {
+        "titulo": "ano、自身初のホールツアー＜DUAL DINER＞より東京ガーデンシアター追加公演を映像&音源化 - BARKS",
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94bVdadV9JRGNrOWV2UEE3VnFZUjhqMWtkcXlQaEFfSFUtV3kyS21GZ2xEQS1SUW80WlcyM2ZvLTZpUUU?oc=5",
+        "fuente": "BARKS",
+        "fecha": "2026-12-17T13:47:12.835Z"
       }
     },
     "dia": "2026-12-17",
-    "avisos": 0
+    "avisos": 5
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-17T06:38:25.447Z",
     "hachi_08": "2026-12-17T06:38:20.682Z",
     "RADWIMPS": "2026-12-17T06:38:23.311Z",
-    "ONEOKROCK_japan": "2026-12-17T06:38:26.075Z",
+    "ONEOKROCK_japan": "2026-12-17T13:47:08.923Z",
     "utadahikaru": "2026-12-17T06:38:24.258Z",
     "YOASOBI_staff": "2026-12-17T06:38:21.118Z",
-    "KingGnu_JP": "2026-12-17T06:38:22.007Z"
+    "KingGnu_JP": "2026-12-17T13:47:05.008Z"
   },
   "diaX": "2026-12-17",
   "avisosX": 0
