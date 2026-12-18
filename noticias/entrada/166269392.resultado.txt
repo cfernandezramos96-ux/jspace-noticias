@@ -1,0 +1,1 @@
+Listo, tienes razón: la foto se veía cargada a la izquierda y recortada. Ahora va completa y centrada a todo el ancho, con la fecha dentro del texto. Te mando el preview nuevo.

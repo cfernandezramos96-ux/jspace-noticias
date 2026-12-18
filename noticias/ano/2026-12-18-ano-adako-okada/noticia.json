@@ -6,17 +6,16 @@
   {
    "tipo": "noticia",
    "imagen": "adako-estudio.jpg",
-   "encuadre": "58% 50%",
-   "forma": "ancha",
    "tinte": false,
-   "etiqueta": ["EN TV", "NA TV"],
-   "fecha": "19.12",
-   "cuando": ["sale", "vai ao ar"],
+   "etiqueta": [
+    "EN TV",
+    "NA TV"
+   ],
    "titulo": "ANO × OKADA",
    "subtitulo": "ANO TO Ā-DA KŌ-DA #3",
    "texto": [
-    "Conoce a Toshio Okada, el «otaku original» · TV Osaka, YouTube y TVer",
-    "Conhece Toshio Okada, o «otaku original» · TV Osaka, YouTube e TVer"
+    "Conoce a Toshio Okada, el «otaku original» · sale el 19.12 en TV Osaka",
+    "Conhece Toshio Okada, o «otaku original» · vai ao ar 19.12"
    ]
   }
  ]
