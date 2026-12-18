@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T05:04:58.164Z",
+  "actualizado": "2026-12-18T11:39:02.060Z",
   "posts": [
     {
       "externo": true,
@@ -3111,6 +3111,20 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-18-fujii-kaze-seishun-osaka",
+      "titular": "Fujii Kaze publica «Seishun Sick (Osaka Version)», el video que proyectó en el Kyocera Dome",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-18T20:00:00.000Z",
+      "programado": "2026-12-18T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-18-fujii-kaze-seishun-osaka/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-20-su-metal-cumple",
