@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:30:33.275Z",
+  "actualizado": "2026-12-18T23:31:31.925Z",
   "posts": [
     {
       "externo": true,
@@ -3150,13 +3150,18 @@
       "carpeta": "noticias/2026-12-18-star-tripper",
       "titular": "Star Tripper, el manga de Sakana Sakatsuki, tendrá anime en 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-18T23:30:00Z",
+      "hora": "2026-12-18T23:30:39.451Z",
       "programado": "2026-12-18T23:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-18-star-tripper/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhG8AWmpaCX/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1914117960370334",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-18-kohaku-setlist",
