@@ -19,7 +19,8 @@
     "22d424f30c": "2026-12-17T06:38:26.076Z",
     "73ef212b9f": "2026-12-17T06:38:26.076Z",
     "x2133610194441838844": "2026-12-17T19:20:18.179Z",
-    "8f0350cb17": "2026-12-17T19:20:18.179Z"
+    "8f0350cb17": "2026-12-17T19:20:18.179Z",
+    "5d62d55329": "2026-12-18T05:55:20.819Z"
   },
   "pendientes": {
     "3486298213": {
@@ -27,12 +28,6 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZcjNQbzhhTDNCVWZLcFp2SXRNYXp0d3FjeGtmNUlqVUxQWGRCWlZ2UjNCSkNYWklUYmowZ1V3V0p1RXZrYkxyeEpuLVQ?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-17T06:38:27.267Z"
-    },
-    "cddaaf70b3": {
-      "titulo": "「SAKAMOTO DAYS」シン、夏生、晶が放課後を過ごす「JCCトリオ ビジュアル」公開 - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uNXlyRm5jQl9ZcDhTNmVUM281eEtaeW4zRkVUMVYyX2ZJOXY3MWJwRUY3cmJwQjRJNFFXMGZPYUVkUERrSTZWQlZYQm0?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-12-16T03:57:55.714Z"
     },
     "c28ac06c11": {
       "titulo": "Kenshi Yonezu Posts Music Video for Apothecary Diaries Film's Theme",
@@ -76,10 +71,16 @@
       "link": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
       "fuente": "Anime News Network",
       "fecha": "2026-12-17T19:20:19.479Z"
+    },
+    "5d62d55329": {
+      "titulo": "藤井風が大阪の街を自転車で爆走、「青春病」スペシャルムービー公開（動画あり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCWWlkOG5ESWFYU0dGbXcxR3FaWklPYjBIT1Uza2I1aVBzWEFEcU1GejZJUEt0LWFzaTVpem85aWlSaks4dzhyTEstcHk?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-18T05:55:20.820Z"
     }
   },
-  "dia": "2026-12-17",
-  "avisos": 5,
+  "dia": "2026-12-18",
+  "avisos": 1,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -156,7 +157,9 @@
       "gnc706758df1": "2026-12-17T13:47:11.438Z",
       "gnd82173ed08": "2026-12-17T13:47:11.438Z",
       "gn13ce3a0b65": "2026-12-17T13:47:11.438Z",
-      "gn0ca1dcb667": "2026-12-17T19:20:23.881Z"
+      "gn0ca1dcb667": "2026-12-17T19:20:23.881Z",
+      "gn15ddfec4a2": "2026-12-18T05:55:23.324Z",
+      "gn0c65f44d7d": "2026-12-18T05:55:23.324Z"
     },
     "pendientes": {
       "yttBGU1u_AiiI": {
@@ -245,10 +248,22 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUUpDbXlPMDRFLUtCSzdNX29OUkNqZ0dGYThVVFBjNG5JVlY2aXpRbjZpMnF4WEdKb3p2SVI2MVlOZjlLTWdVV0ZnanlaaHpNSlJMcm5LVk0?oc=5",
         "fuente": "WEBザテレビジョン",
         "fecha": "2026-12-17T19:20:23.882Z"
+      },
+      "gn15ddfec4a2": {
+        "titulo": "あのちゃんの電電電波♪ - TVO テレビ大阪",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX3JGcTc5YlhVeFRIYzBKN3Z4NVpPaXBLTzNQbjlfZVdFbXhnM3BZbG1sRjU4OUd5VHlNTmliZzVha0dvV3hycXlkY2VLU1dOZjBJLWxUZlVSejBPOXEyaDVFYw?oc=5",
+        "fuente": "TVO テレビ大阪",
+        "fecha": "2026-12-18T05:55:23.324Z"
+      },
+      "gn0c65f44d7d": {
+        "titulo": "ano、初のホール・ツアー〈DUAL DINER〉追加公演の映像化＆音源化が決定 トレイラー映像も公開 - CDJournal.com",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LLWc0Z0dxMjV5MDNoN3RPSmdGdWFoeUdkMXNralVYd25acXBsekVaTTVSNmdIUlJmcWhXejdIUU0weHM4SjRJSFFLNGs1cjNkWWM5YlYtRThwQQ?oc=5",
+        "fuente": "CDJournal.com",
+        "fecha": "2026-12-18T05:55:23.541Z"
       }
     },
-    "dia": "2026-12-17",
-    "avisos": 6
+    "dia": "2026-12-18",
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-17T23:54:04.216Z",
@@ -256,9 +271,9 @@
     "RADWIMPS": "2026-12-17T23:54:02.354Z",
     "ONEOKROCK_japan": "2026-12-17T19:20:18.179Z",
     "utadahikaru": "2026-12-17T23:54:02.720Z",
-    "YOASOBI_staff": "2026-12-17T23:53:59.303Z",
+    "YOASOBI_staff": "2026-12-18T05:55:15.588Z",
     "KingGnu_JP": "2026-12-17T23:54:00.173Z"
   },
-  "diaX": "2026-12-17",
-  "avisosX": 1
+  "diaX": "2026-12-18",
+  "avisosX": 0
 }
