@@ -1,7 +1,6 @@
 {
   "vistos": {
     "3486298213": "2026-12-17T06:38:26.076Z",
-    "a7f034a265": "2026-12-11T06:10:09.329Z",
     "815651d88b": "2026-12-11T14:28:18.001Z",
     "x2132357770275946684": "2026-12-14T10:16:23.533Z",
     "x2132355073065750688": "2026-12-14T10:16:23.533Z",
@@ -20,7 +19,9 @@
     "73ef212b9f": "2026-12-17T06:38:26.076Z",
     "x2133610194441838844": "2026-12-17T19:20:18.179Z",
     "8f0350cb17": "2026-12-17T19:20:18.179Z",
-    "5d62d55329": "2026-12-18T05:55:20.819Z"
+    "5d62d55329": "2026-12-18T05:55:20.819Z",
+    "152c3e162c": "2026-12-18T13:23:15.753Z",
+    "c560afca7f": "2026-12-18T13:23:15.753Z"
   },
   "pendientes": {
     "3486298213": {
@@ -77,10 +78,22 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCWWlkOG5ESWFYU0dGbXcxR3FaWklPYjBIT1Uza2I1aVBzWEFEcU1GejZJUEt0LWFzaTVpem85aWlSaks4dzhyTEstcHk?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-18T05:55:20.820Z"
+    },
+    "152c3e162c": {
+      "titulo": "「NHK紅白歌合戦」曲目発表！M!LKやミセス、AdoのメドレーにKing & Prince生バンド…AKBいとももはウインク連発 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pS0w0M1BSQml2Q3BUNV9MRWhVT3djWlBldE1SQk5mTlpRbkc2ZkN3VW1KOFQtMElJQ3luLWtrbkRjT1dDUHI2Y0dwbDY?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-18T13:23:15.753Z"
+    },
+    "c560afca7f": {
+      "titulo": "L'Arc-en-Ciel最新曲「総天然色」サマソニでのライブ映像公開（動画あり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4aUpLb1BEX3BaRE1FcERJOFNwc2xOczhSZ3hwemRVSnplbURwZ2J3M2hWX0VvR0xSS2k0V0ZRYzZYb2Qtb0luMzhtYXY?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-18T13:23:16.139Z"
     }
   },
   "dia": "2026-12-18",
-  "avisos": 1,
+  "avisos": 3,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -159,7 +172,9 @@
       "gn13ce3a0b65": "2026-12-17T13:47:11.438Z",
       "gn0ca1dcb667": "2026-12-17T19:20:23.881Z",
       "gn15ddfec4a2": "2026-12-18T05:55:23.324Z",
-      "gn0c65f44d7d": "2026-12-18T05:55:23.324Z"
+      "gn0c65f44d7d": "2026-12-18T05:55:23.324Z",
+      "gn295656243f": "2026-12-18T13:23:19.578Z",
+      "gn753dd04f2a": "2026-12-18T13:23:19.578Z"
     },
     "pendientes": {
       "yttBGU1u_AiiI": {
@@ -260,17 +275,29 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LLWc0Z0dxMjV5MDNoN3RPSmdGdWFoeUdkMXNralVYd25acXBsekVaTTVSNmdIUlJmcWhXejdIUU0weHM4SjRJSFFLNGs1cjNkWWM5YlYtRThwQQ?oc=5",
         "fuente": "CDJournal.com",
         "fecha": "2026-12-18T05:55:23.541Z"
+      },
+      "gn295656243f": {
+        "titulo": "岡田斗司夫×あのちゃんが初対面！「恋愛はやめろ」の極論に「何で自分は強者だと思うの？」 あのちゃんの“唯一の推し”とは？ - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS05ocF9WaDcxM2lBd2hxbXR4T0pRS2VJWUk2OU9WMVJZOXZQYjFmMmdxNWI2QkRXYnQ4WHozU3ppYkR6R1JXd2JuSC0zaHhrQkRoTlZ4OW9ET3gycTZTVG84MXk2bVQ1dEE3YjQ1ZUc3ZDBSbFJxLUJzTkZEUjFSWnZnb0NMckotaWk0VWh30gGTAUFVX3lxTE9SSjJSOG1nbnNWWV9wN3h5S3dyTTUzUVN5cmJDanMyaU1rMWhXOHBKUk5DWUNOYzNfZFVWdXFnY05hdHViam5QbHR2bkNIOEtVQ2tzSHZRaUhxNll5dGVEQVJUYlR1WGxhTkpZN0w0TlNCMEJzR1F2Y09QSVUtQlFZT01COHhYNHRMU2kxY2tzWnl5QQ?oc=5",
+        "fuente": "ｄメニューニュース",
+        "fecha": "2026-12-18T13:23:19.578Z"
+      },
+      "gn753dd04f2a": {
+        "titulo": "あの、ロングヘアースタイルに SNS反響「破壊力やば！」「髪長いのやべえかわいい」「髪が長いと雰囲気かわるな」「ロングあのちゃん！！！！！！」『惡の華』第11話【ネタバレあり】：山陽新聞デジタル｜さんデジ - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HWlM2QThSSlRHc3RfT2duQzEzMjRWSGdiZFBHY3hseGxmUW1ubzVnWVYtalBxUVBZV3B4NzFPNlRUUGtPY2pIZEpiSGc3aXl4VFgzV0RYZjlpaWNyVFpNbUVkTWoyYXc?oc=5",
+        "fuente": "山陽新聞",
+        "fecha": "2026-12-18T13:23:19.790Z"
       }
     },
     "dia": "2026-12-18",
-    "avisos": 2
+    "avisos": 4
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-17T23:54:04.216Z",
     "hachi_08": "2026-12-17T23:53:57.800Z",
     "RADWIMPS": "2026-12-17T23:54:02.354Z",
     "ONEOKROCK_japan": "2026-12-17T19:20:18.179Z",
-    "utadahikaru": "2026-12-17T23:54:02.720Z",
+    "utadahikaru": "2026-12-18T13:23:13.115Z",
     "YOASOBI_staff": "2026-12-18T05:55:15.588Z",
     "KingGnu_JP": "2026-12-17T23:54:00.173Z"
   },
