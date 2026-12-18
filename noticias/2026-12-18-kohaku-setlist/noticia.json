@@ -1,0 +1,33 @@
+{
+  "titular": "L'Arc-en-Ciel presentará un medley por sus 35 años en el Kōhaku",
+  "link": "https://news.mynavi.jp/article/20261218-5565508/",
+  "formato": "carrusel",
+  "franja": "extra",
+  "tema": "jmusic",
+  "reel_prueba": false,
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "larc2.jpg",
+      "encuadre": "42% 30%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "etiqueta": "Kōhaku 2026",
+      "titulo": "**L'Arc-en-Ciel** presentará un medley por sus 35 años en el Kōhaku",
+      "texto": "NHK reveló las canciones de la edición 77.ª."
+    },
+    {
+      "tipo": "poster",
+      "imagen": "larc1.jpg"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Lo que **se viene**",
+      "subtitulo": "Algunos números ya confirmados",
+      "texto": "**Ado:** «Mayonaka no Door» y «Kira»\n**TM NETWORK:** «Get Wild Continual»\n**T.M.Revolution:** «HOT LIMIT»\n**Mrs. GREEN APPLE:** medley especial\n**Pink Lady:** medley por sus 50 años"
+    },
+    {
+      "tipo": "cierre"
+    }
+  ]
+}
