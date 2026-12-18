@@ -1,0 +1,18 @@
+{
+  "formato": "imagen",
+  "franja": "extra",
+  "efemeride": true,
+  "reel_prueba": false,
+  "titular": "Feliz cumpleaños, SU-METAL",
+  "link": "https://babymetal.com/",
+  "temas": ["jmusic"],
+  "slides": [
+    {
+      "tipo": "efemeride",
+      "imagen": "su-metal.jpg",
+      "etiqueta": "Cumpleaños",
+      "titulo": "Feliz cumpleaños, **SU-METAL**",
+      "subtitulo": "Voz de BABYMETAL · 29 años"
+    }
+  ]
+}
