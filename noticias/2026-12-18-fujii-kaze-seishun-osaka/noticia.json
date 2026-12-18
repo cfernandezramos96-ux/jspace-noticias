@@ -1,0 +1,21 @@
+{
+  "titular": "Fujii Kaze publica «Seishun Sick (Osaka Version)», el video que proyectó en el Kyocera Dome",
+  "link": "https://www.thefirsttimes.jp/news/0000940821/",
+  "formato": "post",
+  "franja": "extra",
+  "tema": "jmusic",
+  "slides": [
+    {
+      "tipo": "portada",
+      "imagen": "yt.jpg",
+      "encuadre": "47% 50%",
+      "posicion": "abajo",
+      "sombra": 1,
+      "etiqueta": "Nuevo video",
+      "titulo": "**Fujii Kaze** publica su «Seishun Sick» versión Osaka",
+      "texto": "Lo proyectó en el Kyocera Dome y ya está en YouTube."
+    },
+    { "tipo": "poster", "imagen": "yt.jpg" },
+    { "tipo": "cierre" }
+  ]
+}
