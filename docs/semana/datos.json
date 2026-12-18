@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T13:14:54.590Z",
+  "actualizado": "2026-12-18T13:25:29.322Z",
   "posts": [
     {
       "externo": true,
@@ -3116,16 +3116,21 @@
       "carpeta": "noticias/2026-12-18-bride-barrier-master",
       "titular": "Bride of the Barrier Master llegará el 6 de enero con Naniwa Danshi en el opening",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-18T17:30:00Z",
+      "hora": "2026-12-18T13:25:01.163Z",
       "programado": "2026-12-18T17:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-18-bride-barrier-master/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhF2snYjluE/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1913589220423208",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-18-fujii-kaze-seishun-osaka",
