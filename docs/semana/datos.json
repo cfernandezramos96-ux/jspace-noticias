@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T13:25:29.322Z",
+  "actualizado": "2026-12-18T13:26:44.558Z",
   "posts": [
     {
       "externo": true,
@@ -3156,6 +3156,20 @@
       "programado": "2026-12-18T23:30:00Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-18-star-tripper/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-18-kohaku-setlist",
+      "titular": "L'Arc-en-Ciel presentará un medley por sus 35 años en el Kōhaku",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-19T02:00:00.000Z",
+      "programado": "2026-12-19T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-18-kohaku-setlist/slide-01.jpg",
       "video": false
     },
     {
