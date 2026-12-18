@@ -1,0 +1,23 @@
+{
+ "titular": "ano conoce a Toshio Okada en «Ano to Āda Kōda»",
+ "link": "https://prtimes.com/main/html/rd/p/000002933.000020945.html",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "noticia",
+   "imagen": "adako-estudio.jpg",
+   "encuadre": "58% 50%",
+   "forma": "ancha",
+   "tinte": false,
+   "etiqueta": ["EN TV", "NA TV"],
+   "fecha": "19.12",
+   "cuando": ["sale", "vai ao ar"],
+   "titulo": "ANO × OKADA",
+   "subtitulo": "ANO TO Ā-DA KŌ-DA #3",
+   "texto": [
+    "Conoce a Toshio Okada, el «otaku original» · TV Osaka, YouTube y TVer",
+    "Conhece Toshio Okada, o «otaku original» · TV Osaka, YouTube e TVer"
+   ]
+  }
+ ]
+}
