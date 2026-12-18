@@ -1,7 +1,6 @@
 {
   "vistos": {
     "3486298213": "2026-12-17T06:38:26.076Z",
-    "815651d88b": "2026-12-11T14:28:18.001Z",
     "x2132357770275946684": "2026-12-14T10:16:23.533Z",
     "x2132355073065750688": "2026-12-14T10:16:23.533Z",
     "x2132400451395956768": "2026-12-14T10:16:24.461Z",
@@ -21,7 +20,10 @@
     "8f0350cb17": "2026-12-17T19:20:18.179Z",
     "5d62d55329": "2026-12-18T05:55:20.819Z",
     "152c3e162c": "2026-12-18T13:23:15.753Z",
-    "c560afca7f": "2026-12-18T13:23:15.753Z"
+    "c560afca7f": "2026-12-18T13:23:15.753Z",
+    "x2133905819691585662": "2026-12-18T19:16:40.593Z",
+    "x2133849769902514186": "2026-12-18T19:16:40.593Z",
+    "x2133834662506340654": "2026-12-18T19:16:40.593Z"
   },
   "pendientes": {
     "3486298213": {
@@ -29,24 +31,6 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZcjNQbzhhTDNCVWZLcFp2SXRNYXp0d3FjeGtmNUlqVUxQWGRCWlZ2UjNCSkNYWklUYmowZ1V3V0p1RXZrYkxyeEpuLVQ?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-17T06:38:27.267Z"
-    },
-    "c28ac06c11": {
-      "titulo": "Kenshi Yonezu Posts Music Video for Apothecary Diaries Film's Theme",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811",
-      "fuente": "Anime News Network",
-      "fecha": "2026-12-16T15:39:29.531Z"
-    },
-    "65562d553b": {
-      "titulo": "Makoto Shinkai’s New Anime Movie to Be Revealed on December 17",
-      "link": "https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/",
-      "fuente": "Anime Corner",
-      "fecha": "2026-12-16T15:39:29.912Z"
-    },
-    "c64d8859c3": {
-      "titulo": "YOASOBIと石橋静河の未公開トークやスペシャル映像満載、「『ブラッサム』主題歌ができるまで」特別版オンエア - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iRGt0eWIwQkRyZkV2Zmd6OURLaXJQZkxVM2h0d2Z3Y3VDUVE4cHFTOGU5Z3lndXA5TnFZb0FqN1pseFFyY2EyYzNLczg?oc=5",
-      "fuente": "Natalie",
-      "fecha": "2026-12-16T15:39:30.353Z"
     },
     "760b6bd244": {
       "titulo": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
@@ -90,10 +74,17 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4aUpLb1BEX3BaRE1FcERJOFNwc2xOczhSZ3hwemRVSnplbURwZ2J3M2hWX0VvR0xSS2k0V0ZRYzZYb2Qtb0luMzhtYXY?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-18T13:23:16.139Z"
+    },
+    "x2133905819691585662": {
+      "titulo": "━━━━━━━━━━━━━━",
+      "link": "https://x.com/YOASOBI_staff/status/2133905819691585662",
+      "fuente": "X @YOASOBI_staff",
+      "fecha": "2026-12-18T19:16:40.594Z",
+      "texto": "━━━━━━━━━━━━━━\nこのあと 21:45- より ✔︎\n#NHK紅白 TV初歌唱記念\n「咲き誇れ」ライブ映像プレミア公開🌸\n▶︎ \n━━━━━━━━━━━━━━\n\n朝ドラ #ブラッサム 主題歌「咲き誇れ」のTV初歌唱決定を記念して\n先日国内ファイナルを迎えた #YOASOBI超惑星 東京ドームDay2のライブ映像を公開🪐\n\n総勢59名でお届けした桜満開のステージ🌸\nぜひご覧ください💭\n\n@nhk_kouhaku @asadora_bk_nhk \n#紅白歌合戦"
     }
   },
   "dia": "2026-12-18",
-  "avisos": 3,
+  "avisos": 4,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -293,14 +284,14 @@
     "avisos": 4
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-17T23:54:04.216Z",
-    "hachi_08": "2026-12-17T23:53:57.800Z",
-    "RADWIMPS": "2026-12-17T23:54:02.354Z",
-    "ONEOKROCK_japan": "2026-12-17T19:20:18.179Z",
-    "utadahikaru": "2026-12-18T13:23:13.115Z",
-    "YOASOBI_staff": "2026-12-18T05:55:15.588Z",
-    "KingGnu_JP": "2026-12-17T23:54:00.173Z"
+    "BABYMETAL_JAPAN": "2026-12-18T19:16:40.043Z",
+    "hachi_08": "2026-12-18T19:16:37.387Z",
+    "RADWIMPS": "2026-12-18T19:16:38.998Z",
+    "ONEOKROCK_japan": "2026-12-18T19:16:40.593Z",
+    "utadahikaru": "2026-12-18T19:16:39.552Z",
+    "YOASOBI_staff": "2026-12-18T19:16:37.888Z",
+    "KingGnu_JP": "2026-12-18T19:16:38.313Z"
   },
   "diaX": "2026-12-18",
-  "avisosX": 0
+  "avisosX": 1
 }
