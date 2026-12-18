@@ -1,0 +1,33 @@
+{
+ "titular": "Star Tripper, el manga de Sakana Sakatsuki, tendrá anime en 2027",
+ "link": "https://animecorner.me/star-tripper-manga-gets-anime-in-2027/",
+ "formato": "post",
+ "franja": "anime",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "teaser.png",
+   "encuadre": "50% 30%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Anime · 2027",
+   "titulo": "El manga **Star Tripper** tendrá anime en 2027",
+   "texto": "Megumi Han pondrá la voz a 303, el viajero de las estrellas."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "feat.png",
+   "encuadre": "50% 40%",
+   "texto": "El estudio **Ajiado** producirá la adaptación, dirigida por **Yuta Murano**",
+   "nota": "Star Tripper / Hoshitabi Shōnen | 2027"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "teaser.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

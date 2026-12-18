@@ -1,0 +1,36 @@
+{
+ "titular": "Bride of the Barrier Master llegará el 6 de enero con Naniwa Danshi en el opening",
+ "link": "https://animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "kv.png",
+   "encuadre": "50% 40%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**Bride of the Barrier Master** presenta su opening y su ending",
+   "texto": "Naniwa Danshi y MAISONdes ponen la música; llegará el 6 de enero."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "feat.png",
+   "encuadre": "50% 40%",
+   "texto": "El opening será «**Ichirinka**», de **Naniwa Danshi**, y el ending, «**Falling in Love**», de **MAISONdes** con DAZBEE y Yoh Kamiyama",
+   "nota": "Kekkaishi no Ichirinka | 6 de enero de 2027"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "kv.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
