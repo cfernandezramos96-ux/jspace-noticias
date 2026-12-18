@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T02:01:50.518Z",
+  "actualizado": "2026-12-18T05:04:58.164Z",
   "posts": [
     {
       "externo": true,
@@ -3111,6 +3111,20 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-20-su-metal-cumple",
+      "titular": "Feliz cumpleaños, SU-METAL",
+      "franja": "extra",
+      "estado": "aprobado",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-20T14:00:00.000Z",
+      "programado": "2026-12-20T14:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-20-su-metal-cumple/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
