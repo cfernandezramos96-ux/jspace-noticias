@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:34:15.595Z",
+  "actualizado": "2026-12-19T23:31:01.079Z",
   "posts": [
     {
       "externo": true,
@@ -3206,13 +3206,18 @@
       "carpeta": "noticias/2026-12-19-jjk-s4",
       "titular": "Jujutsu Kaisen temporada 4, «Culling Game» parte 2, llegará en octubre de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [],
-      "hora": "2026-12-19T23:30:00.000Z",
+      "hora": "2026-12-19T23:30:29.031Z",
       "programado": "2026-12-19T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-19-jjk-s4/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhJgyKijgAV/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1915231783592285",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-19-mha-pelicula-nueva",
