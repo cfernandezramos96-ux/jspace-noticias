@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:01:12.180Z",
+  "actualizado": "2026-12-19T13:15:35.365Z",
   "posts": [
     {
       "externo": true,
@@ -3181,6 +3181,33 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-19-sakamoto-wurts",
+      "titular": "WurtS pone el ending de la temporada 2 de Sakamoto Days con «MARK»",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-19T17:30:00.000Z",
+      "programado": "2026-12-19T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-19-sakamoto-wurts/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-19-jjk-s4",
+      "titular": "Jujutsu Kaisen temporada 4, «Culling Game» parte 2, llegará en octubre de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-19T23:30:00.000Z",
+      "programado": "2026-12-19T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-19-jjk-s4/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-20-su-metal-cumple",
