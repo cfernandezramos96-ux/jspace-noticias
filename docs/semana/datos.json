@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:31:53.797Z",
+  "actualizado": "2026-12-19T22:33:57.513Z",
   "posts": [
     {
       "externo": true,
@@ -3212,6 +3212,20 @@
       "programado": "2026-12-19T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-19-jjk-s4/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-19-mha-pelicula-nueva",
+      "titular": "My Hero Academia tendrá una nueva película",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-20T02:00:00.000Z",
+      "programado": "2026-12-20T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-19-mha-pelicula-nueva/slide-01.jpg",
       "video": false
     },
     {
