@@ -1,0 +1,30 @@
+{
+ "titular": "WurtS pone el ending de la temporada 2 de Sakamoto Days con «MARK»",
+ "link": "https://dtimes.jp/post-1511674/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "kv.png",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Nuevo ending",
+   "titulo": "**Sakamoto Days** presenta su ending: «MARK», de WurtS",
+   "texto": "La temporada 2 llegará el 18 de enero de 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "trio.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
