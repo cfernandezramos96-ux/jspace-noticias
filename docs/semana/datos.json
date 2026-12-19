@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:30:10.465Z",
+  "actualizado": "2026-12-19T17:33:34.464Z",
   "posts": [
     {
       "externo": true,
@@ -3186,16 +3186,21 @@
       "carpeta": "noticias/2026-12-19-sakamoto-wurts",
       "titular": "WurtS pone el ending de la temporada 2 de Sakamoto Days con «MARK»",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-19T17:30:00.000Z",
+      "hora": "2026-12-19T17:31:17.822Z",
       "programado": "2026-12-19T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-19-sakamoto-wurts/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhI3rNCD4kk/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1914976823617781",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-19-jjk-s4",
