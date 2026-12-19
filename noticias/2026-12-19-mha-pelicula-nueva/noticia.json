@@ -1,0 +1,14 @@
+{
+ "titular": "My Hero Academia tendrá una nueva película",
+ "link": "https://animecorner.me/my-hero-academia-movie-announced/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "slides": [
+  {"tipo":"portada","imagen":"mha.png","encuadre":"55% 50%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Nueva película",
+   "titulo":"**My Hero Academia** tendrá una nueva película",
+   "texto":"El anuncio llegó en el Jump Festa 2027, junto con un tráiler."},
+  {"tipo":"poster","imagen":"mha.png"},
+  {"tipo":"cierre"}
+ ]
+}
