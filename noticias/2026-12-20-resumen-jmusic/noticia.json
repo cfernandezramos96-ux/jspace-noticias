@@ -1,0 +1,89 @@
+{
+ "titular": "jmusic",
+ "link": "",
+ "formato": "semanal",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "semanal",
+   "imagen": "n0.jpg",
+   "encuadre": "50% 50%",
+   "titulo": "Lo más\n**destacado**\nde la semana",
+   "tema": "J-Music",
+   "rango": "Semana 51 · 14 al 20 de diciembre"
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n0.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**Hikaru Utada** sorprende a Kenshi Yonezu en el cierre de su gira",
+   "texto": "Las dos voces de «JANE DOE» cantaron juntas en Yokohama."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n1.jpg",
+   "encuadre": "50% 30%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**Ado** cantará en español",
+   "texto": "«La gata bajo la lluvia», de Rocío Dúrcal, saldrá el 16 de diciembre."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n2.jpg",
+   "encuadre": "50% 40%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**yama** lanzará su quinto álbum, «CARPE DIEM»",
+   "texto": "Llegará el 24 de marzo de 2027, junto con su gira más grande."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n3.jpg",
+   "encuadre": "42% 30%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "titulo": "**L'Arc-en-Ciel** presentará un medley por sus 35 años en el Kōhaku",
+   "texto": "NHK reveló las canciones de la edición 77.ª."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n4.png",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**Sakamoto Days** presenta su ending: «MARK», de WurtS",
+   "texto": "La temporada 2 llegará el 18 de enero de 2027."
+  },
+  {
+   "tipo": "portada",
+   "imagen": "n5.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "titulo": "**SUPER BEAVER** pone el opening y el ending de Akane-banashi 2",
+   "texto": "Su nuevo sencillo llegará el 24 de febrero de 2027."
+  },
+  {
+   "tipo": "mosaico",
+   "imagenes": [
+    "n0.jpg",
+    "n1.jpg",
+    "n2.jpg",
+    "n4.png"
+   ],
+   "texto": "¿Cuál fue tu **favorita**?"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

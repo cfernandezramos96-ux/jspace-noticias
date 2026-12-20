@@ -1,0 +1,34 @@
+{
+ "titular": "SUPER BEAVER pone el opening y el ending de Akane-banashi temporada 2",
+ "link": "https://www.thefirsttimes.jp/news/0000941742/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "cover.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Anime · J-music",
+   "titulo": "**SUPER BEAVER** pone el opening y el ending de Akane-banashi 2",
+   "texto": "Su nuevo sencillo llegará el 24 de febrero de 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "tf2.jpg"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "tf4.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
