@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:31:01.079Z",
+  "actualizado": "2026-12-20T02:01:16.401Z",
   "posts": [
     {
       "externo": true,
@@ -3223,15 +3223,20 @@
       "carpeta": "noticias/2026-12-19-mha-pelicula-nueva",
       "titular": "My Hero Academia tendrá una nueva película",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-20T02:00:00.000Z",
+      "hora": "2026-12-20T02:00:51.310Z",
       "programado": "2026-12-20T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-19-mha-pelicula-nueva/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhJx-r7DYIl/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1915334476915349",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-su-metal-cumple",
