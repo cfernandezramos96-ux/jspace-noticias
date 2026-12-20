@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T17:30:03.359Z",
+  "actualizado": "2026-12-20T17:33:44.249Z",
   "posts": [
     {
       "externo": true,
@@ -3261,16 +3261,21 @@
       "carpeta": "noticias/2026-12-20-akane-banashi-superbeaver",
       "titular": "SUPER BEAVER pone el opening y el ending de Akane-banashi temporada 2",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-20T17:30:00.000Z",
+      "hora": "2026-12-20T17:31:41.413Z",
       "programado": "2026-12-20T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-akane-banashi-superbeaver/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhLcgeQnoOn/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1916107193504744",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-resumen-jmusic",
