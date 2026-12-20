@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T17:46:30.300Z",
+  "actualizado": "2026-12-20T20:02:56.951Z",
   "posts": [
     {
       "externo": true,
@@ -3281,15 +3281,20 @@
       "carpeta": "noticias/2026-12-20-resumen-jmusic",
       "titular": "jmusic",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-20T20:00:00.000Z",
+      "hora": "2026-12-20T20:01:55.113Z",
       "programado": "2026-12-20T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-resumen-jmusic/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhLtsyVgfE0/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1916221643493299",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-one-piece-god-valley",
