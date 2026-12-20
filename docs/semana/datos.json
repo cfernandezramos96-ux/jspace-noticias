@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T13:14:56.089Z",
+  "actualizado": "2026-12-20T14:00:51.002Z",
   "posts": [
     {
       "externo": true,
@@ -3242,15 +3242,20 @@
       "carpeta": "noticias/2026-12-20-su-metal-cumple",
       "titular": "Feliz cumpleaños, SU-METAL",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-20T14:00:00.000Z",
+      "hora": "2026-12-20T14:00:20.530Z",
       "programado": "2026-12-20T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-su-metal-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhLEUfZiZ_9/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1915912636857533",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-akane-banashi-superbeaver",
