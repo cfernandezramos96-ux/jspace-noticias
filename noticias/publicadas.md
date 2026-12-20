@@ -189,3 +189,4 @@ AAAA-MM-DD HH:MM · titular · formato · link · planner
 2026-12-19 21:00 · extra · My Hero Academia tendrá una nueva película · post · https://animecorner.me/my-hero-academia-movie-announced/ · https://www.instagram.com/p/DhJx-r7DYIl/ · FB: https://www.facebook.com/100053164456324/posts/1915334476915349
 2026-12-20 09:00 · extra · Feliz cumpleaños, SU-METAL · imagen · https://babymetal.com/ · https://www.instagram.com/p/DhLEUfZiZ_9/ · FB: https://www.facebook.com/100053164456324/posts/1915912636857533
 2026-12-20 12:31 · jmusic · SUPER BEAVER pone el opening y el ending de Akane-banashi temporada 2 · post · https://www.thefirsttimes.jp/news/0000941742/ · https://www.instagram.com/p/DhLcgeQnoOn/ · FB: https://www.facebook.com/100053164456324/posts/1916107193504744
+2026-12-20 15:01 · extra · jmusic · semanal ·  · https://www.instagram.com/p/DhLtsyVgfE0/ · FB: https://www.facebook.com/100053164456324/posts/1916221643493299
