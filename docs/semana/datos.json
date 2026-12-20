@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T02:01:16.401Z",
+  "actualizado": "2026-12-20T13:14:56.089Z",
   "posts": [
     {
       "externo": true,
@@ -3250,6 +3250,61 @@
       "programado": "2026-12-20T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-su-metal-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-20-akane-banashi-superbeaver",
+      "titular": "SUPER BEAVER pone el opening y el ending de Akane-banashi temporada 2",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-20T17:30:00.000Z",
+      "programado": "2026-12-20T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-20-akane-banashi-superbeaver/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-20-resumen-jmusic",
+      "titular": "jmusic",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-20T20:00:00.000Z",
+      "programado": "2026-12-20T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-20-resumen-jmusic/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-20-one-piece-god-valley",
+      "titular": "One Piece Film God Valley se estrenará el 6 de agosto de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-20T23:30:00.000Z",
+      "programado": "2026-12-20T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-20-one-piece-god-valley/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-20-resumen-anime",
+      "titular": "anime",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-21T02:00:00.000Z",
+      "programado": "2026-12-21T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-20-resumen-anime/slide-01.jpg",
       "video": false
     },
     {
