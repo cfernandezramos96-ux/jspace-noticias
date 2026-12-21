@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T15:25:27.299Z",
+  "actualizado": "2026-12-21T15:26:13.654Z",
   "posts": [
     {
       "externo": true,
@@ -3358,6 +3358,20 @@
       "programado": "2026-12-21T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-chainsawman-assassins/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-21-one-piece-cumples-rocks",
+      "titular": "One Piece revela los cumpleaños oficiales de ocho miembros de los Piratas Rocks",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-21T23:30:00.000Z",
+      "programado": "2026-12-21T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-21-one-piece-cumples-rocks/slide-01.jpg",
       "video": false
     },
     {
