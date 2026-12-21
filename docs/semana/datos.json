@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T15:46:03.088Z",
+  "actualizado": "2026-12-21T16:26:13.518Z",
   "posts": [
     {
       "externo": true,
@@ -3442,6 +3442,20 @@
       "programado": "2026-12-23T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-spyxfamily-movie2/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-21-naruto-ninge-kioto",
+      "titular": "Nuevo visual de grupo de la obra Ninge «NARUTO» en Kioto",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-24T02:00:00.000Z",
+      "programado": "2026-12-24T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-21-naruto-ninge-kioto/slide-01.jpg",
       "video": false
     },
     {
