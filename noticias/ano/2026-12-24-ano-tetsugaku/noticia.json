@@ -1,0 +1,21 @@
+{
+ "titular": "ano: 1 año de su primer libro de ensayos",
+ "link": "https://www.kadokawa.co.jp/product/322506001161/",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "dato",
+   "fecha": "1",
+   "imagen": "portada.jpg",
+   "forma": "vertical",
+   "tinte": false,
+   "etiqueta": ["ANIVERSARIO", "ANIVERSÁRIO"],
+   "titulo": "TETSUGAKU",
+   "subtitulo": "Su primer libro de ensayos · KADOKAWA · 24.12.2025",
+   "texto": [
+    "Hace 1 año salió su primer libro de ensayos, su filosofía a su manera.",
+    "Há 1 ano saía seu primeiro livro de ensaios, sua filosofia do seu jeito."
+   ]
+  }
+ ]
+}
