@@ -1,0 +1,14 @@
+{
+ "titular": "Fujii Kaze añade dos fechas en el Tokyo Dome y un estadio en Bangkok a su Prema World Tour",
+ "link": "https://fujiikaze.com/news-article/news261221/",
+ "formato": "post",
+ "franja": "jmusic",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo":"portada","imagen":"kv.jpg","encuadre":"50% 40%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Gira mundial · 2027",
+   "titulo":"**Fujii Kaze** vuelve al Tokyo Dome y sumará un estadio en Bangkok",
+   "texto":"La gira suma el 14 y 15 de abril en Tokio y el 1 de mayo en Bangkok."},
+  {"tipo":"poster","imagen":"c.png"},
+  {"tipo":"cierre"}
+ ]
+}
