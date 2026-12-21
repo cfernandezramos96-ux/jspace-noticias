@@ -192,3 +192,4 @@ AAAA-MM-DD HH:MM · titular · formato · link · planner
 2026-12-20 15:01 · extra · jmusic · semanal ·  · https://www.instagram.com/p/DhLtsyVgfE0/ · FB: https://www.facebook.com/100053164456324/posts/1916221643493299
 2026-12-20 18:30 · anime · One Piece Film God Valley se estrenará el 6 de agosto de 2027 · post · https://animecorner.me/one-piece-film-god-valley-reveals-teaser-trailer-august-6-2027-premiere/ · https://www.instagram.com/p/DhMFk8QlT32/ · FB: https://www.facebook.com/100053164456324/posts/1916348530147277
 2026-12-20 21:01 · extra · anime · semanal ·  · https://www.instagram.com/p/DhMWzzDlTjq/ · FB: https://www.facebook.com/100053164456324/posts/1916454173470046
+2026-12-21 12:30 · jmusic · Fujii Kaze añade dos fechas en el Tokyo Dome y un estadio en Bangkok a su Prema World Tour · post · https://fujiikaze.com/news-article/news261221/ · https://www.instagram.com/p/DhOBLnrDtPs/ · FB: https://www.facebook.com/100053164456324/posts/1917232513392212
