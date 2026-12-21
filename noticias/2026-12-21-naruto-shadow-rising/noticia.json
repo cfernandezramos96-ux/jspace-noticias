@@ -1,0 +1,28 @@
+{
+ "titular": "Naruto: Shadow Rising, el nuevo manga de Kishimoto, llegará en 2027",
+ "link": "https://www.animenewsnetwork.com/news/2026-12-19/masashi-kishimoto-naruto-shadow-rising-manga-debuts-in-2027-in-weekly-shonen-jump/.245003",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "naruto-v.jpg",
+   "encuadre": "50% 0%",
+   "posicion": "abajo",
+   "sombra": 2,
+   "tema": "oscuro",
+   "etiqueta": "Manga · 2027",
+   "titulo": "**Kishimoto** vuelve con **Naruto**",
+   "texto": "Shadow Rising, su manga nuevo, llega en 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "equipo7.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
