@@ -1,0 +1,16 @@
+{
+ "titular": "One Piece revela los cumpleaños oficiales de ocho miembros de los Piratas Rocks",
+ "link": "https://animecorner.me/one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirates-members-ahead-of-god-valley-movie/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "tema": "anime",
+ "slides": [
+  {"tipo":"portada","imagen":"ac.png","encuadre":"7% 50%","posicion":"abajo","sombra":1,"tema":"oscuro",
+   "titulo":"**One Piece** revela los cumpleaños de los Piratas Rocks",
+   "texto":"Ocho miembros, con Xebec a la cabeza, ya tienen fecha oficial."},
+  {"tipo":"poster","imagen":"ac.png"},
+  {"tipo":"texto","titulo":"Las fechas **oficiales**","subtitulo":"Piratas Rocks",
+   "texto":"**Xebec:** 9 de junio\n**Wang Zhi:** 13 de enero\n**Ganzui:** 21 de marzo\n**Gill Bastar:** 7 de sept.\n**Barbell:** 14 de sept.\n**Kyo:** 3 de octubre\n**Don Marlon:** 16 de oct.\n**Captain John:** 29 de nov."},
+  {"tipo":"cierre"}
+ ]
+}
