@@ -55,7 +55,10 @@
     "d68c0cb7b5": "2026-12-20T12:53:00.468Z",
     "03d5e87ad4": "2026-12-20T12:53:00.468Z",
     "577200fb89": "2026-12-20T18:50:55.436Z",
-    "207adbf483": "2026-12-20T23:52:14.321Z"
+    "207adbf483": "2026-12-20T23:52:14.321Z",
+    "895ffcc4eb": "2026-12-21T06:19:01.848Z",
+    "a919157f37": "2026-12-21T06:19:01.849Z",
+    "5432aa6a76": "2026-12-21T06:19:01.849Z"
   },
   "pendientes": {
     "x2134243162059358523": {
@@ -113,10 +116,22 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtc1BNWFk1ZFhUUmJPZUM5QVZUZFN2VkxzMDh1RXdBcVFvNzdqanV5V3pWSTR6UXBDbElETi1sdnhPb1huM2xRZEtISlQ?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-20T12:53:01.271Z"
+    },
+    "895ffcc4eb": {
+      "titulo": "One Piece Reveals Official Birthdays for Xebec and 7 Other Rocks Pirates Members Ahead of God Valley Movie",
+      "link": "https://animecorner.me/one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirates-members-ahead-of-god-valley-movie/",
+      "fuente": "Anime Corner",
+      "fecha": "2026-12-21T06:19:01.849Z"
+    },
+    "a919157f37": {
+      "titulo": "藤井風「Prema World Tour」東京ドームとバンコクのスタジアムで追加公演決定 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEOVNtcFd3WjlDSVd6X0E2VWNDZXVscjAtZkhRNUlyMDJkbW15QV93Mnk5MmRmYkdKTk1CX2Qtenk3OHBWbVBxUHdNNWo?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-21T06:19:02.402Z"
     }
   },
-  "dia": "2026-12-20",
-  "avisos": 6,
+  "dia": "2026-12-21",
+  "avisos": 2,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -214,21 +229,11 @@
       "gn0373fc1e1f": "2026-12-20T12:53:03.518Z",
       "yt-WPLLv0tiFg": "2026-12-20T18:50:57.934Z",
       "gnd77a4c33cc": "2026-12-20T23:52:16.501Z",
-      "gn12eb9a2163": "2026-12-20T23:52:16.501Z"
+      "gn12eb9a2163": "2026-12-20T23:52:16.501Z",
+      "gncc80bfac55": "2026-12-21T06:19:04.778Z",
+      "gn62519652dc": "2026-12-21T06:19:04.778Z"
     },
     "pendientes": {
-      "gn15ddfec4a2": {
-        "titulo": "あのちゃんの電電電波♪ - TVO テレビ大阪",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX3JGcTc5YlhVeFRIYzBKN3Z4NVpPaXBLTzNQbjlfZVdFbXhnM3BZbG1sRjU4OUd5VHlNTmliZzVha0dvV3hycXlkY2VLU1dOZjBJLWxUZlVSejBPOXEyaDVFYw?oc=5",
-        "fuente": "TVO テレビ大阪",
-        "fecha": "2026-12-18T05:55:23.324Z"
-      },
-      "gn0c65f44d7d": {
-        "titulo": "ano、初のホール・ツアー〈DUAL DINER〉追加公演の映像化＆音源化が決定 トレイラー映像も公開 - CDJournal.com",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LLWc0Z0dxMjV5MDNoN3RPSmdGdWFoeUdkMXNralVYd25acXBsekVaTTVSNmdIUlJmcWhXejdIUU0weHM4SjRJSFFLNGs1cjNkWWM5YlYtRThwQQ?oc=5",
-        "fuente": "CDJournal.com",
-        "fecha": "2026-12-18T05:55:23.541Z"
-      },
       "gn295656243f": {
         "titulo": "岡田斗司夫×あのちゃんが初対面！「恋愛はやめろ」の極論に「何で自分は強者だと思うの？」 あのちゃんの“唯一の推し”とは？ - ｄメニューニュース",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS05ocF9WaDcxM2lBd2hxbXR4T0pRS2VJWUk2OU9WMVJZOXZQYjFmMmdxNWI2QkRXYnQ4WHozU3ppYkR6R1JXd2JuSC0zaHhrQkRoTlZ4OW9ET3gycTZTVG84MXk2bVQ1dEE3YjQ1ZUc3ZDBSbFJxLUJzTkZEUjFSWnZnb0NMckotaWk0VWh30gGTAUFVX3lxTE9SSjJSOG1nbnNWWV9wN3h5S3dyTTUzUVN5cmJDanMyaU1rMWhXOHBKUk5DWUNOYzNfZFVWdXFnY05hdHViam5QbHR2bkNIOEtVQ2tzSHZRaUhxNll5dGVEQVJUYlR1WGxhTkpZN0w0TlNCMEJzR1F2Y09QSVUtQlFZT01COHhYNHRMU2kxY2tzWnl5QQ?oc=5",
@@ -326,20 +331,32 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2Y2UFNtUVpVWFNnTmRmOF9RbGR0U3d3WDRrYmV0dU1WT1RZWGNfbGVoMTVNUjRuVUZKbEVqVDZfaF8wbDVwQW5saVNJb2steDhUQktFTXhTMXpQQVhFOTZHMnV1djhoTVZ3Mzk4eWw4c250R1JMdXhEaVI1WG1TMjhSaE5QQXFDdUHSAYYBQVVfeXFMTU5pOXlNSExqRV8tTlpkY3lBcUU3MVhwdVctcElSMFJGRDF0cmpvWkc5cTdmejVrWUhrTHZtbzNDRmxCX2diN0NVM0NVczMzRlJHY0FNOXlUMVJEa1BPR2plNEFJLXZXY0Z3YnJveW5TVEtkdEJGV1oyRUM5eVlOd1VVT3pOZVE?oc=5",
         "fuente": "ｄメニューニュース",
         "fecha": "2026-12-20T23:52:17.080Z"
+      },
+      "gncc80bfac55": {
+        "titulo": "あのちゃんの電電電波♪ - tv-tokyo.co.jp",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZklFeXViTmRZQXUzLUlJeUQ2dTQyRnhNcmxHbkt5N1RsQURNbkVBN240aExqVm94UDFlNEIzWEthWm1paDkxOFFKa0ZHQUh5Zlg0UVdPdURDNEMza29WRm4yMjdzNklnTFJZREdIaUs0M0RTTXQ1VTE4NU5mU2g1ZlZn?oc=5",
+        "fuente": "Google Noticias",
+        "fecha": "2026-12-21T06:19:04.778Z"
+      },
+      "gn62519652dc": {
+        "titulo": "「ずっと顔だけこっちを見てて…」iLiFE! 心花りりの心霊体験にあのちゃん戦慄：あのちゃんの電電電波 - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaFVEdmtCSWczeGR5MjVCT3dWTVI4SzFLTGJDOG9WSUdtTVozRUx6ejVaLUNIbklmbEVLQlBESTVFSmdJR3lLcEltcVBZakFmRVVhdFVjZTdXM3laMEd5OEY2YmVQN3lmWlB0RHZQUDl2TVQ3LWktQl8ybHZwaG9XaHZBZm1jbW9KSUHSAYYBQVVfeXFMTzhIak5WVHFOWktIZnk3YmZ6a0s5M3BvMC02LUZ1NWNuQkZqN0hBSHA2RExJX0d1RWZRR3hSRWVEWkRHemhaOG45bXJZOTFNOG1PVzJpTkQwUXl4T1BwYVhfTVM0M1hsaHRmMzNsQTFuRDRBYzRLWFg0d1AxMm1YQ1hSY3R6RUE?oc=5",
+        "fuente": "ｄメニューニュース",
+        "fecha": "2026-12-21T06:19:05.052Z"
       }
     },
-    "dia": "2026-12-20",
-    "avisos": 8
+    "dia": "2026-12-21",
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-20T23:52:13.614Z",
-    "hachi_08": "2026-12-20T23:52:10.311Z",
-    "RADWIMPS": "2026-12-20T23:52:12.261Z",
+    "hachi_08": "2026-12-21T06:18:56.108Z",
+    "RADWIMPS": "2026-12-21T06:18:58.643Z",
     "ONEOKROCK_japan": "2026-12-20T23:52:14.321Z",
     "utadahikaru": "2026-12-20T23:52:12.992Z",
     "YOASOBI_staff": "2026-12-20T23:52:11.104Z",
     "KingGnu_JP": "2026-12-20T23:52:11.588Z"
   },
-  "diaX": "2026-12-20",
-  "avisosX": 1
+  "diaX": "2026-12-21",
+  "avisosX": 0
 }
