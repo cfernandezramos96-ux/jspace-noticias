@@ -1,0 +1,14 @@
+{
+ "titular": "Nuevo visual de grupo de la obra Ninge «NARUTO» en Kioto",
+ "link": "https://natalie.mu/stage/news/703931",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "slides": [
+  {"tipo":"portada","imagen":"grupo.jpg","encuadre":"50% 30%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Teatro · 2027",
+   "titulo":"**NARUTO** tendrá su obra de ninjas en Kioto desde febrero","texto":"Ya está el visual con todos los personajes."},
+  {"tipo":"poster","imagen":"naruto.jpg"},
+  {"tipo":"poster","imagen":"sasuke.jpg"},
+  {"tipo":"cierre"}
+ ]
+}
