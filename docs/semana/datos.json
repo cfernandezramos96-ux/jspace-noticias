@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T02:01:34.357Z",
+  "actualizado": "2026-12-21T15:25:27.299Z",
   "posts": [
     {
       "externo": true,
@@ -3331,6 +3331,20 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-21-fujii-kaze-prema",
+      "titular": "Fujii Kaze añade dos fechas en el Tokyo Dome y un estadio en Bangkok a su Prema World Tour",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-21T17:30:00.000Z",
+      "programado": "2026-12-21T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-21-fujii-kaze-prema/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-20-chainsawman-assassins",
