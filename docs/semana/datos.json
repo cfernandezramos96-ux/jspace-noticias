@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:10:03.630Z",
+  "actualizado": "2026-12-21T23:32:01.549Z",
   "posts": [
     {
       "externo": true,
@@ -3369,15 +3369,20 @@
       "carpeta": "noticias/2026-12-21-one-piece-cumples-rocks",
       "titular": "One Piece revela los cumpleaños oficiales de ocho miembros de los Piratas Rocks",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-21T23:30:00.000Z",
+      "hora": "2026-12-21T23:30:35.646Z",
       "programado": "2026-12-21T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-21-one-piece-cumples-rocks/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhOqYtVCUev/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1917535076695289",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-dandadan-t3",
