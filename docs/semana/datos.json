@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T17:33:19.608Z",
+  "actualizado": "2026-12-21T18:03:11.224Z",
   "posts": [
     {
       "externo": true,
@@ -3475,6 +3475,20 @@
       "programado": "2026-12-24T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-24-chopper-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-21-naruto-shadow-rising",
+      "titular": "Naruto: Shadow Rising, el nuevo manga de Kishimoto, llegará en 2027",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-24T20:00:00.000Z",
+      "programado": "2026-12-24T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-21-naruto-shadow-rising/slide-01.jpg",
       "video": false
     },
     {
