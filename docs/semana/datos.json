@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:00:56.820Z",
+  "actualizado": "2026-12-22T23:30:48.424Z",
   "posts": [
     {
       "externo": true,
@@ -3459,15 +3459,20 @@
       "carpeta": "noticias/2026-12-22-sekiro-disculpa",
       "titular": "Sekiro: No Defeat: la producción y FromSoftware piden disculpas por cómo anunciaron la película y la serie",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-22T23:30:00.000Z",
+      "hora": "2026-12-22T23:30:25.156Z",
       "programado": "2026-12-22T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-22-sekiro-disculpa/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhRPKPooLFI/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1918821243233339",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-22-mizyu-cumple",
