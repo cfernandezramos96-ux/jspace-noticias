@@ -3,9 +3,20 @@
  "link": "https://girlsnews.tv/news/513853",
  "marca": "ano",
  "slides": [
-  { "tipo": "noticia", "imagen": "gn07.jpg", "encuadre": "44% 50%", "forma": "ancha", "tinte": false,
-    "etiqueta": ["NUEVO COMERCIAL", "NOVO COMERCIAL"], "fecha": "26.12", "cuando": ["sale", "estreia"],
-    "titulo": "BOOK OFF", "subtitulo": "ANO × KUNIAKI SHIMIZU",
-    "texto": ["Nuevo comercial «Baito no ano-chan» con Shimizu de regreso · en TV el 26.12", "Novo comercial «Baito no ano-chan» com Shimizu de volta · na TV em 26.12"] }
+  {
+   "tipo": "portada",
+   "estilo": "foto",
+   "imagen": "gn07.jpg",
+   "encuadre": "44% 40%",
+   "grande": "26.12",
+   "etiqueta": [
+    "NUEVO COMERCIAL",
+    "NOVO COMERCIAL"
+   ],
+   "titulo": [
+    "BOOK OFF",
+    "BOOK OFF"
+   ]
+  }
  ]
 }
