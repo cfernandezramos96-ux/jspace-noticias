@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T02:10:09.698Z",
+  "actualizado": "2026-12-22T13:13:50.099Z",
   "posts": [
     {
       "externo": true,
@@ -3413,6 +3413,20 @@
       "video": false
     },
     {
+      "carpeta": "noticias/2026-12-22-radwimps-4eva",
+      "titular": "RADWIMPS lanzará «4Eva song», el himno del torneo nacional de fútbol escolar",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-22T17:30:00.000Z",
+      "programado": "2026-12-22T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-22-radwimps-4eva/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-22-kageyama-cumple",
       "titular": "Feliz cumpleaños, Tobio Kageyama",
       "franja": "extra",
@@ -3424,6 +3438,20 @@
       "programado": "2026-12-22T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-22-kageyama-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-22-sekiro-disculpa",
+      "titular": "Sekiro: No Defeat: la producción y FromSoftware piden disculpas por cómo anunciaron la película y la serie",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-22T23:30:00.000Z",
+      "programado": "2026-12-22T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-22-sekiro-disculpa/slide-01.jpg",
       "video": false
     },
     {
