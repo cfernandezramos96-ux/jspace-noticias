@@ -58,24 +58,6 @@
     "x2135027512489263238": "2026-12-21T23:16:45.461Z"
   },
   "pendientes": {
-    "b54627e5d5": {
-      "titulo": "SPY x FAMILY The Movie 2 Reveals Super Teaser Visual, Winter 2027 Release Date",
-      "link": "https://animecorner.me/spy-x-family-the-movie-2-reveals-super-teaser-visual-winter-2027-release-date/",
-      "fuente": "Anime Corner",
-      "fecha": "2026-12-20T05:39:58.995Z"
-    },
-    "3824d5c988": {
-      "titulo": "Dan Da Dan Season 3 Reveals New Visual, July 2027 Release Date",
-      "link": "https://animecorner.me/dan-da-dan-season-3-reveals-new-visual-july-2027-release-date/",
-      "fuente": "Anime Corner",
-      "fecha": "2026-12-20T05:39:59.414Z"
-    },
-    "ca215dcb57": {
-      "titulo": "Chainsaw Man: Assassins Arc TV Anime Reveals Trailer, Summer 2027 Release",
-      "link": "https://animecorner.me/chainsaw-man-assassins-arc-tv-anime-reveals-trailer-summer-2027-release/",
-      "fuente": "Anime Corner",
-      "fecha": "2026-12-20T05:39:59.813Z"
-    },
     "x2134551459681460374": {
       "titulo": "年末の紅白歌合戦でも披露させていただく、朝ドラ『#ブラッサム』主題歌「咲き誇れ」を、大阪桐蔭高校吹奏楽部の皆さんがカバーしてくださいました🌸",
       "link": "https://x.com/YOASOBI_staff/status/2134551459681460374",
@@ -127,8 +109,8 @@
       "texto": "Toruの結婚式のために書き下ろしたONE OK ROCKの幻のウエディングソング「Forever Us」が、12/31から放送の『ゼクシィ』新CMソングに決定！\nまた本日よりTikTok、Instagramにてサビの一部分がBGMで設定可能に！\nぜひチェックを！\n\n🎧TikTok: \n🎧Instagram: \n\nONE OK ROCK’s previously unreleased wedding song “Forever Us,” originally written for Toru’s wedding, has been chosen as the theme song for Zexy’s new TV commercial, airing from December 31!\nStarting today, a snippet of the chorus is also available to use in your TikTok and Instagram posts!\nBe sure to check it out!\n\n#ForeverUs #ONEOKROCK"
     }
   },
-  "dia": "2026-12-21",
-  "avisos": 5,
+  "dia": "2026-12-22",
+  "avisos": 0,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -233,7 +215,13 @@
       "gn7249bed59e": "2026-12-21T23:16:48.129Z",
       "gn8b1ebe2005": "2026-12-21T23:16:48.129Z",
       "gne4840924d0": "2026-12-21T23:16:48.129Z",
-      "gnf2b231886a": "2026-12-21T23:16:48.129Z"
+      "gnf2b231886a": "2026-12-21T23:16:48.129Z",
+      "gn117d26c96b": "2026-12-22T07:03:14.621Z",
+      "gnaf0e5d48df": "2026-12-22T07:03:14.621Z",
+      "gn6b1ae46698": "2026-12-22T07:03:14.621Z",
+      "gn123c065cd0": "2026-12-22T07:03:14.621Z",
+      "gnad3e75f8d5": "2026-12-22T07:03:14.621Z",
+      "gn8d9f0e81b0": "2026-12-22T07:03:14.620Z"
     },
     "pendientes": {
       "gncd9735e8db": {
@@ -351,10 +339,16 @@
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03WjQ5TGFoQjhoZDFMUjd4SEduUG9JS0RST3Q1NElfSHRrbzc0Tl85cmFPOU5EdVJBa2hzWEYwa0ZRUDlVbFZzeXhqblcwT3phN0xXbGtaSQ?oc=5",
         "fuente": "MANTAN WEB",
         "fecha": "2026-12-21T23:16:48.380Z"
+      },
+      "gn117d26c96b": {
+        "titulo": "あのちゃん「家が３つあるけど退去手続きができない」 赤裸々な住宅事情を告白 「ＢＯＯＫＯＦＦ」の新ＣＭ - スポーツ報知",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YeDI0dTJuNmFHS3BSVzBvdW96eEh3WUFEYWZWWFRJb2JSNWxFYmJSZy1GWEx4Ulh0Mm4wQlN1Y2g2NkN2cFVaRUlHUW9zbjNiR05PWm1zNUFWMU9xUEFPZUpn?oc=5",
+        "fuente": "スポーツ報知",
+        "fecha": "2026-12-22T07:03:14.622Z"
       }
     },
-    "dia": "2026-12-21",
-    "avisos": 5
+    "dia": "2026-12-22",
+    "avisos": 0
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-21T23:16:44.916Z",
@@ -365,6 +359,6 @@
     "YOASOBI_staff": "2026-12-21T23:16:41.351Z",
     "KingGnu_JP": "2026-12-21T23:16:42.511Z"
   },
-  "diaX": "2026-12-21",
-  "avisosX": 1
+  "diaX": "2026-12-22",
+  "avisosX": 0
 }
