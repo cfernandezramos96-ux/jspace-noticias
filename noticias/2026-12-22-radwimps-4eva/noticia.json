@@ -1,0 +1,27 @@
+{
+ "titular": "RADWIMPS lanzará «4Eva song», el himno del torneo nacional de fútbol escolar",
+ "link": "https://www.thefirsttimes.jp/news/0000943605/",
+ "formato": "post",
+ "franja": "jmusic",
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "202201.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Nuevo sencillo · 25 de diciembre",
+   "titulo": "**RADWIMPS** lanzará «4Eva song», el himno del torneo de fútbol escolar",
+   "texto": "El sencillo digital llegará el 25 de diciembre."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "202200.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
