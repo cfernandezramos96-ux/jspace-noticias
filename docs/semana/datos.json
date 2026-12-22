@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T13:13:50.099Z",
+  "actualizado": "2026-12-22T14:01:35.913Z",
   "posts": [
     {
       "externo": true,
@@ -3402,15 +3402,20 @@
       "carpeta": "noticias/2026-12-22-megumi-fushiguro-cumple",
       "titular": "Feliz cumpleaños, Megumi Fushiguro",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-22T14:00:00.000Z",
+      "hora": "2026-12-22T14:00:15.913Z",
       "programado": "2026-12-22T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-22-megumi-fushiguro-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhQN6RViXJL/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1918245306624266",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-22-radwimps-4eva",
