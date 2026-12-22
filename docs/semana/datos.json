@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T17:31:06.664Z",
+  "actualizado": "2026-12-22T20:00:56.820Z",
   "posts": [
     {
       "externo": true,
@@ -3440,15 +3440,20 @@
       "carpeta": "noticias/2026-12-22-kageyama-cumple",
       "titular": "Feliz cumpleaños, Tobio Kageyama",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-22T20:00:00.000Z",
+      "hora": "2026-12-22T20:00:20.317Z",
       "programado": "2026-12-22T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-22-kageyama-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhQ3HB5jIGu/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1918683369913793",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-22-sekiro-disculpa",
