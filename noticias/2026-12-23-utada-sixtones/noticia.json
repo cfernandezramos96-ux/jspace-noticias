@@ -1,0 +1,25 @@
+{
+ "titular": "Hikaru Utada y SixTONES hablarán juntos por primera vez en un Spotify Listening Party",
+ "link": "https://www.utadahikaru.jp/news/l2tx9ia1w8/",
+ "formato": "post",
+ "franja": "jmusic",
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "intentions.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "titulo": "**Hikaru Utada** y **SixTONES** hablarán juntos por primera vez",
+   "texto": "Mañana, en un Spotify Listening Party, solo en vivo."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "poster.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

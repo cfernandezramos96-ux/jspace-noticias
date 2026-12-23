@@ -1,0 +1,15 @@
+{
+ "titular": "TenSura temporada 4: el tercer y cuarto cour llegarán seguidos desde julio de 2027 y el quinto en abril de 2028",
+ "link": "https://animecorner.me/tensura-season-4-reveals-full-release-schedule-until-2028-new-visual/",
+ "formato": "post",
+ "franja": "anime",
+ "tema": "anime",
+ "slides": [
+  { "tipo": "portada", "imagen": "cour3.jpg", "encuadre": "50% 40%", "posicion": "abajo", "sombra": 1,
+    "etiqueta": "Temporada 4 · Calendario",
+    "titulo": "**TenSura** temporada 4 llegará hasta **abril de 2028**",
+    "texto": "El cour 3 y el 4 saldrán seguidos desde julio de 2027." },
+  { "tipo": "poster", "imagen": "clayman.jpg" },
+  { "tipo": "cierre" }
+ ]
+}
