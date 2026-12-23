@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T02:00:45.443Z",
+  "actualizado": "2026-12-23T13:15:14.765Z",
   "posts": [
     {
       "externo": true,
@@ -3494,6 +3494,20 @@
       "historia": false
     },
     {
+      "carpeta": "noticias/2026-12-23-utada-sixtones",
+      "titular": "Hikaru Utada y SixTONES hablarán juntos por primera vez en un Spotify Listening Party",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-23T17:30:00.000Z",
+      "programado": "2026-12-23T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-23-utada-sixtones/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-20-spyxfamily-movie2",
       "titular": "SPY×FAMILY The Movie 2 llegará en el invierno de 2027",
       "franja": "extra",
@@ -3505,6 +3519,20 @@
       "programado": "2026-12-23T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-20-spyxfamily-movie2/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-23-tensura-t4",
+      "titular": "TenSura temporada 4: el tercer y cuarto cour llegarán seguidos desde julio de 2027 y el quinto en abril de 2028",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-23T23:30:00.000Z",
+      "programado": "2026-12-23T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-23-tensura-t4/slide-01.jpg",
       "video": false
     },
     {
