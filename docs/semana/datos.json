@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T23:30:48.424Z",
+  "actualizado": "2026-12-23T02:00:45.443Z",
   "posts": [
     {
       "externo": true,
@@ -3478,15 +3478,20 @@
       "carpeta": "noticias/2026-12-22-mizyu-cumple",
       "titular": "Feliz cumpleaños, MIZYU",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-23T02:00:00.000Z",
+      "hora": "2026-12-23T02:00:16.862Z",
       "programado": "2026-12-23T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-22-mizyu-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhRgT0hoDlY/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1918936146555182",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-spyxfamily-movie2",
