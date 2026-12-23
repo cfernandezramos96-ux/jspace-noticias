@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:22:50.026Z",
+  "actualizado": "2026-12-23T19:25:56.922Z",
   "posts": [
     {
       "externo": true,
@@ -3608,6 +3608,20 @@
       "programado": "2026-12-25T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-25-levi-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-23-yoasobi-squeeze",
+      "titular": "YOASOBI lanza un squeeze en forma de estrella para su gira Super Planet",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-25T20:00:00.000Z",
+      "programado": "2026-12-25T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-23-yoasobi-squeeze/slide-01.jpg",
       "video": false
     },
     {
