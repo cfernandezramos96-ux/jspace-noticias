@@ -1,0 +1,14 @@
+{
+ "titular": "YOASOBI lanza un squeeze en forma de estrella para su gira Super Planet",
+ "link": "https://x.com/YOASOBI_staff/status/2135661702079467807",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo":"portada","imagen":"poster.jpg","encuadre":"50% 55%","posicion":"abajo","sombra":1,"tema":"oscuro","etiqueta":"Merch · Super Planet",
+   "titulo":"**YOASOBI** lanza un squeeze en forma de estrella",
+   "texto":"Venta en Japón desde el 24.12 a las 8:00 p. m. (hora de Japón)."},
+  {"tipo":"poster","imagen":"poster.jpg"},
+  {"tipo":"cierre"}
+ ]
+}
