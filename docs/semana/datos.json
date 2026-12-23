@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:30:10.744Z",
+  "actualizado": "2026-12-23T17:32:22.144Z",
   "posts": [
     {
       "externo": true,
@@ -3497,15 +3497,20 @@
       "carpeta": "noticias/2026-12-23-utada-sixtones",
       "titular": "Hikaru Utada y SixTONES hablarán juntos por primera vez en un Spotify Listening Party",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-23T17:30:00.000Z",
+      "hora": "2026-12-23T17:31:51.123Z",
       "programado": "2026-12-23T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-23-utada-sixtones/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhTK6XDDZOI/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1919765429805587",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-20-spyxfamily-movie2",
