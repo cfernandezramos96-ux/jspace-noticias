@@ -1,0 +1,110 @@
+{
+ "titular": "¿Cuál es tu canción favorita de ano?",
+ "marca": "ano",
+ "encuesta": [
+  "Iinazukkyun",
+  "Smile Agenai",
+  "Zettai Koakuma Koode",
+  "Shinsekai Yori"
+ ],
+ "slides": [
+  {
+   "tipo": "canciones",
+   "titulo": [
+    "¿CUÁL ES TU FAVORITA?",
+    "QUAL É A SUA FAVORITA?"
+   ],
+   "canciones": [
+    {
+     "imagen": "iinazukkyun.jpg",
+     "nombre": "Iinazukkyun"
+    },
+    {
+     "imagen": "smile.jpg",
+     "nombre": "Smile Agenai"
+    },
+    {
+     "imagen": "koakuma.jpg",
+     "nombre": "Zettai Koakuma Koode"
+    },
+    {
+     "imagen": "shinsekai.jpg",
+     "nombre": "Shinsekai Yori"
+    }
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "iinazukkyun.jpg",
+   "etiqueta": [
+    "OPCIÓN A",
+    "OPÇÃO A"
+   ],
+   "titulo": "Iinazukkyun",
+   "texto": [
+    "Opening de Ranma ½ · activa el sonido 🔊",
+    "Abertura de Ranma ½ · ative o som 🔊"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "smile.jpg",
+   "etiqueta": [
+    "OPCIÓN B",
+    "OPÇÃO B"
+   ],
+   "titulo": "Smile Agenai",
+   "texto": [
+    "Single de 2023 · activa el sonido 🔊",
+    "Single de 2023 · ative o som 🔊"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "koakuma.jpg",
+   "etiqueta": [
+    "OPCIÓN C",
+    "OPÇÃO C"
+   ],
+   "titulo": "Zettai Koakuma Koode",
+   "texto": [
+    "Single de 2021 · activa el sonido 🔊",
+    "Single de 2021 · ative o som 🔊"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "shinsekai.jpg",
+   "etiqueta": [
+    "OPCIÓN D",
+    "OPÇÃO D"
+   ],
+   "titulo": "Shinsekai Yori",
+   "texto": [
+    "Con Lilas Ikuta · activa el sonido 🔊",
+    "Com Lilas Ikuta · ative o som 🔊"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": [
+    "ELIGE TU / FAVORITA",
+    "ESCOLHA SUA / FAVORITA"
+   ],
+   "lista": [
+    [
+     "Vota en la encuesta del post",
+     "Vote na enquete do post"
+    ],
+    [
+     "Cuéntanos por qué en los comentarios",
+     "Conte por quê nos comentários"
+    ],
+    [
+     "Comparte con otro fan de ano",
+     "Compartilhe com outro fã da ano"
+    ]
+   ]
+  }
+ ]
+}
