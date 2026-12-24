@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:14:51.191Z",
+  "actualizado": "2026-12-24T14:01:17.614Z",
   "posts": [
     {
       "externo": true,
@@ -3568,15 +3568,20 @@
       "carpeta": "noticias/2026-12-24-chopper-cumple",
       "titular": "Feliz cumpleaños, Tony Tony Chopper",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-24T14:00:00.000Z",
+      "hora": "2026-12-24T14:00:14.894Z",
       "programado": "2026-12-24T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-24-chopper-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhVXgA7ACNe/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1920677313047732",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-24-medalist-kitani",
