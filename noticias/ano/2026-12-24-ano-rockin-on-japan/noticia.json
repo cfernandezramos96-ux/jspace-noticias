@@ -3,9 +3,18 @@
  "link": "https://rockinon.com/news/detail/216319",
  "marca": "ano",
  "slides": [
-  { "tipo": "noticia", "imagen": "portada-revista.jpg", "encuadre": "50% 0%", "forma": "vertical", "tinte": false,
-    "etiqueta": ["PORTADA", "CAPA"], "fecha": "28.12", "cuando": ["sale", "lança"],
-    "titulo": "ROCKIN'ON JAPAN", "subtitulo": "SU PRIMERA PORTADA · NÚMERO DE FEBRERO",
-    "texto": ["Primera portada y entrevista de 20 mil caracteres sobre su vida", "Primeira capa e entrevista de 20 mil caracteres sobre sua vida"] }
+  {
+   "tipo": "imagen",
+   "imagen": "portada-revista.jpg",
+   "etiqueta": [
+    "PORTADA",
+    "CAPA"
+   ],
+   "titulo": "ROCKIN'ON JAPAN",
+   "texto": [
+    "Su primera portada · sale el 28.12 con entrevista de 20 mil caracteres",
+    "Sua primeira capa · lança em 28.12 com entrevista de 20 mil caracteres"
+   ]
+  }
  ]
 }
