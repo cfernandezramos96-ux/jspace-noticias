@@ -1,11 +1,5 @@
 {
   "vistos": {
-    "3486298213": "2026-12-17T06:38:26.076Z",
-    "760b6bd244": "2026-12-17T06:38:26.075Z",
-    "dbbd64e6b4": "2026-12-17T06:38:26.076Z",
-    "4f40c9c70c": "2026-12-17T06:38:26.076Z",
-    "22d424f30c": "2026-12-17T06:38:26.076Z",
-    "73ef212b9f": "2026-12-17T06:38:26.076Z",
     "x2133610194441838844": "2026-12-17T19:20:18.179Z",
     "8f0350cb17": "2026-12-17T19:20:18.179Z",
     "5d62d55329": "2026-12-18T05:55:20.819Z",
@@ -70,8 +64,8 @@
       "texto": "───────────\n「YOASOBIスクイーズ」\n国内先行販売決定！\n───────────\n\n#YOASOBI超惑星 海外公演で販売予定の新商品スクイーズ🪐 メンバーがデザインから触感までこだわり抜いたアイテムです！\n\n\n🎄12/24(木)20:00〜販売開始 📦2027年2月上旬より順次発送\n\n▶︎ご購入はこちら \n\n#YOASOBI超惑星 #YOASOBI_SUPERPLANET"
     }
   },
-  "dia": "2026-12-23",
-  "avisos": 2,
+  "dia": "2026-12-24",
+  "avisos": 0,
   "ano": {
     "vistos": {
       "tf7584": "2026-12-11T08:24:29.658Z",
@@ -200,21 +194,11 @@
       "gnfa3e697d52": "2026-12-23T19:19:51.074Z",
       "gn75f14c3a55": "2026-12-23T19:19:51.074Z",
       "gnf5f39adfde": "2026-12-23T19:19:51.073Z",
-      "gn5db93a5cd8": "2026-12-24T00:49:21.826Z"
+      "gn5db93a5cd8": "2026-12-24T00:49:21.826Z",
+      "ytbMueNqqt8AI": "2026-12-24T09:22:47.633Z",
+      "gnbbe62f8e06": "2026-12-24T09:22:47.634Z"
     },
     "pendientes": {
-      "gncc80bfac55": {
-        "titulo": "あのちゃんの電電電波♪ - tv-tokyo.co.jp",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZklFeXViTmRZQXUzLUlJeUQ2dTQyRnhNcmxHbkt5N1RsQURNbkVBN240aExqVm94UDFlNEIzWEthWm1paDkxOFFKa0ZHQUh5Zlg0UVdPdURDNEMza29WRm4yMjdzNklnTFJZREdIaUs0M0RTTXQ1VTE4NU5mU2g1ZlZn?oc=5",
-        "fuente": "Google Noticias",
-        "fecha": "2026-12-21T06:19:04.778Z"
-      },
-      "gn62519652dc": {
-        "titulo": "「ずっと顔だけこっちを見てて…」iLiFE! 心花りりの心霊体験にあのちゃん戦慄：あのちゃんの電電電波 - ｄメニューニュース",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaFVEdmtCSWczeGR5MjVCT3dWTVI4SzFLTGJDOG9WSUdtTVozRUx6ejVaLUNIbklmbEVLQlBESTVFSmdJR3lLcEltcVBZakFmRVVhdFVjZTdXM3laMEd5OEY2YmVQN3lmWlB0RHZQUDl2TVQ3LWktQl8ybHZwaG9XaHZBZm1jbW9KSUHSAYYBQVVfeXFMTzhIak5WVHFOWktIZnk3YmZ6a0s5M3BvMC02LUZ1NWNuQkZqN0hBSHA2RExJX0d1RWZRR3hSRWVEWkRHemhaOG45bXJZOTFNOG1PVzJpTkQwUXl4T1BwYVhfTVM0M1hsaHRmMzNsQTFuRDRBYzRLWFg0d1AxMm1YQ1hSY3R6RUE?oc=5",
-        "fuente": "ｄメニューニュース",
-        "fecha": "2026-12-21T06:19:05.052Z"
-      },
       "gn0092954d24": {
         "titulo": "「どんだけ服あるの〜」あのちゃん〝激レア〟自宅公開！ジャージ＆黒めがね姿に「ちょっとしたショップやね」「断捨離と見せかけて服紹介」（西スポWEB OTTO!） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GekREdV93RGNsX2ZhMlFfSkVGLTN2VTNxeHpFclExbFBVSlFPa1BDaUR5aDdtRGw1R3d0RllQYUhGV19iOU9OM2pnWXk4bUtLcGZPR3dneFFNVUoxZGVLd1ZxRXo4RDRUWEIxU1oyVm5VeFJfanJLZWczTWRtZVE?oc=5",
@@ -292,20 +276,33 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xamFxLWJ3LU4tem5ySG83TDFWWWYwYjJJMUdPc1VzbUxzRDlTMUZTOE9qRVp0MFp0U1M4TkFVSFh6dks2U1lKRmZYUDRuMGlKTkRKWFdjZVdlMzN2elV6THNoSmx3Y2g4QXBTbkp2Zmt0ZHBqUktOMk15WHM?oc=5",
         "fuente": "ライブドアニュース",
         "fecha": "2026-12-24T00:49:21.826Z"
+      },
+      "ytbMueNqqt8AI": {
+        "titulo": "🎬 クリスマスケーキ作った2026【ケーキ業界】",
+        "link": "https://www.youtube.com/watch?v=bMueNqqt8AI",
+        "fuente": "あのちゅーる (vlogs)",
+        "desc": "あのだ",
+        "fecha": "2026-12-24T09:22:47.634Z"
+      },
+      "gnbbe62f8e06": {
+        "titulo": "ano、『ROCKIN’ON JAPAN』初表紙！28ページの特集で半生を語る2万字インタビュー - WWSチャンネル",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10R1NRYl85eTJtZG4xQ0tmQnZNTFRxMGZqVC1jTXZLUFk4NmROeWVNZlp5YjhfcXF5X2hwU0hRUXlNS0JCRnlvNVJOaE5ZRml3eDk4SlNQT3NYaEpMa0Rfa2ZLMA?oc=5",
+        "fuente": "WWSチャンネル",
+        "fecha": "2026-12-24T09:22:48.323Z"
       }
     },
-    "dia": "2026-12-23",
-    "avisos": 8
+    "dia": "2026-12-24",
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-23T19:19:47.295Z",
     "hachi_08": "2026-12-23T19:19:43.637Z",
     "RADWIMPS": "2026-12-24T00:49:17.597Z",
     "ONEOKROCK_japan": "2026-12-24T00:49:19.422Z",
-    "utadahikaru": "2026-12-24T00:49:18.023Z",
-    "YOASOBI_staff": "2026-12-24T00:49:16.779Z",
+    "utadahikaru": "2026-12-24T09:22:43.949Z",
+    "YOASOBI_staff": "2026-12-24T09:22:42.432Z",
     "KingGnu_JP": "2026-12-24T00:49:17.222Z"
   },
-  "diaX": "2026-12-23",
-  "avisosX": 1
+  "diaX": "2026-12-24",
+  "avisosX": 0
 }
