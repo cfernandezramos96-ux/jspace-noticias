@@ -1,0 +1,59 @@
+{
+ "titular": "Ya salió «first death», la versión de ano del tema de Chainsaw Man",
+ "link": "https://ano-official.com/news/detail/100342",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "portada",
+   "estilo": "foto",
+   "imagen": "fanclub-guitarra.jpg",
+   "encuadre": "50% 18%",
+   "grande": "YA SALIÓ",
+   "etiqueta": [
+    "NUEVO SINGLE",
+    "NOVO SINGLE"
+   ],
+   "titulo": [
+    "FIRST DEATH",
+    "FIRST DEATH"
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "imagen": "portada-single.jpg",
+   "etiqueta": [
+    "YA EN STREAMING",
+    "JÁ NO STREAMING"
+   ],
+   "titulo": "FIRST DEATH",
+   "texto": [
+    "Cover de TK from Ling tosite Sigure, del tributo «Tribute to Khaos».",
+    "Cover do TK from Ling tosite Sigure, do tributo «Tribute to Khaos»."
+   ]
+  },
+  {
+   "tipo": "dato",
+   "fecha": "CSM",
+   "imagen": "descargas-retrato-rosa.jpg",
+   "tinte": true,
+   "forma": "vertical",
+   "encuadre": "50% 30%",
+   "etiqueta": [
+    "SU COMENTARIO",
+    "O COMENTÁRIO DELA"
+   ],
+   "titulo": "CHAINSAW MAN",
+   "texto": [
+    "Para ano, el anime fue **un punto de inflexión**: cantó uno de sus endings y conoció esta canción.",
+    "Para a ano, o anime foi **um ponto de virada**: cantou um dos endings e conheceu esta música."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": [
+    "¿YA LA / ESCUCHASTE?",
+    "JÁ OUVIU / A VERSÃO?"
+   ]
+  }
+ ]
+}
