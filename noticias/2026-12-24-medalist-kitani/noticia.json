@@ -1,0 +1,30 @@
+{
+ "titular": "Tatsuya Kitani pone el tema «Yakan Hiko» de la película de Medalist, que se estrenará el 19 de febrero",
+ "link": "https://animecorner.me/medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-kitani/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "trailer-frame.png",
+   "encuadre": "58% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "etiqueta": "Película · 19 de febrero",
+   "titulo": "**Tatsuya Kitani** pondrá el tema de la película de **Medalist**",
+   "texto": "Se titula «Yakan Hiko» y suena en el tráiler principal."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "visual.jpeg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
