@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:32:26.283Z",
+  "actualizado": "2026-12-24T20:01:24.392Z",
   "posts": [
     {
       "externo": true,
@@ -3607,15 +3607,20 @@
       "carpeta": "noticias/2026-12-21-naruto-shadow-rising",
       "titular": "Naruto: Shadow Rising, el nuevo manga de Kishimoto, llegará en 2027",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-24T20:00:00.000Z",
+      "hora": "2026-12-24T20:00:48.096Z",
       "programado": "2026-12-24T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-21-naruto-shadow-rising/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhWAwXijUL0/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1921012703014193",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-24-false-angels",
