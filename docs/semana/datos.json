@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:38:02.416Z",
+  "actualizado": "2026-12-24T02:01:31.290Z",
   "posts": [
     {
       "externo": true,
@@ -3549,15 +3549,20 @@
       "carpeta": "noticias/2026-12-21-naruto-ninge-kioto",
       "titular": "Nuevo visual de grupo de la obra Ninge «NARUTO» en Kioto",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-24T02:00:00.000Z",
+      "hora": "2026-12-24T02:01:00.778Z",
       "programado": "2026-12-24T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-21-naruto-ninge-kioto/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhUFLiyjTTK/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1920112666437530",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-24-chopper-cumple",
