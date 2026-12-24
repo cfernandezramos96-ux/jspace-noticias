@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:30:06.596Z",
+  "actualizado": "2026-12-24T17:32:26.283Z",
   "posts": [
     {
       "externo": true,
@@ -3587,16 +3587,21 @@
       "carpeta": "noticias/2026-12-24-medalist-kitani",
       "titular": "Tatsuya Kitani pone el tema «Yakan Hiko» de la película de Medalist, que se estrenará el 19 de febrero",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-24T17:30:00.000Z",
+      "hora": "2026-12-24T17:31:35.887Z",
       "programado": "2026-12-24T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-24-medalist-kitani/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhVvrTHGGNN/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1920888259693304",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-21-naruto-shadow-rising",
