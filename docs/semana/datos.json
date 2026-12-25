@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T13:15:07.539Z",
+  "actualizado": "2026-12-25T14:00:48.005Z",
   "posts": [
     {
       "externo": true,
@@ -3659,15 +3659,20 @@
       "carpeta": "noticias/2026-12-25-levi-cumple",
       "titular": "Feliz cumpleaños, Levi Ackerman",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-25T14:00:00.000Z",
+      "hora": "2026-12-25T14:00:21.781Z",
       "programado": "2026-12-25T14:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-25-levi-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhX8TA0pblZ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1921908749591255",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-25-nakamori-tour",
