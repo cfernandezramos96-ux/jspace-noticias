@@ -1,8 +1,5 @@
 {
   "vistos": {
-    "x2133905819691585662": "2026-12-18T19:16:40.593Z",
-    "x2133849769902514186": "2026-12-18T19:16:40.593Z",
-    "x2133834662506340654": "2026-12-18T19:16:40.593Z",
     "x2134243162059358523": "2026-12-19T12:47:26.436Z",
     "60f0c0fa8d": "2026-12-19T12:47:26.437Z",
     "4f4d59138b": "2026-12-19T12:47:26.437Z",
@@ -46,13 +43,6 @@
     "x2136115036544197048": "2026-12-24T17:28:13.537Z"
   },
   "pendientes": {
-    "x2135661702079467807": {
-      "titulo": "───────────",
-      "link": "https://x.com/YOASOBI_staff/status/2135661702079467807",
-      "fuente": "X @YOASOBI_staff",
-      "fecha": "2026-12-23T19:19:47.663Z",
-      "texto": "───────────\n「YOASOBIスクイーズ」\n国内先行販売決定！\n───────────\n\n#YOASOBI超惑星 海外公演で販売予定の新商品スクイーズ🪐 メンバーがデザインから触感までこだわり抜いたアイテムです！\n\n\n🎄12/24(木)20:00〜販売開始 📦2027年2月上旬より順次発送\n\n▶︎ご購入はこちら \n\n#YOASOBI超惑星 #YOASOBI_SUPERPLANET"
-    },
     "x2136115036544197048": {
       "titulo": "2026.12.25",
       "link": "https://x.com/RADWIMPS/status/2136115036544197048",
@@ -180,15 +170,15 @@
       "gn018fe7b7ad": "2026-12-25T16:00:19.797Z",
       "gne81ecde63f": "2026-12-25T16:00:19.797Z",
       "gn0dfab97df2": "2026-12-25T16:00:19.797Z",
-      "gna428028daa": "2026-12-25T16:00:19.797Z"
+      "gna428028daa": "2026-12-25T16:00:19.797Z",
+      "tf7584": "2026-12-25T21:36:48.916Z",
+      "tf7583": "2026-12-25T21:36:48.917Z",
+      "tf7574": "2026-12-25T21:36:48.917Z",
+      "tf7577": "2026-12-25T21:36:48.917Z",
+      "tf7570": "2026-12-25T21:36:48.917Z",
+      "gn0895840ae9": "2026-12-25T21:36:48.917Z"
     },
     "pendientes": {
-      "tf7609": {
-        "titulo": "「first death」本日リリース",
-        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7609",
-        "fuente": "Toy's Factory (oficial)",
-        "fecha": "2026-12-22T16:11:05.192Z"
-      },
       "gn52cf79d7f4": {
         "titulo": "あのちゃん、年末番組ラッシュも“眉なし風”脱色イメチェンに一部が困惑…「興味持つなきめぇ」相次ぐ指摘にブチギレ投稿→削除 - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qa3kyOHBwbHdrcmEzd1p4dl9LS2ItUVFKMGVETm5RMjVIZ0NaWVdCYTQzMHJEckJXUm0zT1lQUnpDMml2MGFoaEwxajdjYnVvSGw2RDV5dW43U05wUUNCam9zeW9VelJDZFU0TTZDZGlOV3dsX2xlNnE1Wi1VWDA?oc=5",
@@ -292,18 +282,48 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81VWtzRjlydTFCWXdWS2lUSUlnaDFBMHhBY3AwandkMVY4cFZLTVVLRjRlQmE0clVPWWprQlQ2QXJIN0VQVjczVHd6V25GU2E5aktfeFlMTExBWVY0N0l3?oc=5",
         "fuente": "エンタメOVO",
         "fecha": "2026-12-25T16:00:22.011Z"
+      },
+      "tf7584": {
+        "titulo": "12/23(水)Digital Release、TK from 凛として時雨15周年記念トリビュートアルバム「Tribute to Khaos」より「first death」の配信リリース決定！DAIDAI (Paledusk)による編曲およびエレキギターでの参加も解禁！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7584",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-25T21:36:48.917Z"
+      },
+      "tf7583": {
+        "titulo": "TK from 凛として時雨、15周年記念トリビュートアルバム「Tribute to Khaos」にanoが参加！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7583",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-25T21:36:49.358Z"
+      },
+      "tf7574": {
+        "titulo": "「ラブにダイブ」のMusic VideoをオフィシャルYouTubeチャンネルにて公開!!",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7574",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-25T21:36:49.749Z"
+      },
+      "tf7577": {
+        "titulo": "2026年12月16日に配信リリースされるPaleduskの新曲「BYE LIE feat. ano」に客演参加",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7577",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-25T21:36:49.967Z"
+      },
+      "tf7570": {
+        "titulo": "Spotifyが展開する“あなたのブルーに寄り添うプログラム”『BLUE? Itds Okay』で先行配信した2曲\n『ハッピーラッキーチャッピー / ミッドナイト全部大丈夫 - Spotify BLUE? Itds Okay Ver.』の\nアコースティックセッション映像をanoのオフィシャルYouTubeチャンネルにて公開！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7570",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-25T21:36:50.184Z"
       }
     },
     "dia": "2026-12-25",
-    "avisos": 7
+    "avisos": 12
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-24T23:15:21.623Z",
+    "BABYMETAL_JAPAN": "2026-12-25T21:36:45.580Z",
     "hachi_08": "2026-12-23T19:19:43.637Z",
     "RADWIMPS": "2026-12-24T23:15:19.511Z",
     "ONEOKROCK_japan": "2026-12-24T17:28:13.537Z",
     "utadahikaru": "2026-12-24T17:28:11.809Z",
-    "YOASOBI_staff": "2026-12-24T23:15:17.893Z",
+    "YOASOBI_staff": "2026-12-25T21:36:41.879Z",
     "KingGnu_JP": "2026-12-25T16:00:14.875Z"
   },
   "diaX": "2026-12-25",
