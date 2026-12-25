@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T02:01:11.968Z",
+  "actualizado": "2026-12-25T13:15:07.539Z",
   "posts": [
     {
       "externo": true,
@@ -3670,6 +3670,20 @@
       "video": false
     },
     {
+      "carpeta": "noticias/2026-12-25-nakamori-tour",
+      "titular": "Akina Nakamori anuncia su gira más grande desde su regreso: 15 shows en 2027",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-25T17:30:00.000Z",
+      "programado": "2026-12-25T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-25-nakamori-tour/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-23-yoasobi-squeeze",
       "titular": "YOASOBI lanza un squeeze en forma de estrella para su gira Super Planet",
       "franja": "extra",
@@ -3681,6 +3695,21 @@
       "programado": "2026-12-25T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-23-yoasobi-squeeze/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-25-bless",
+      "titular": "BLESS, de A-1 Pictures, se estrenará el 8 de enero con doblaje simultáneo al inglés",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-25T23:30:00.000Z",
+      "programado": "2026-12-25T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-25-bless/slide-01.jpg",
       "video": false
     },
     {
