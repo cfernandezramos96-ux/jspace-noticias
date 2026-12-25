@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:31:10.027Z",
+  "actualizado": "2026-12-25T20:01:17.224Z",
   "posts": [
     {
       "externo": true,
@@ -3697,15 +3697,20 @@
       "carpeta": "noticias/2026-12-23-yoasobi-squeeze",
       "titular": "YOASOBI lanza un squeeze en forma de estrella para su gira Super Planet",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-25T20:00:00.000Z",
+      "hora": "2026-12-25T20:00:50.699Z",
       "programado": "2026-12-25T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-23-yoasobi-squeeze/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhYljWonkVJ/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1922237599558370",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-25-bless",
