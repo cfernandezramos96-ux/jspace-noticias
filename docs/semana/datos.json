@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:05:09.120Z",
+  "actualizado": "2026-12-25T16:29:55.280Z",
   "posts": [
     {
       "externo": true,
@@ -3675,17 +3675,17 @@
       "historia": false
     },
     {
-      "carpeta": "noticias/2026-12-25-nakamori-tour",
-      "titular": "Akina Nakamori anuncia su gira más grande desde su regreso: 15 shows en 2027",
-      "franja": "jmusic",
-      "estado": "aprobado",
+      "carpeta": "noticias/2026-12-25-aimi-cumple",
+      "titular": "Feliz cumpleaños, AIMI",
+      "franja": "extra",
+      "estado": "pendiente",
       "temas": [
         "jmusic"
       ],
       "hora": "2026-12-25T17:30:00.000Z",
       "programado": "2026-12-25T17:30:00.000Z",
       "colaboradores": [],
-      "portada": "noticias/2026-12-25-nakamori-tour/slide-01.jpg",
+      "portada": "noticias/2026-12-25-aimi-cumple/slide-01.jpg",
       "video": false
     },
     {
@@ -3718,17 +3718,17 @@
       "video": false
     },
     {
-      "carpeta": "noticias/2026-12-25-aimi-cumple",
-      "titular": "Feliz cumpleaños, AIMI",
-      "franja": "extra",
-      "estado": "pendiente",
+      "carpeta": "noticias/2026-12-25-nakamori-tour",
+      "titular": "Akina Nakamori anuncia su gira más grande desde su regreso: 15 shows en 2027",
+      "franja": "jmusic",
+      "estado": "aprobado",
       "temas": [
         "jmusic"
       ],
       "hora": "2026-12-26T02:00:00.000Z",
       "programado": "2026-12-26T02:00:00.000Z",
       "colaboradores": [],
-      "portada": "noticias/2026-12-25-aimi-cumple/slide-01.jpg",
+      "portada": "noticias/2026-12-25-nakamori-tour/slide-01.jpg",
       "video": false
     },
     {
