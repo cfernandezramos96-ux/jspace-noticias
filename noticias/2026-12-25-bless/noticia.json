@@ -1,0 +1,39 @@
+{
+ "titular": "BLESS, de A-1 Pictures, se estrenará el 8 de enero con doblaje simultáneo al inglés",
+ "link": "https://animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "tema": "anime",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "i3.png",
+   "encuadre": "50% 30%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 0.9,
+   "titulo": "**BLESS** llegará el 8 de enero a Crunchyroll",
+   "texto": "A-1 Pictures produce el anime; tuki pondrá el opening y HIKKA, el ending."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "kv.png"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "El **equipo**",
+   "subtitulo": "Adaptación del manga de Yukino Sonoyama",
+   "texto": "**Dirige:** Shotaro Kitamura\n**Estudio:** A-1 Pictures\n**Opening:** «Bunshakalaka», de tuki\n**Ending:** «New Page», de HIKKA",
+   "imagen": "i1.png",
+   "proporcion": 1.78,
+   "encuadre": "50% 30%"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

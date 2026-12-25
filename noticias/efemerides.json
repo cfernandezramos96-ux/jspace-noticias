@@ -292,8 +292,9 @@
    "tipo": "mangaka",
    "que": "cumpleaños de Eiichiro Oda",
    "detalle": "cumple 52 años · creador de One Piece",
-   "estado": "aprobada",
-   "carpeta": null
+   "estado": "falta imagen",
+   "carpeta": null,
+   "nota": "No encontré foto oficial en alta de Oda (casi nunca muestra la cara); hace falta una foto o su autorretrato."
   },
   {
    "fecha": "2027-01-01",
@@ -301,8 +302,9 @@
    "tipo": "personaje",
    "que": "cumpleaños de Kaguya Shinomiya",
    "detalle": "Kaguya-sama: Love is War",
-   "estado": "aprobada",
-   "carpeta": null
+   "estado": "falta imagen",
+   "carpeta": null,
+   "nota": "Solo encontré el visual de Año Nuevo de 2023 (con texto y con Shirogane al lado), no sirve para una imagen solo de ella."
   },
   {
    "fecha": "2027-01-02",

@@ -1,0 +1,16 @@
+{
+ "titular": "Akina Nakamori anuncia su gira más grande desde su regreso: 15 shows en 2027",
+ "link": "https://www.thefirsttimes.jp/news/0000945758/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo": "portada", "imagen": "retrato.jpg", "encuadre": "50% 30%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Gira · 2027",
+   "titulo": "**Akina Nakamori** anuncia su gira más grande desde su regreso",
+   "texto": "Quince shows en diez ciudades, desde el 1 de mayo."},
+  {"tipo": "poster", "imagen": "gira.jpg"},
+  {"tipo": "dato", "antes": "La gira de 2027 tendrá", "dato": "15 shows", "texto": "en 10 ciudades, de Hokkaido a Okinawa. Arrancará el 1 y 2 de mayo en el Tokyo Garden Theater."},
+  {"tipo": "cierre"}
+ ]
+}
