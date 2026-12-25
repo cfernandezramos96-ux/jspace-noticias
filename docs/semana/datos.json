@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:30:59.626Z",
+  "actualizado": "2026-12-25T17:31:10.027Z",
   "posts": [
     {
       "externo": true,
@@ -3678,15 +3678,20 @@
       "carpeta": "noticias/2026-12-25-aimi-cumple",
       "titular": "Feliz cumpleaños, AIMI",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-25T17:30:00.000Z",
+      "hora": "2026-12-25T17:30:40.814Z",
       "programado": "2026-12-25T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-25-aimi-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhYUXdgJVDC/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1922117812903682",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-23-yoasobi-squeeze",
