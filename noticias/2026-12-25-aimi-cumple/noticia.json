@@ -1,18 +1,24 @@
 {
-  "formato": "imagen",
+  "formato": "carrusel",
   "franja": "extra",
   "efemeride": true,
   "reel_prueba": false,
   "titular": "Feliz cumpleaños, AIMI",
-  "temas": ["jmusic"],
+  "temas": [
+    "jmusic"
+  ],
   "slides": [
     {
       "tipo": "efemeride",
-      "imagen": "aimi.jpg",
+      "imagen": "aimi-selfie.jpg",
       "arriba": 0,
       "etiqueta": "Cumpleaños",
       "titulo": "Feliz cumpleaños, **AIMI**",
       "subtitulo": "Voz de Kasumi en BanG Dream! · 35 años"
+    },
+    {
+      "tipo": "poster",
+      "imagen": "aimi-poster.jpg"
     }
   ]
 }
