@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:01:49.877Z",
+  "actualizado": "2026-12-25T16:05:09.120Z",
   "posts": [
     {
       "externo": true,
@@ -3715,6 +3715,20 @@
       "programado": "2026-12-25T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-25-bless/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-25-aimi-cumple",
+      "titular": "Feliz cumpleaños, AIMI",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-26T02:00:00.000Z",
+      "programado": "2026-12-26T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-25-aimi-cumple/slide-01.jpg",
       "video": false
     },
     {
