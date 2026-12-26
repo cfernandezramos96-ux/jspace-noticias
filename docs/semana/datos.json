@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T03:10:04.047Z",
+  "actualizado": "2026-12-26T03:12:04.809Z",
   "posts": [
     {
       "externo": true,
@@ -3623,20 +3623,6 @@
       "historia": false
     },
     {
-      "carpeta": "noticias/2026-12-24-false-angels",
-      "titular": "Fall in Love, You False Angels, de MAPPA, llegará en abril de 2027 por Netflix",
-      "franja": "anime",
-      "estado": "aprobado",
-      "temas": [
-        "anime"
-      ],
-      "hora": "2026-12-24T23:30:00.000Z",
-      "programado": "2026-12-24T23:30:00.000Z",
-      "colaboradores": [],
-      "portada": "noticias/2026-12-24-false-angels/slide-01.jpg",
-      "video": false
-    },
-    {
       "carpeta": "noticias/2026-12-22-one-ok-rock-forever-us",
       "titular": "ONE OK ROCK: «Forever Us», la canción de la boda de Toru, será el tema del nuevo comercial de Zexy",
       "franja": "extra",
@@ -3742,6 +3728,25 @@
       "video": false,
       "ig": "https://www.instagram.com/p/DhZOuqMmzPe/",
       "fb": "https://www.facebook.com/100053164456324/posts/1922477842867679",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-24-false-angels",
+      "titular": "Fall in Love, You False Angels, de MAPPA, llegará en abril de 2027 por Netflix",
+      "franja": "anime",
+      "estado": "publicado",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-26T03:11:28.274Z",
+      "programado": "2026-12-24T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-24-false-angels/slide-01.jpg",
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhZW1W2m1bi/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1922534652861998",
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
