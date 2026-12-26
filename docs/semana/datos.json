@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:30:35.438Z",
+  "actualizado": "2026-12-26T16:33:01.829Z",
   "posts": [
     {
       "externo": true,
@@ -3764,6 +3764,20 @@
       "programado": "2026-12-26T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-26-flow-festival/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-26-mizuno-oyentes",
+      "titular": "Yoshiki Mizuno, de Ikimono-gakari, lanza una canción hecha con los oyentes de su radio",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-26T20:00:00.000Z",
+      "programado": "2026-12-26T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-26-mizuno-oyentes/slide-01.jpg",
       "video": false
     },
     {
