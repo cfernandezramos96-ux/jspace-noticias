@@ -1,0 +1,15 @@
+{
+ "titular": "Yoshiki Mizuno, de Ikimono-gakari, lanza una canción hecha con los oyentes de su radio",
+ "link": "https://www.thefirsttimes.jp/news/0000946555/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo": "portada", "imagen": "retrato.jpg", "encuadre": "49% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Nuevo single",
+   "titulo": "**Yoshiki Mizuno** lanza una canción creada con los oyentes de su radio",
+   "texto": "«Kitto dareka no, oyasumi mo» llegará el 27 de dic."},
+  {"tipo": "poster", "imagen": "portada-single.jpg"},
+  {"tipo": "cierre"}
+ ]
+}
