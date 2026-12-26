@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T20:02:13.260Z",
+  "actualizado": "2026-12-26T23:31:57.290Z",
   "posts": [
     {
       "externo": true,
@@ -3794,15 +3794,20 @@
       "carpeta": "noticias/2026-12-26-gundam-xarx",
       "titular": "Gundam RG XARX-ZERO presenta su segundo tráiler y tres nuevas voces antes de su estreno en abril",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-26T23:30:00.000Z",
+      "hora": "2026-12-26T23:30:34.876Z",
       "programado": "2026-12-26T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-26-gundam-xarx/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhbiXBQjxrE/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1923604949421635",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-26-queen-bee-mitsubachi",
