@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T03:12:04.809Z",
+  "actualizado": "2026-12-26T13:14:25.288Z",
   "posts": [
     {
       "externo": true,
@@ -3750,6 +3750,35 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-26-flow-festival",
+      "titular": "FLOW THE FESTIVAL 2027 anuncia sus primeros invitados: Aoi Eir, KANA-BOON y Porno Graffitti",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2026-12-26T17:30:00.000Z",
+      "programado": "2026-12-26T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-26-flow-festival/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-26-gundam-xarx",
+      "titular": "Gundam RG XARX-ZERO presenta su segundo tráiler y tres nuevas voces antes de su estreno en abril",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-26T23:30:00.000Z",
+      "programado": "2026-12-26T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-26-gundam-xarx/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-28-nezuko-cumple",
