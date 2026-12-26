@@ -9,7 +9,10 @@
    "encuadre": "50% 30%",
    "forma": "ancha",
    "tinte": false,
-   "etiqueta": ["VIDEO NUEVO", "VÍDEO NOVO"],
+   "etiqueta": [
+    "VIDEO NUEVO",
+    "VÍDEO NOVO"
+   ],
    "titulo": "AI BANSAN",
    "subtitulo": "ano HALL TOUR 2026 DUAL DINER",
    "texto": [
@@ -17,5 +20,20 @@
     "Live no YouTube, do Blu-ray que sai em 24.02.2027"
    ]
   }
- ]
+ ],
+ "reel": {
+  "video": "clip.mp4",
+  "desde": 17,
+  "segundos": 25,
+  "numero": 1,
+  "etiqueta": [
+   "VIDEO NUEVO",
+   "VÍDEO NOVO"
+  ],
+  "titulo": "AI BANSAN",
+  "texto": [
+   "LIVE DE LA GIRA DUAL DINER",
+   "AO VIVO DA TURNÊ DUAL DINER"
+  ]
+ }
 }
