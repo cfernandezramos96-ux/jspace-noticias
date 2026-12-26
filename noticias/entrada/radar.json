@@ -176,7 +176,9 @@
       "tf7574": "2026-12-25T21:36:48.917Z",
       "tf7577": "2026-12-25T21:36:48.917Z",
       "tf7570": "2026-12-25T21:36:48.917Z",
-      "gn0895840ae9": "2026-12-25T21:36:48.917Z"
+      "gn0895840ae9": "2026-12-25T21:36:48.917Z",
+      "gn801e61ffb8": "2026-12-26T02:38:52.051Z",
+      "gn562a881c8b": "2026-12-26T02:38:52.051Z"
     },
     "pendientes": {
       "gn52cf79d7f4": {
@@ -312,10 +314,16 @@
         "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7570",
         "fuente": "Toy's Factory (oficial)",
         "fecha": "2026-12-25T21:36:50.184Z"
+      },
+      "gn562a881c8b": {
+        "titulo": "ano、最新映像作品より「愛晩餐」ライヴ映像のYouTube versionを特別公開 - CDJournal.com",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EOTlneWVEMDYxMVRhNE1XOFdaVEt2VVdwelIyUWNxakkwM2RKblBfTFZUY3J5aDBiR0FjeVgtb0ZBZHowX1FZRXpveU8xejl1c0R4d1o3X2E3dw?oc=5",
+        "fuente": "CDJournal.com",
+        "fecha": "2026-12-26T02:38:52.051Z"
       }
     },
     "dia": "2026-12-25",
-    "avisos": 12
+    "avisos": 13
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-25T21:36:45.580Z",
