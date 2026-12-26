@@ -1,0 +1,11 @@
+{
+ "titular": "Nuevo video en あのちゅーる: ano publica «愚か者»",
+ "link": "https://www.youtube.com/watch?v=sw2tjjxhAwI",
+ "marca": "ano",
+ "slides": [
+  { "tipo": "noticia", "imagen": "miniatura-vlog.jpg", "encuadre": "50% 50%", "forma": "ancha", "tinte": false,
+    "etiqueta": ["NUEVO VLOG", "NOVO VLOG"],
+    "titulo": "愚か者", "subtitulo": "ANOCHURU · YOUTUBE",
+    "texto": ["Nuevo video en su canal, de 13 minutos, publicado hoy", "Novo vídeo no canal, com 13 minutos, publicado hoje"] }
+ ]
+}
