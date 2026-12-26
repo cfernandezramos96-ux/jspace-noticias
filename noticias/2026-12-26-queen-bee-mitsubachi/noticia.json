@@ -1,0 +1,15 @@
+{
+ "titular": "Queen Bee anuncia «Mitsubachi Night 6», su primera gira de bandas invitadas en cinco años",
+ "link": "https://www.thefirsttimes.jp/news/0000946686/",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "slides": [
+  {"tipo": "portada", "imagen": "retrato.jpg", "encuadre": "52% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Gira · 2027",
+   "titulo": "**Queen Bee** reúne a LiSA, [Alexandros] y más en su nueva gira",
+   "texto": "«Mitsubachi Night 6» llegará tras cinco años de pausa."},
+  {"tipo": "poster", "imagen": "cartel.jpg"},
+  {"tipo": "cierre"}
+ ]
+}
