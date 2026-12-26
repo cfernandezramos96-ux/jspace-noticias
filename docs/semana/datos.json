@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:50:45.600Z",
+  "actualizado": "2026-12-26T18:25:19.789Z",
   "posts": [
     {
       "externo": true,
@@ -3755,16 +3755,21 @@
       "carpeta": "noticias/2026-12-26-flow-festival",
       "titular": "FLOW THE FESTIVAL 2027 anuncia sus primeros invitados: Aoi Eir, KANA-BOON y Porno Graffitti",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime",
         "jmusic"
       ],
-      "hora": "2026-12-26T17:30:00.000Z",
+      "hora": "2026-12-26T17:33:48.327Z",
       "programado": "2026-12-26T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-26-flow-festival/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dha5h5XGN-N/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1923308079451322",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-26-mizuno-oyentes",
