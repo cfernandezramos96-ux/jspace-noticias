@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:33:50.599Z",
+  "actualizado": "2026-12-26T16:50:13.394Z",
   "posts": [
     {
       "externo": true,
@@ -3792,6 +3792,20 @@
       "programado": "2026-12-26T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-26-gundam-xarx/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-26-queen-bee-mitsubachi",
+      "titular": "Queen Bee anuncia «Mitsubachi Night 6», su primera gira de bandas invitadas en cinco años",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-27T02:00:00.000Z",
+      "programado": "2026-12-27T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-26-queen-bee-mitsubachi/slide-01.jpg",
       "video": false
     },
     {
