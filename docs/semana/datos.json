@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:25:19.789Z",
+  "actualizado": "2026-12-26T20:02:13.260Z",
   "posts": [
     {
       "externo": true,
@@ -3775,15 +3775,20 @@
       "carpeta": "noticias/2026-12-26-mizuno-oyentes",
       "titular": "Yoshiki Mizuno, de Ikimono-gakari, lanza una canción hecha con los oyentes de su radio",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-26T20:00:00.000Z",
+      "hora": "2026-12-26T20:00:51.288Z",
       "programado": "2026-12-26T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-26-mizuno-oyentes/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhbKWHSjbLK/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1923458642769599",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-26-gundam-xarx",
