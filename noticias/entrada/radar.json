@@ -1,17 +1,5 @@
 {
   "vistos": {
-    "x2134243162059358523": "2026-12-19T12:47:26.436Z",
-    "60f0c0fa8d": "2026-12-19T12:47:26.437Z",
-    "4f4d59138b": "2026-12-19T12:47:26.437Z",
-    "c99f70f334": "2026-12-19T12:47:26.437Z",
-    "2926f2aa62": "2026-12-19T12:47:26.437Z",
-    "f5c7a2138e": "2026-12-19T12:47:26.437Z",
-    "544c1b0859": "2026-12-19T12:47:26.437Z",
-    "6f93e6d3e2": "2026-12-19T12:47:26.437Z",
-    "dc1e04b540": "2026-12-19T12:47:26.437Z",
-    "4d7acad9c5": "2026-12-19T12:47:26.437Z",
-    "a64c67e7bd": "2026-12-19T12:47:26.437Z",
-    "b101e6a40e": "2026-12-19T12:47:26.437Z",
     "b54627e5d5": "2026-12-20T05:39:58.994Z",
     "8cfd240c66": "2026-12-20T05:39:58.995Z",
     "3824d5c988": "2026-12-20T05:39:58.995Z",
@@ -42,7 +30,12 @@
     "x2135661702079467807": "2026-12-23T19:19:47.662Z",
     "x2136115036544197048": "2026-12-24T17:28:13.537Z",
     "ceda0a07d1": "2026-12-26T09:06:04.419Z",
-    "33fcd9a6d3": "2026-12-26T09:06:04.419Z"
+    "33fcd9a6d3": "2026-12-26T09:06:04.419Z",
+    "ba78a95777": "2026-12-26T16:40:03.900Z",
+    "8bd7322cc4": "2026-12-26T16:40:03.901Z",
+    "dee6033aa4": "2026-12-26T16:40:03.901Z",
+    "77195565f2": "2026-12-26T16:40:03.901Z",
+    "7cbf31e265": "2026-12-26T16:40:03.901Z"
   },
   "pendientes": {
     "x2136115036544197048": {
@@ -63,15 +56,30 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fbFprdHI2RERqaGtoMEkyQWJUaEdvX1JTWE1DWmhSRlltNEJRdXc5UVlaa1dnMThpQjY1R2lMWmgyak5Bd3hTd25kS2dfY3k3N3AtSEZKOGNmMEs4aXFiczdaemxLdlkz?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-26T09:06:04.930Z"
+    },
+    "ba78a95777": {
+      "titulo": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
+      "fuente": "Anime News Network",
+      "fecha": "2026-12-26T16:40:03.901Z"
+    },
+    "77195565f2": {
+      "titulo": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」PV第2弾 [画像・動画ギャラリー 23/23] - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fcHF3bE1KMktxeVM4b3pyX0Q3bWxCTDVzcUxuazhJN1VMSlhDVzVnUnZ2ZnotM19FdXg1YkRsN0RPSk41TWgwaU1vX2xjSFBiZldpMTZjWG9WdEZYTm9zTU4xN2ttTEl6?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-26T16:40:04.378Z"
+    },
+    "7cbf31e265": {
+      "titulo": "女王蜂5年ぶり対バンツアーにフレデリック、[Alexandros]、オーラル、LiSA - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUGp3MnN0M1B3bFhvMWFfa2JnQ09HdG5QenpMRWN4WlZWaDdGQXVaYlRpVm1UYWJocHFwcE56WFktQ1hqM29IMzBKYjE?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-26T16:40:04.853Z"
     }
   },
   "dia": "2026-12-26",
-  "avisos": 2,
+  "avisos": 5,
   "ano": {
     "vistos": {
-      "ytGcOKriX7_Gw": "2026-12-12T15:05:52.137Z",
-      "ytn4QXeul4myo": "2026-12-12T15:05:52.138Z",
-      "gn750f55f2e9": "2026-12-12T15:05:52.138Z",
       "gn2be6f2b37f": "2026-12-13T06:40:10.586Z",
       "gnaacebaaed6": "2026-12-13T06:40:10.587Z",
       "gn9edc54f409": "2026-12-13T06:40:10.587Z",
@@ -200,39 +208,14 @@
       "gnc53d4b1cf5": "2026-12-26T09:06:08.356Z",
       "gnddf3f33ea9": "2026-12-26T09:06:08.356Z",
       "gnbb7fb70e02": "2026-12-26T09:06:08.356Z",
-      "gnfeb75baebb": "2026-12-26T09:06:08.356Z"
+      "gnfeb75baebb": "2026-12-26T09:06:08.356Z",
+      "ytsw2tjjxhAwI": "2026-12-26T16:40:07.406Z",
+      "gn08e0627124": "2026-12-26T16:40:07.407Z",
+      "gn9223d7a194": "2026-12-26T16:40:07.407Z",
+      "gnd0245d65b4": "2026-12-26T16:40:07.407Z",
+      "gn95d587d626": "2026-12-26T16:40:07.407Z"
     },
     "pendientes": {
-      "gn52cf79d7f4": {
-        "titulo": "あのちゃん、年末番組ラッシュも“眉なし風”脱色イメチェンに一部が困惑…「興味持つなきめぇ」相次ぐ指摘にブチギレ投稿→削除 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qa3kyOHBwbHdrcmEzd1p4dl9LS2ItUVFKMGVETm5RMjVIZ0NaWVdCYTQzMHJEckJXUm0zT1lQUnpDMml2MGFoaEwxajdjYnVvSGw2RDV5dW43U05wUUNCam9zeW9VelJDZFU0TTZDZGlOV3dsX2xlNnE1Wi1VWDA?oc=5",
-        "fuente": "Yahoo!ニュース",
-        "fecha": "2026-12-23T11:51:04.122Z"
-      },
-      "gn57e9e9c8c4": {
-        "titulo": "あのちゃん、「大きいお家を買いたい！」 現在は家が3つ 清水国明がバックアップに名乗り - オリコンニュース",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02cFduclB0Q19vWjFuN1otNF91aExlbTZMcUZRLUVlRGFHTHo2UlA1bHJNUHBQZGtYa1RDWHg5OFYyeWttQjIwRDZYNVY4ek0?oc=5",
-        "fuente": "オリコンニュース",
-        "fecha": "2026-12-23T11:51:04.355Z"
-      },
-      "gnc8221bd9c6": {
-        "titulo": "あのちゃん：ミニスカ制服コーデのビジュアル公開 「新しいカギ」大みそか特番に出演 本田翼、ゆうちゃみ、平祐奈も - 毎日キレイ",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aYnhycExxYzVzU3Z0bFV6YmE0TC1LY1dKd2RZME9WM1ctUFNqMHAyR3J4NEwwRjRZbUFla3R0TnFPemh5cVZOU1VlN1FCUWcwQ2pvZkhVTzhpOEt3TTlMX2Z3YzRQeUNtSVo3alpIQQ?oc=5",
-        "fuente": "毎日キレイ",
-        "fecha": "2026-12-23T11:51:04.791Z"
-      },
-      "gn25c38c047d": {
-        "titulo": "画像・写真 | あのちゃん、「大きいお家を買いたい！」 現在は家が3つ 清水国明がバックアップに名乗り 1枚目 - オリコンニュース",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRZmY2SXVnY0NZSURJYkJzUWhFT29aR3NiWlUxekowQm9uMUo5eTQ3UldlUnNBaWg0VmtlVV9Pd25zNlZPMWgyTE1ZbXdORF9DWXh5ZmdlZHQ2dw?oc=5",
-        "fuente": "オリコンニュース",
-        "fecha": "2026-12-23T11:51:05.027Z"
-      },
-      "gn0bc543f772": {
-        "titulo": "「ファンにDMして…」キタニタツヤ、ボカロP時代は「おいたが過ぎまくっていた」!?：あのちゃんの電電電波 - ライブドアニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15WThxVXJQbExzS2gzQ29IZ19taFllRmhjdmFlM1VlcjRGOUtfN09lTmRoTjZjbjlPWXpvYXBmNlN4MnRYY1RmMm1wTnpIakY5TnlRcnRGUzY1SF9IZVBr?oc=5",
-        "fuente": "ライブドアニュース",
-        "fecha": "2026-12-23T11:51:05.266Z"
-      },
       "gnfa3e697d52": {
         "titulo": "関連動画 | あのちゃん、「大きいお家を買いたい！」 現在は家が3つ 清水国明がバックアップに名乗り - オリコンニュース",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NVUhDa3lncXBUaF82ZTFULXpTb3NQTGgtSW4yWC1fS08xb0FvcWo0cVplY0d2N0lxZ1NBQ25MVXF4U1E0VkxWcGpsNEhSemZnMjBjUHRzQ3dTcmZYLUVxdVBFRFQtbFVoRXc?oc=5",
@@ -354,10 +337,17 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNTJlb1dnMlhlWGx4ZnVMa0lzMXFZM3pzUlpqc3ZKWkQ5QlVxRjVfd2RCMGhSM3F4WG15T1dfZ3lvVHhPdi1mWDJlOEdoU3F0azY4WjhCYTMwZw?oc=5",
         "fuente": "オリコンニュース",
         "fecha": "2026-12-26T09:06:08.600Z"
+      },
+      "ytsw2tjjxhAwI": {
+        "titulo": "🎬 愚か者",
+        "link": "https://www.youtube.com/watch?v=sw2tjjxhAwI",
+        "fuente": "あのちゅーる (vlogs)",
+        "desc": "あのだ",
+        "fecha": "2026-12-26T16:40:07.407Z"
       }
     },
     "dia": "2026-12-26",
-    "avisos": 2
+    "avisos": 3
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-25T21:36:45.580Z",
