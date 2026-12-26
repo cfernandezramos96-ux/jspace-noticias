@@ -1,0 +1,17 @@
+{
+ "titular": "FLOW THE FESTIVAL 2027 anuncia sus primeros invitados: Aoi Eir, KANA-BOON y Porno Graffitti",
+ "link": "https://www.thefirsttimes.jp/news/0000946677/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "temas": ["anime", "jmusic"],
+ "tema": "jmusic",
+ "slides": [
+  {"tipo": "portada", "imagen": "portada.jpg", "encuadre": "50% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Festival · Junio 2027",
+   "titulo": "**FLOW THE FESTIVAL 2027** anuncia sus primeros invitados",
+   "texto": "El festival de anisong rock será el 19 y 20 de junio en Yokohama."},
+  {"tipo": "poster", "imagen": "dia1.jpg"},
+  {"tipo": "poster", "imagen": "dia2.jpg"},
+  {"tipo": "cierre"}
+ ]
+}

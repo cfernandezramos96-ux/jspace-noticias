@@ -1,0 +1,18 @@
+{
+ "titular": "Gundam RG XARX-ZERO presenta su segundo tráiler y tres nuevas voces antes de su estreno en abril",
+ "link": "https://animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "tema": "anime",
+ "slides": [
+  {"tipo": "portada", "imagen": "key.png", "encuadre": "68% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Nuevo tráiler · Abril 2027",
+   "titulo": "**Gundam RG XARX-ZERO** presenta su segundo tráiler y tres nuevas voces",
+   "texto": "El anime de Kenji Kamiyama llegará en abril de 2027."},
+  {"tipo": "texto", "titulo": "El **equipo**", "subtitulo": "Un nuevo Gundam, dirigido por Kenji Kamiyama",
+   "texto": "**Dirige:** Kenji Kamiyama\n**Estudio:** SOLA ANIMATION\n**Diseño de Gundam:** Eiichi Shimizu\n**Música:** Go Shiina"},
+  {"tipo": "texto", "titulo": "El **reparto**", "subtitulo": "Tres incorporaciones al elenco",
+   "texto": "**Ray Azumi:** Takeo Otsuka\n**Axel Chakil:** Yuichi Nakamura\n**Lily Frendly:** Ayane Sakura\n**Thea Relativ:** Yui Ishikawa"},
+  {"tipo": "cierre"}
+ ]
+}
