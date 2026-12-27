@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:01:24.802Z",
+  "actualizado": "2026-12-27T13:17:10.754Z",
   "posts": [
     {
       "externo": true,
@@ -3827,6 +3827,62 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-27-larc-kokuritsu",
+      "titular": "L'Arc-en-Ciel cerrará su 35.º aniversario con dos conciertos en el MUFG Stadium de Tokio",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-27T17:30:00.000Z",
+      "programado": "2026-12-27T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-27-larc-kokuritsu/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-27-resumen-jmusic",
+      "titular": "jmusic",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-27T20:00:00.000Z",
+      "programado": "2026-12-27T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-27-resumen-jmusic/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-27-blue-box-t3",
+      "titular": "Blue Box tendrá temporada 3 y suma dos nuevas voces al reparto",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-27T23:30:00.000Z",
+      "programado": "2026-12-27T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-27-blue-box-t3/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-27-resumen-anime",
+      "titular": "anime",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-28T02:00:00.000Z",
+      "programado": "2026-12-28T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-27-resumen-anime/slide-01.jpg",
+      "video": false
     },
     {
       "carpeta": "noticias/2026-12-28-nezuko-cumple",
