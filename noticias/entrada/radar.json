@@ -1,13 +1,5 @@
 {
   "vistos": {
-    "b54627e5d5": "2026-12-20T05:39:58.994Z",
-    "8cfd240c66": "2026-12-20T05:39:58.995Z",
-    "3824d5c988": "2026-12-20T05:39:58.995Z",
-    "aba739d3f3": "2026-12-20T05:39:58.995Z",
-    "ca215dcb57": "2026-12-20T05:39:58.995Z",
-    "5117c0120a": "2026-12-20T05:39:58.995Z",
-    "ff9137433d": "2026-12-20T05:39:58.995Z",
-    "349ad972b4": "2026-12-20T05:39:58.995Z",
     "x2134551459681460374": "2026-12-20T12:53:00.467Z",
     "0a10784491": "2026-12-20T12:53:00.468Z",
     "41bbb8fb3d": "2026-12-20T12:53:00.468Z",
@@ -36,7 +28,8 @@
     "dee6033aa4": "2026-12-26T16:40:03.901Z",
     "77195565f2": "2026-12-26T16:40:03.901Z",
     "7cbf31e265": "2026-12-26T16:40:03.901Z",
-    "x2136796933448720842": "2026-12-27T00:02:39.479Z"
+    "x2136796933448720842": "2026-12-27T00:02:39.479Z",
+    "5e8eece8da": "2026-12-27T06:34:01.338Z"
   },
   "pendientes": {
     "ceda0a07d1": {
@@ -75,10 +68,16 @@
       "fuente": "X @hachi_08",
       "fecha": "2026-12-27T00:02:39.480Z",
       "texto": "台湾1日目ありがとうございました！また会いましょう。ここからワールドツアーよろしく！"
+    },
+    "5e8eece8da": {
+      "titulo": "「日本アニメトレンド大賞」2026年最も輝いたアニメは「呪術廻戦」 ほか7部門も発表（コメントあり） - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jQmpaeGJ2em9BbHpfdDlnVXl0REo0UmxGYUZXcnZIM2sxcW5EbGI1a3RPOXFKSDJidTEzWDY4YWFiM211V3U2RXRRVU4?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-27T06:34:01.338Z"
     }
   },
-  "dia": "2026-12-26",
-  "avisos": 6,
+  "dia": "2026-12-27",
+  "avisos": 1,
   "ano": {
     "vistos": {
       "gn2be6f2b37f": "2026-12-13T06:40:10.586Z",
@@ -216,15 +215,10 @@
       "gnd0245d65b4": "2026-12-26T16:40:07.407Z",
       "gn95d587d626": "2026-12-26T16:40:07.407Z",
       "gn0eb3e833ea": "2026-12-26T20:29:58.758Z",
-      "gnb06f2836e3": "2026-12-26T20:29:58.759Z"
+      "gnb06f2836e3": "2026-12-26T20:29:58.759Z",
+      "gncaaf187f16": "2026-12-27T06:34:03.785Z"
     },
     "pendientes": {
-      "gn5db93a5cd8": {
-        "titulo": "【画像】あのちゃん、「大きいお家を買いたい！」 現在は家が3つ 清水国明がバックアップに名乗り - ライブドアニュース",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xamFxLWJ3LU4tem5ySG83TDFWWWYwYjJJMUdPc1VzbUxzRDlTMUZTOE9qRVp0MFp0U1M4TkFVSFh6dks2U1lKRmZYUDRuMGlKTkRKWFdjZVdlMzN2elV6THNoSmx3Y2g4QXBTbkp2Zmt0ZHBqUktOMk15WHM?oc=5",
-        "fuente": "ライブドアニュース",
-        "fecha": "2026-12-24T00:49:21.826Z"
-      },
       "ytbMueNqqt8AI": {
         "titulo": "🎬 クリスマスケーキ作った2026【ケーキ業界】",
         "link": "https://www.youtube.com/watch?v=bMueNqqt8AI",
@@ -341,20 +335,26 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Uy05bXk2YTRvSTJBVlY1bDAwNmRaLWZMdEZzRHFBWjduX0hIZUdsYk5oUDdiMmhqd1ZnUXo4R2cxOTRMbkp5LUlHa0tJUThJUjYtdWExMUxiYnl3VlNNMzg0ejJuT1k1RUlaUTlwMlNlNGhEMWFVaWI0M1I?oc=5",
         "fuente": "ライブドアニュース",
         "fecha": "2026-12-26T20:29:58.759Z"
+      },
+      "gncaaf187f16": {
+        "titulo": "ano、2027年2月24日(水)発売のLive Blu-ray「ano HALL TOUR 2026 DUAL DINER」 より『愛晩餐』のライブ映像のYouTube versionを特別公開！ - USENの音楽情報サイト",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNnlhUVFCeVVlamM5Y2RiQTJQaDJqUWVjV3A4UERjYm9PNVNKT0dGeksxVS1aQkM0X0JqZGVJQUZ5RC1zRER4RHNJOFluQ2ZyOThVT2pEbEptY0haLXN4c3NaQjlFRWlqOTF2RG5IeFBfR1lpWTI1NWh4eWJsOUhwLWJZczdKZVgyUkVtYzlmdUtiUzNlYW4zVW8wLVhoZkMxSmNCNG1FSXZsMk1vZWc?oc=5",
+        "fuente": "USENの音楽情報サイト",
+        "fecha": "2026-12-27T06:34:03.786Z"
       }
     },
-    "dia": "2026-12-26",
-    "avisos": 4
+    "dia": "2026-12-27",
+    "avisos": 1
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-27T00:02:38.935Z",
+    "BABYMETAL_JAPAN": "2026-12-27T06:34:00.125Z",
     "hachi_08": "2026-12-27T00:02:35.320Z",
     "RADWIMPS": "2026-12-27T00:02:37.954Z",
     "ONEOKROCK_japan": "2026-12-27T00:02:39.479Z",
     "utadahikaru": "2026-12-27T00:02:38.545Z",
     "YOASOBI_staff": "2026-12-27T00:02:36.070Z",
-    "KingGnu_JP": "2026-12-27T00:02:37.489Z"
+    "KingGnu_JP": "2026-12-27T06:33:57.409Z"
   },
-  "diaX": "2026-12-26",
-  "avisosX": 1
+  "diaX": "2026-12-27",
+  "avisosX": 0
 }
