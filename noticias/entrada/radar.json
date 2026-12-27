@@ -35,7 +35,8 @@
     "8bd7322cc4": "2026-12-26T16:40:03.901Z",
     "dee6033aa4": "2026-12-26T16:40:03.901Z",
     "77195565f2": "2026-12-26T16:40:03.901Z",
-    "7cbf31e265": "2026-12-26T16:40:03.901Z"
+    "7cbf31e265": "2026-12-26T16:40:03.901Z",
+    "x2136796933448720842": "2026-12-27T00:02:39.479Z"
   },
   "pendientes": {
     "ceda0a07d1": {
@@ -67,10 +68,17 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUGp3MnN0M1B3bFhvMWFfa2JnQ09HdG5QenpMRWN4WlZWaDdGQXVaYlRpVm1UYWJocHFwcE56WFktQ1hqM29IMzBKYjE?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-26T16:40:04.853Z"
+    },
+    "x2136796933448720842": {
+      "titulo": "台湾1日目ありがとうございました！また会いましょう。ここからワールドツアーよろしく！",
+      "link": "https://x.com/hachi_08/status/2136796933448720842",
+      "fuente": "X @hachi_08",
+      "fecha": "2026-12-27T00:02:39.480Z",
+      "texto": "台湾1日目ありがとうございました！また会いましょう。ここからワールドツアーよろしく！"
     }
   },
   "dia": "2026-12-26",
-  "avisos": 5,
+  "avisos": 6,
   "ano": {
     "vistos": {
       "gn2be6f2b37f": "2026-12-13T06:40:10.586Z",
@@ -339,14 +347,14 @@
     "avisos": 4
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-25T21:36:45.580Z",
-    "hachi_08": "2026-12-23T19:19:43.637Z",
-    "RADWIMPS": "2026-12-24T23:15:19.511Z",
-    "ONEOKROCK_japan": "2026-12-24T17:28:13.537Z",
-    "utadahikaru": "2026-12-24T17:28:11.809Z",
-    "YOASOBI_staff": "2026-12-25T21:36:41.879Z",
-    "KingGnu_JP": "2026-12-26T20:29:51.827Z"
+    "BABYMETAL_JAPAN": "2026-12-27T00:02:38.935Z",
+    "hachi_08": "2026-12-27T00:02:35.320Z",
+    "RADWIMPS": "2026-12-27T00:02:37.954Z",
+    "ONEOKROCK_japan": "2026-12-27T00:02:39.479Z",
+    "utadahikaru": "2026-12-27T00:02:38.545Z",
+    "YOASOBI_staff": "2026-12-27T00:02:36.070Z",
+    "KingGnu_JP": "2026-12-27T00:02:37.489Z"
   },
   "diaX": "2026-12-26",
-  "avisosX": 0
+  "avisosX": 1
 }
