@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T20:10:12.297Z",
+  "actualizado": "2026-12-27T23:31:50.416Z",
   "posts": [
     {
       "externo": true,
@@ -3865,15 +3865,20 @@
       "carpeta": "noticias/2026-12-27-blue-box-t3",
       "titular": "Blue Box tendrá temporada 3 y suma dos nuevas voces al reparto",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-27T23:30:00.000Z",
+      "hora": "2026-12-27T23:31:12.154Z",
       "programado": "2026-12-27T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-27-blue-box-t3/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DheHNzsDWvP/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1924901979291932",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-27-resumen-anime",
