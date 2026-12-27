@@ -1,15 +1,5 @@
 {
   "vistos": {
-    "x2134551459681460374": "2026-12-20T12:53:00.467Z",
-    "0a10784491": "2026-12-20T12:53:00.468Z",
-    "41bbb8fb3d": "2026-12-20T12:53:00.468Z",
-    "dc3d31371c": "2026-12-20T12:53:00.468Z",
-    "695d5bc11a": "2026-12-20T12:53:00.468Z",
-    "a02af077d7": "2026-12-20T12:53:00.468Z",
-    "f39d1e1339": "2026-12-20T12:53:00.468Z",
-    "d204413313": "2026-12-20T12:53:00.468Z",
-    "d68c0cb7b5": "2026-12-20T12:53:00.468Z",
-    "03d5e87ad4": "2026-12-20T12:53:00.468Z",
     "577200fb89": "2026-12-20T18:50:55.436Z",
     "207adbf483": "2026-12-20T23:52:14.321Z",
     "895ffcc4eb": "2026-12-21T06:19:01.848Z",
@@ -29,7 +19,8 @@
     "77195565f2": "2026-12-26T16:40:03.901Z",
     "7cbf31e265": "2026-12-26T16:40:03.901Z",
     "x2136796933448720842": "2026-12-27T00:02:39.479Z",
-    "5e8eece8da": "2026-12-27T06:34:01.338Z"
+    "5e8eece8da": "2026-12-27T06:34:01.338Z",
+    "05dce70a8b": "2026-12-27T13:58:47.953Z"
   },
   "pendientes": {
     "ceda0a07d1": {
@@ -74,19 +65,18 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jQmpaeGJ2em9BbHpfdDlnVXl0REo0UmxGYUZXcnZIM2sxcW5EbGI1a3RPOXFKSDJidTEzWDY4YWFiM211V3U2RXRRVU4?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-27T06:34:01.338Z"
+    },
+    "05dce70a8b": {
+      "titulo": "L'Arc-en-Cielが13年ぶりにMUFGスタジアム（国立競技場）に帰還、35周年集大成ライブ決定 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmTUxzcnpWd2FLWF9UTUN3T09jckdydE5MWnY4WVdBU0x4dlF0VE11UDlvakRHLWJ4ZGdPRDExaVRycnBzTlN1eXR3Z3o?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-27T13:58:47.954Z"
     }
   },
   "dia": "2026-12-27",
-  "avisos": 1,
+  "avisos": 2,
   "ano": {
     "vistos": {
-      "gn2be6f2b37f": "2026-12-13T06:40:10.586Z",
-      "gnaacebaaed6": "2026-12-13T06:40:10.587Z",
-      "gn9edc54f409": "2026-12-13T06:40:10.587Z",
-      "gn273c26a3e4": "2026-12-13T06:40:10.587Z",
-      "gn89d0d84294": "2026-12-13T06:40:10.587Z",
-      "gn303e5add32": "2026-12-13T06:40:10.587Z",
-      "gnbfc44ba884": "2026-12-13T06:40:10.587Z",
       "ytKNIIUo5tw7o": "2026-12-13T22:18:56.736Z",
       "yt9j8BKO-px6Q": "2026-12-13T22:18:56.737Z",
       "gnbc8bb42b43": "2026-12-13T22:18:56.737Z",
@@ -216,22 +206,11 @@
       "gn95d587d626": "2026-12-26T16:40:07.407Z",
       "gn0eb3e833ea": "2026-12-26T20:29:58.758Z",
       "gnb06f2836e3": "2026-12-26T20:29:58.759Z",
-      "gncaaf187f16": "2026-12-27T06:34:03.785Z"
+      "gncaaf187f16": "2026-12-27T06:34:03.785Z",
+      "ytZ9kJ6FePh9c": "2026-12-27T13:58:50.926Z",
+      "gn8abc2fea8d": "2026-12-27T13:58:50.927Z"
     },
     "pendientes": {
-      "ytbMueNqqt8AI": {
-        "titulo": "🎬 クリスマスケーキ作った2026【ケーキ業界】",
-        "link": "https://www.youtube.com/watch?v=bMueNqqt8AI",
-        "fuente": "あのちゅーる (vlogs)",
-        "desc": "あのだ",
-        "fecha": "2026-12-24T09:22:47.634Z"
-      },
-      "gnbbe62f8e06": {
-        "titulo": "ano、『ROCKIN’ON JAPAN』初表紙！28ページの特集で半生を語る2万字インタビュー - WWSチャンネル",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10R1NRYl85eTJtZG4xQ0tmQnZNTFRxMGZqVC1jTXZLUFk4NmROeWVNZlp5YjhfcXF5X2hwU0hRUXlNS0JCRnlvNVJOaE5ZRml3eDk4SlNQT3NYaEpMa0Rfa2ZLMA?oc=5",
-        "fuente": "WWSチャンネル",
-        "fecha": "2026-12-24T09:22:48.323Z"
-      },
       "gn49f2f17665": {
         "titulo": "あのちゃん×三宅香帆がAIマッチングアプリ初体験！しかし、 あのちゃんは「全員無理」とばっさり！？ - ｄメニューニュース",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDhHZnNWZ3Roc2VSc3puU0pPZGpUakhDZExYNllfNXVrcEFXdFZsUXltV3FDQ1I3dDFoODA5WnpBLWsxeW5NZ1oycC1DTHlLbTVaRHV4c24tWEhNNHJoM3pfQm5xbXZmbl9FYU5BS0RxQ1kwcHBpY3poUW84MHV5QUtMUVY1TjlrVE14dFhB0gGTAUFVX3lxTE45RHp5RDVLRWJOc2VoZkZON01VRFhOOHU2ZDdFaFBuM3k2LUZKR1R2ZEl3dnpOSndPZUFPT1BuWTNtUXdqZUF3VTYyUHVJUHZiR0t3b3RhUktxVjRNSW5ISkNlaTBPc0ZVWFdMWTlaS2JVNGZIZGNMcElEdEZOTEpHSFNKTmRZeGRLY2YzVURtdFBhcw?oc=5",
@@ -341,10 +320,17 @@
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNnlhUVFCeVVlamM5Y2RiQTJQaDJqUWVjV3A4UERjYm9PNVNKT0dGeksxVS1aQkM0X0JqZGVJQUZ5RC1zRER4RHNJOFluQ2ZyOThVT2pEbEptY0haLXN4c3NaQjlFRWlqOTF2RG5IeFBfR1lpWTI1NWh4eWJsOUhwLWJZczdKZVgyUkVtYzlmdUtiUzNlYW4zVW8wLVhoZkMxSmNCNG1FSXZsMk1vZWc?oc=5",
         "fuente": "USENの音楽情報サイト",
         "fecha": "2026-12-27T06:34:03.786Z"
+      },
+      "ytZ9kJ6FePh9c": {
+        "titulo": "🎬 【ベストバイ】あのちゃんの買ってよかった2026⭐️",
+        "link": "https://www.youtube.com/watch?v=Z9kJ6FePh9c",
+        "fuente": "あのちゅーる (vlogs)",
+        "desc": "あのだ",
+        "fecha": "2026-12-27T13:58:50.927Z"
       }
     },
     "dia": "2026-12-27",
-    "avisos": 1
+    "avisos": 2
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-27T06:34:00.125Z",
