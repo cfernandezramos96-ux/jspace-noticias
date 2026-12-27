@@ -1,0 +1,45 @@
+{
+ "titular": "L'Arc-en-Ciel cerrará su 35.º aniversario con dos conciertos en el MUFG Stadium de Tokio",
+ "link": "https://www.thefirsttimes.jp/news/0000947018/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "tema": "jmusic",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "l2.jpg",
+   "encuadre": "52% 40%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1.4,
+   "etiqueta": "Concierto · 2027",
+   "titulo": "**L'Arc-en-Ciel** llegará al Estadio Nacional de Tokio",
+   "texto": "Dos conciertos cerrarán su 35.º aniversario."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "l1.jpg"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "l4.jpg",
+   "encuadre": "50% 30%",
+   "texto": "En 2012 fueron la **primera banda de rock** con un concierto propio en el antiguo Estadio Nacional"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "l3.jpg",
+   "encuadre": "50% 30%",
+   "texto": "En 2014 reunieron a **160.000 personas** en dos días, un récord para ese recinto"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "l6.jpg",
+   "encuadre": "50% 50%",
+   "texto": "Ahora serán la **primera banda de rock** con conciertos propios en el estadio antiguo y en el nuevo"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

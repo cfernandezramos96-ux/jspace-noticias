@@ -1,0 +1,20 @@
+{
+ "titular": "Blue Box tendrá temporada 3 y suma dos nuevas voces al reparto",
+ "link": "https://animecorner.me/blue-box-season-3-announced/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "tema": "anime",
+ "slides": [
+  {"tipo": "portada", "imagen": "feat.png", "encuadre": "30% 50%", "posicion": "abajo", "tema": "claro", "sombra": 1,
+   "etiqueta": "Anuncio · Temporada 3",
+   "titulo": "**Blue Box** tendrá temporada 3",
+   "texto": "Se anunció al cierre de la segunda, con tráiler y nuevo visual."},
+  {"tipo": "poster", "imagen": "visual.jpg"},
+  {"tipo": "texto", "titulo": "Dos nuevas **voces**", "subtitulo": "Se incorporan al club de bádminton",
+   "texto": "**Haruto Yusa:** Yusuke Kobayashi\n**Akari Hyodo:** Konomi Kohara",
+   "imagen": "haruto.jpg", "proporcion": 1.78, "encuadre": "60% 40%"},
+  {"tipo": "texto", "titulo": "El **equipo**", "subtitulo": "Sin fecha de estreno por ahora",
+   "texto": "**Diseño de personajes:** Miho Tanino\n**Manga:** Kouji Miura\n**Temporada 2:** Electric Circus"},
+  {"tipo": "cierre"}
+ ]
+}
