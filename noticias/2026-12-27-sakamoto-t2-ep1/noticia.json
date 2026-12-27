@@ -1,0 +1,42 @@
+{
+ "titular": "Sakamoto Days temporada 2 muestra el episodio 1, imagen navideña y audio drama",
+ "link": "https://animecorner.me/sakamoto-days-season-2-episode-1-preview/",
+ "formato": "carrusel",
+ "franja": "extra",
+ "tema": "anime",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "shin.png",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Episodio 1 · 18 ene",
+   "titulo": "**Sakamoto Days** 2 muestra su primer episodio",
+   "texto": "Sakamoto y Shin se infiltrarán en el JCC."
+  },
+  {
+   "tipo": "historia",
+   "imagen": "grupo.png",
+   "encuadre": "50% 50%",
+   "texto": "EL EPISODIO 1, «**OWARETA OTOKO**», SE ESTRENARÁ EL **18 DE ENERO DE 2027**; SAKAMOTO Y SHIN SE INFILTRARÁN EN EL JCC",
+   "nota": "Sakamoto Days · Temporada 2"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "osaragi.png",
+   "encuadre": "50% 50%",
+   "texto": "MIENTRAS TANTO, UN ATACANTE EMBOSCARÁ A **NAGUMO, SHISHIBA Y OSARAGI** EN SU CAMINO A KIOTO"
+  },
+  {
+   "tipo": "historia",
+   "imagen": "navidad.jpg",
+   "encuadre": "50% 50%",
+   "texto": "SHIN Y SEBA PROTAGONIZAN EL **VISUAL NAVIDEÑO** Y UN **AUDIO DRAMA** DE LA SERIE"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
