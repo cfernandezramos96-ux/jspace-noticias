@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T19:00:23.414Z",
+  "actualizado": "2026-12-27T19:24:35.967Z",
   "posts": [
     {
       "externo": true,
@@ -3901,6 +3901,20 @@
       "programado": "2026-12-28T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-28-nezuko-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-27-sakamoto-t2-ep1",
+      "titular": "Sakamoto Days temporada 2 muestra el episodio 1, imagen navideña y audio drama",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-29T02:00:00.000Z",
+      "programado": "2026-12-29T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-27-sakamoto-t2-ep1/slide-01.jpg",
       "video": false
     }
   ]
