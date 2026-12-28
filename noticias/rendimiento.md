@@ -8,6 +8,12 @@ instagram_manage_insights).
 su alcance viene en parte de la otra cuenta) y los reels de prueba (`tipo: VIDEO`; solo los ven no seguidores). Compara
 carruseles sin collab contra carruseles sin collab. No juzgues los posts con menos de un día.
 
+## 2026-12-28 · informe de la semana del 21 al 27 de diciembre (25 piezas)
+- **Lo que rindió:** Chopper (efeméride, imagen) 88 de alcance y 8 likes; AIMI 22; Akina Nakamori 21; Medalist/Kitani 17; L'Arc-en-Ciel 16. Todo lo demás, 5-14.
+- **Lo que no:** FLOW THE FESTIVAL 6, Blue Box T3 8 (menos de un día), Tensura T4 9.
+- **Lectura (confianza baja):** semana sin collabs ni reels: mediana 13. Solo despegó una efeméride de personaje de One Piece, a las 9:00 en Nochebuena; los carteles de festivales rinden poco.
+- **Decisiones:** efemérides de personajes de franquicias grandes a las 9:00; collab siempre que haya excusa; 12:30 con anime o impacto humano antes que carteles de festivales.
+
 ## 2026-12-14 · informe de la semana del 7 al 13 de diciembre (23 piezas)
 - **Lo que rindió:** hide (homenaje, collab con Bunkawave, suzukinoradio y ElKazuoTV) 2.316 de alcance y 176 likes; Shonen Knife en Colombia
   (collab) 250; Pink Lady 112 y Jun Maeda 104 (sin collab). Todo lo demás, 6-29.

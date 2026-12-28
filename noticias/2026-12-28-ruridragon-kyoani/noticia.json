@@ -1,0 +1,17 @@
+{
+ "titular": "RuriDragon, de Kyoto Animation, llegará en otoño de 2027",
+ "link": "https://animecorner.me/kyoto-animations-ruri-dragon-anime-reveals-teaser-visual-fall-2027-premiere/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "temas": ["anime"],
+ "slides": [
+  {"tipo": "portada", "imagen": "visual.jpg", "encuadre": "50% 0%", "posicion": "arriba", "tema": "oscuro", "sombra": 1.2,
+   "etiqueta": "Teaser · Otoño 2027",
+   "titulo": "**RuriDragon** llegará en otoño de 2027",
+   "texto": "Lo animará Kyoto Animation."},
+  {"tipo": "poster", "imagen": "frame.png"},
+  {"tipo": "texto", "titulo": "El **equipo**", "subtitulo": "Una semidragona en el instituto",
+   "texto": "**Estudio:** Kyoto Animation\n**Dirige:** Takuya Yamamura\n**Guion:** Nanami Higuchi\n**Diseño de personajes:** Miku Kadowaki\n**Música:** Tomggg\n**Ruri Aoki:** Chiaki Omigawa"},
+  {"tipo": "cierre"}
+ ]
+}

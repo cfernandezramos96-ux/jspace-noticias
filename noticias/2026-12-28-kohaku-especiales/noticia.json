@@ -1,0 +1,18 @@
+{
+ "titular": "Mario, Pokémon, One Piece y Sailor Moon llegarán al Kōhaku 2026",
+ "link": "https://www.thefirsttimes.jp/news/0000944373/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "temas": ["jmusic", "anime"],
+ "slides": [
+  {"tipo": "texto", "titulo": "Mario, Pokémon, One Piece y Sailor Moon llegarán al **Kōhaku 2026**", "subtitulo": "Escenario especial del 31 de diciembre",
+   "texto": "La NHK reunirá cuatro franquicias japonesas en un número con los artistas del año.",
+   "imagen": "dream.jpg", "proporcion": 1.78, "imagen_arriba": true},
+  {"tipo": "texto", "titulo": "Lo que se **cantará**", "subtitulo": "Anime y música en el mismo escenario",
+   "texto": "**One Piece:** Mrs. GREEN APPLE, «Watashi wa Saikyo»\n**Sailor Moon:** Nogizaka46, «Moonlight Densetsu»\n**Pokémon:** CUTIE STREET e ILLIT, «Kyute na Kyūtai»\n**Pikachu** será el DJ"},
+  {"tipo": "texto", "titulo": "Koshi Inaba cantará **«Touch»**", "subtitulo": "El vocalista de B'z debutará en solitario en el Kōhaku",
+   "texto": "Interpretará el tema del anime «Touch», de 1985, en un escenario especial.",
+   "imagen": "keyvisual.jpg", "proporcion": 1.78},
+  {"tipo": "cierre"}
+ ]
+}
