@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:09:26.238Z",
+  "actualizado": "2026-12-28T20:47:21.306Z",
   "posts": [
     {
       "externo": true,
@@ -3898,30 +3898,40 @@
       "carpeta": "noticias/2026-12-28-kohaku-especiales",
       "titular": "Mario, Pokémon, One Piece y Sailor Moon llegarán al Kōhaku 2026",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic",
         "anime"
       ],
-      "hora": "2026-12-28T17:30:00.000Z",
+      "hora": "2026-12-28T17:33:16.184Z",
       "programado": "2026-12-28T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-28-kohaku-especiales/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhgDDnBj8Ez/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1925763192539144",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-28-nezuko-cumple",
       "titular": "Feliz cumpleaños, Nezuko Kamado",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-28T20:00:00.000Z",
+      "hora": "2026-12-28T20:03:36.200Z",
       "programado": "2026-12-28T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-28-nezuko-cumple/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhgUQVqjbi4/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1925883839193746",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-28-ruridragon-kyoani",
