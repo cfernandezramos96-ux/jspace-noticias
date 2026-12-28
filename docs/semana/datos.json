@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T07:56:31.765Z",
+  "actualizado": "2026-12-28T13:15:09.880Z",
   "posts": [
     {
       "externo": true,
@@ -3895,6 +3895,21 @@
       "video": false
     },
     {
+      "carpeta": "noticias/2026-12-28-kohaku-especiales",
+      "titular": "Mario, Pokémon, One Piece y Sailor Moon llegarán al Kōhaku 2026",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic",
+        "anime"
+      ],
+      "hora": "2026-12-28T17:30:00.000Z",
+      "programado": "2026-12-28T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-28-kohaku-especiales/slide-01.jpg",
+      "video": false
+    },
+    {
       "carpeta": "noticias/2026-12-28-nezuko-cumple",
       "titular": "Feliz cumpleaños, Nezuko Kamado",
       "franja": "extra",
@@ -3906,6 +3921,20 @@
       "programado": "2026-12-28T20:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-28-nezuko-cumple/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-28-ruridragon-kyoani",
+      "titular": "RuriDragon, de Kyoto Animation, llegará en otoño de 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-28T23:30:00.000Z",
+      "programado": "2026-12-28T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-28-ruridragon-kyoani/slide-01.jpg",
       "video": false
     },
     {
