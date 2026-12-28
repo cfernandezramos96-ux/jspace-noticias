@@ -1,0 +1,21 @@
+{
+ "titular": "ano: 12 años de «SUImin CIty DEstroyer»",
+ "link": "https://ja.wikipedia.org/wiki/SUImin_CIty_DEstroyer",
+ "marca": "ano",
+ "slides": [
+  {
+   "tipo": "dato",
+   "fecha": "12",
+   "imagen": "portada.jpg",
+   "forma": "cuadrada",
+   "tinte": false,
+   "etiqueta": ["ANIVERSARIO", "ANIVERSÁRIO"],
+   "titulo": "SUImin CIty",
+   "subtitulo": "Mini álbum de ゆるめるモ! · 31.12.2014",
+   "texto": [
+    "Hace 12 años salió el mini álbum de ゆるめるモ!, el grupo de la época de ano.",
+    "Há 12 anos saía o mini álbum do ゆるめるモ!, o grupo da época da ano."
+   ]
+  }
+ ]
+}
