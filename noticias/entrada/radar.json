@@ -1,8 +1,5 @@
 {
   "vistos": {
-    "895ffcc4eb": "2026-12-21T06:19:01.848Z",
-    "a919157f37": "2026-12-21T06:19:01.849Z",
-    "5432aa6a76": "2026-12-21T06:19:01.849Z",
     "53f230774d": "2026-12-21T16:14:16.247Z",
     "ad5490a2b4": "2026-12-21T16:14:16.248Z",
     "x2135027512489263238": "2026-12-21T23:16:45.461Z",
@@ -78,8 +75,8 @@
       "fecha": "2026-12-27T19:09:40.807Z"
     }
   },
-  "dia": "2026-12-27",
-  "avisos": 3,
+  "dia": "2026-12-28",
+  "avisos": 0,
   "ano": {
     "vistos": {
       "gne3125f8e2c": "2026-12-14T10:16:32.774Z",
@@ -200,21 +197,12 @@
       "gnb06f2836e3": "2026-12-26T20:29:58.759Z",
       "gncaaf187f16": "2026-12-27T06:34:03.785Z",
       "ytZ9kJ6FePh9c": "2026-12-27T13:58:50.926Z",
-      "gn8abc2fea8d": "2026-12-27T13:58:50.927Z"
+      "gn8abc2fea8d": "2026-12-27T13:58:50.927Z",
+      "gncb0399f617": "2026-12-28T07:24:19.284Z",
+      "gn750f55f2e9": "2026-12-28T07:24:19.284Z",
+      "gn9a4c00aefa": "2026-12-28T07:24:19.284Z"
     },
     "pendientes": {
-      "gn49f2f17665": {
-        "titulo": "あのちゃん×三宅香帆がAIマッチングアプリ初体験！しかし、 あのちゃんは「全員無理」とばっさり！？ - ｄメニューニュース",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDhHZnNWZ3Roc2VSc3puU0pPZGpUakhDZExYNllfNXVrcEFXdFZsUXltV3FDQ1I3dDFoODA5WnpBLWsxeW5NZ1oycC1DTHlLbTVaRHV4c24tWEhNNHJoM3pfQm5xbXZmbl9FYU5BS0RxQ1kwcHBpY3poUW84MHV5QUtMUVY1TjlrVE14dFhB0gGTAUFVX3lxTE45RHp5RDVLRWJOc2VoZkZON01VRFhOOHU2ZDdFaFBuM3k2LUZKR1R2ZEl3dnpOSndPZUFPT1BuWTNtUXdqZUF3VTYyUHVJUHZiR0t3b3RhUktxVjRNSW5ISkNlaTBPc0ZVWFdMWTlaS2JVNGZIZGNMcElEdEZOTEpHSFNKTmRZeGRLY2YzVURtdFBhcw?oc=5",
-        "fuente": "ｄメニューニュース",
-        "fecha": "2026-12-25T06:59:00.565Z"
-      },
-      "gn1b25bd9bc7": {
-        "titulo": "あのちゃんが黒髪から一変！金髪ツインテ×赤ニット姿に反響「エグい可愛い」「透明感やばい」「破壊力すごい」 - THE FIRST TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zMURhdGdSUkZkWGhaWVBGRlBCd3Y2TFdkN1dMVVJ6dEhDbV9Od3RCSzAxS1E2SHlSWWxsdmd4NDZXNlRoSmJvS3V6bGRKeFZvYVJoVTdZb3U?oc=5",
-        "fuente": "THE FIRST TIMES",
-        "fecha": "2026-12-25T06:59:01.119Z"
-      },
       "tf7611": {
         "titulo": "2027年2月24日(水)発売のLive Blu-ray「ano HALL TOUR 2026 DUAL DINER」\nより『愛晩餐』のライブ映像のYouTube versionを特別公開！",
         "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7611",
@@ -319,20 +307,38 @@
         "fuente": "あのちゅーる (vlogs)",
         "desc": "あのだ",
         "fecha": "2026-12-27T13:58:50.927Z"
+      },
+      "gncb0399f617": {
+        "titulo": "【JAPAN最新号】誰も知らない「あの」。いじめ、不登校、命を焦がすステージ──独りの部屋から闘い続けたanoは今、誰に歌うのか。決死のポップスター、初の2万字インタビュー - rockinon.com",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZU3g0OXh5SmtMcEkyRmtidDg2UzE1N1AwUnFfRlZNajNGOVFMX1MxclZQQmFSUkp1dlRhcWExdmtOR0loOGtpcm8wYVlLVlp1?oc=5",
+        "fuente": "rockinon.com",
+        "fecha": "2026-12-28T07:24:19.284Z"
+      },
+      "gn750f55f2e9": {
+        "titulo": "あのちゃん、涼しげな水色の浴衣姿披露に反響「浴衣ステキ」「本当に似合ってる」 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsWlR2SjhpS1FpMVY3Qk9KVGFJelFaQmc5blJiUWd0NTVncEdQa09Bbks5TEFpN0F4QkZxcW5adlNfQjYxYjNCV1pkLXlKenpsVGx5QzVpUDZxWW1tX2c?oc=5",
+        "fuente": "山陽新聞",
+        "fecha": "2026-12-28T07:24:19.939Z"
+      },
+      "gn9a4c00aefa": {
+        "titulo": "ano LIVE in SEOUL, KOREA 2026 セットリストまとめ - もとりょこblog -",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLb25rbWtwTGpOWVNXZFVZMDhYZ2t2SXFJUFhhYmJzSTlFb0tEWnFzRG96OEpCWXJlR29UZzJJN0dqMjJpN2R4SEhB?oc=5",
+        "fuente": "Google Noticias",
+        "fecha": "2026-12-28T07:24:20.492Z"
       }
     },
-    "dia": "2026-12-27",
-    "avisos": 2
+    "dia": "2026-12-28",
+    "avisos": 3
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-27T06:34:00.125Z",
-    "hachi_08": "2026-12-27T00:02:35.320Z",
+    "BABYMETAL_JAPAN": "2026-12-28T07:24:16.920Z",
+    "hachi_08": "2026-12-28T07:24:15.083Z",
     "RADWIMPS": "2026-12-28T00:17:06.331Z",
-    "ONEOKROCK_japan": "2026-12-28T00:17:08.769Z",
+    "ONEOKROCK_japan": "2026-12-28T07:24:17.112Z",
     "utadahikaru": "2026-12-27T19:09:39.593Z",
     "YOASOBI_staff": "2026-12-27T00:02:36.070Z",
-    "KingGnu_JP": "2026-12-28T00:17:05.648Z"
+    "KingGnu_JP": "2026-12-28T07:24:15.817Z"
   },
-  "diaX": "2026-12-27",
+  "diaX": "2026-12-28",
   "avisosX": 0
 }
