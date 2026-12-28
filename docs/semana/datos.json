@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:47:21.306Z",
+  "actualizado": "2026-12-28T23:31:41.151Z",
   "posts": [
     {
       "externo": true,
@@ -3937,15 +3937,20 @@
       "carpeta": "noticias/2026-12-28-ruridragon-kyoani",
       "titular": "RuriDragon, de Kyoto Animation, llegará en otoño de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2026-12-28T23:30:00.000Z",
+      "hora": "2026-12-28T23:31:02.507Z",
       "programado": "2026-12-28T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-28-ruridragon-kyoani/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dhgr_ZMl8v8/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1926026859179444",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-27-sakamoto-t2-ep1",
