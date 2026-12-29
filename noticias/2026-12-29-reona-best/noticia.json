@@ -1,0 +1,20 @@
+{
+ "titular": "ReoNa lanzará su primer álbum de grandes éxitos con canciones de anime y videojuegos",
+ "link": "https://www.thefirsttimes.jp/news/0000948598/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "temas": ["jmusic", "anime"],
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "portada", "imagen": "reona-134010.jpg", "encuadre": "46% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1.3,
+   "etiqueta": "3 de febrero",
+   "titulo": "**ReoNa** lanzará su primer álbum de éxitos",
+   "texto": "31 canciones de anime y videojuegos, en dos discos."},
+  {"tipo": "poster", "imagen": "reona-134004.jpg"},
+  {"tipo": "dato", "antes": "El álbum reunirá", "dato": "31", "texto": "canciones de anime y videojuegos, con dos temas nuevos. «ALIEN!» llegará en digital el 8 de enero."},
+  {"tipo": "texto", "titulo": "Su primer **arena**", "subtitulo": "Pia Arena MM, Yokohama",
+   "texto": "**6 de marzo:** Hello, Unhappy -Azul-\n**7 de marzo:** Hello, Unhappy -Rojo-\nSerán sus dos primeros conciertos propios en un arena.",
+   "imagen": "reona-134001.jpg", "proporcion": 1.56},
+  {"tipo": "cierre"}
+ ]
+}

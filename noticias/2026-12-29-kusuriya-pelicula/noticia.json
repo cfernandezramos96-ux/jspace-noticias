@@ -1,0 +1,27 @@
+{
+ "titular": "La película de The Apothecary Diaries supera los 2.800 millones de yenes en 17 días",
+ "link": "https://animecorner.me/the-apothecary-diaries-movie-tops-2-8-billion-yen-in-17-days-in-japan/",
+ "formato": "post",
+ "franja": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "texto",
+   "titulo": "**The Apothecary Diaries** supera los **¥2.800 millones**",
+   "subtitulo": "La película lo logró en 17 días en Japón",
+   "texto": "",
+   "imagen": "poster.jpg",
+   "proporcion": 0.707,
+   "encuadre": "50% 50%"
+  },
+  {
+   "tipo": "dato",
+   "antes": "En sus primeros 17 días la película recaudó",
+   "dato": "¥2.8B",
+   "texto": "más de 2.800 millones de yenes (unos 17,2 millones de dólares) y 1,91 millones de entradas vendidas en Japón."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
