@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T17:30:22.743Z",
+  "actualizado": "2026-12-29T17:32:15.929Z",
   "posts": [
     {
       "externo": true,
@@ -3970,16 +3970,21 @@
       "carpeta": "noticias/2026-12-29-reona-best",
       "titular": "ReoNa lanzará su primer álbum de grandes éxitos con canciones de anime y videojuegos",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic",
         "anime"
       ],
-      "hora": "2026-12-29T17:30:00.000Z",
+      "hora": "2026-12-29T17:31:48.673Z",
       "programado": "2026-12-29T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-29-reona-best/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhinsD7G5p3/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1926939079088222",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-29-kusuriya-pelicula",
