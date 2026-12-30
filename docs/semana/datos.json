@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T23:43:50.658Z",
+  "actualizado": "2026-12-30T23:44:15.270Z",
   "posts": [
     {
       "externo": true,
@@ -4023,18 +4023,6 @@
       "historia": false
     },
     {
-      "carpeta": "noticias/2026-12-30-black-clover-final",
-      "titular": "Black Clover tendrá temporada final",
-      "franja": "anime",
-      "estado": "aprobado",
-      "temas": [],
-      "hora": "2026-12-30T23:30:00.000Z",
-      "programado": "2026-12-30T23:30:00.000Z",
-      "colaboradores": [],
-      "portada": "noticias/2026-12-30-black-clover-final/slide-01.jpg",
-      "video": false
-    },
-    {
       "carpeta": "noticias/2026-12-29-yoasobi-crafts",
       "titular": "YOASOBI lanza un tumbler con una alfarería de Hagi, la tierra de Ayase",
       "franja": "extra",
@@ -4049,6 +4037,23 @@
       "video": false,
       "ig": "https://www.instagram.com/p/Dhl3AI-pBTy/",
       "fb": "https://www.facebook.com/100053164456324/posts/1928486502266813",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-30-black-clover-final",
+      "titular": "Black Clover tendrá temporada final",
+      "franja": "anime",
+      "estado": "publicado",
+      "temas": [],
+      "hora": "2026-12-30T23:43:32.164Z",
+      "programado": "2026-12-30T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-30-black-clover-final/slide-01.jpg",
+      "video": false,
+      "ig": "https://www.instagram.com/p/Dhl3BOfj7Mi/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1928486775600119",
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
