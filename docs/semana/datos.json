@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T23:44:15.270Z",
+  "actualizado": "2026-12-30T23:44:53.843Z",
   "posts": [
     {
       "externo": true,
@@ -4057,6 +4057,20 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-30-kenketsu-cm",
+      "titular": "Cruce de Space Brothers, Blue Lock y Shingeki no Kyojin con la Cruz Roja de Japón",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-31T02:00:00.000Z",
+      "programado": "2026-12-31T02:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-30-kenketsu-cm/slide-01.jpg",
+      "video": false
     }
   ]
 }
