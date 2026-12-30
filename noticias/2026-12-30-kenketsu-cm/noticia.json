@@ -1,0 +1,31 @@
+{
+ "titular": "Cruce de Space Brothers, Blue Lock y Shingeki no Kyojin con la Cruz Roja de Japón",
+ "link": "https://prtimes.com/main/html/rd/p/000000018.000112786.html",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "anime",
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "c3.jpg",
+   "encuadre": "50% 100%",
+   "posicion": "arriba",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Cruz Roja Japón · Nuevo CM",
+   "titulo": "**Space Brothers**, **Blue Lock** y **Attack on Titan** en un comercial",
+   "texto": ""
+  },
+  {
+   "tipo": "poster",
+   "imagen": "c4.jpg"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "c6.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
