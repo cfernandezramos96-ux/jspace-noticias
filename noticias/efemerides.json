@@ -325,8 +325,9 @@
    "tipo": "director",
    "que": "cumpleaños de Hayao Miyazaki",
    "detalle": "cumple 86 años · director y cofundador de Studio Ghibli",
-   "estado": "aprobada",
-   "carpeta": null
+   "estado": "falta imagen",
+   "carpeta": null,
+   "nota": "30 dic: no hay foto de prensa en alta de Miyazaki en fuentes que abran desde la nube (Wikimedia bloquea la nube; Getty es de pago). Hace falta una foto de prensa suya."
   },
   {
    "fecha": "2027-01-11",

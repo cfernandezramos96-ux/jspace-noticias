@@ -1,0 +1,18 @@
+{
+ "titular": "Black Clover tendrá temporada final",
+ "link": "https://animecorner.me/black-clover-season-3-final-season/",
+ "formato": "carrusel",
+ "franja": "anime",
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "portada", "imagen": "teaser.jpg", "encuadre": "50% 0%", "posicion": "abajo", "tema": "claro", "sombra": 1,
+   "etiqueta": "Temporada final",
+   "titulo": "**Black Clover** tendrá temporada final",
+   "texto": "Asta lucirá kimono y hakama en el visual del anuncio."},
+  {"tipo": "poster", "imagen": "lucius.jpg"},
+  {"tipo": "texto", "titulo": "El **villano** ya tiene voz", "subtitulo": "Lucius Zogratis",
+   "texto": "Toshiyuki Morikawa, voz de Julius Novachrono desde el inicio de la serie, dará voz al nuevo rival.\nLa fecha, el equipo y la plataforma aún no se han anunciado."},
+  {"tipo": "dato", "antes": "El manga de Yuki Tabata terminó en mayo de 2026 tras más de", "dato": "11 años", "texto": "La temporada 2, de Studio Pierrot, cerró el 26 de diciembre con el episodio 13 y adaptó hasta el capítulo 333."},
+  {"tipo": "cierre"}
+ ]
+}
