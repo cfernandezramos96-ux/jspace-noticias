@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T02:10:11.551Z",
+  "actualizado": "2026-12-30T13:14:15.005Z",
   "posts": [
     {
       "externo": true,
@@ -4015,6 +4015,32 @@
       "programado": "2026-12-30T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-29-yoasobi-crafts/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-30-mrs-reco",
+      "titular": "Mrs. GREEN APPLE gana su cuarto gran premio seguido de los Japan Record Awards con «Brand New»",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-30T17:30:00.000Z",
+      "programado": "2026-12-30T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-30-mrs-reco/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-30-black-clover-final",
+      "titular": "Black Clover tendrá temporada final",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [],
+      "hora": "2026-12-30T23:30:00.000Z",
+      "programado": "2026-12-30T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-30-black-clover-final/slide-01.jpg",
       "video": false
     }
   ]
