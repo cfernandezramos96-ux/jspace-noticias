@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T02:10:03.377Z",
+  "actualizado": "2026-12-31T13:13:31.757Z",
   "posts": [
     {
       "externo": true,
@@ -4070,6 +4070,34 @@
       "programado": "2026-12-31T02:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-30-kenketsu-cm/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-31-monaki-gloryday",
+      "titular": "Monaki, mejor artista nuevo del Record Award, estrena sencillo el 1 de enero",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2026-12-31T17:30:00.000Z",
+      "programado": "2026-12-31T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-31-monaki-gloryday/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-31-kaoru-final",
+      "titular": "El manga de Kaoru Hana wa Rin to Saku terminará en 2027",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2026-12-31T23:30:00.000Z",
+      "programado": "2026-12-31T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-31-kaoru-final/slide-01.jpg",
       "video": false
     }
   ]
