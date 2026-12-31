@@ -1,0 +1,11 @@
+{
+ "titular": "ano: su PLAYBACK 2026, el resumen del año",
+ "link": "https://www.youtube.com/watch?v=oe4mFxm8A5A",
+ "marca": "ano",
+ "slides": [
+  { "tipo": "noticia", "imagen": "2026-06-artista-azul.jpg", "encuadre": "50% 40%", "forma": "ancha", "tinte": false,
+    "etiqueta": ["RESUMEN 2026", "RESUMO 2026"], "titulo": "PLAYBACK 2026",
+    "subtitulo": "SU AÑO EN VIDEO",
+    "texto": ["ano publicó su resumen del año y agradece el apoyo de 2026", "A ano publicou seu resumo do ano e agradece o apoio em 2026"] }
+ ]
+}
