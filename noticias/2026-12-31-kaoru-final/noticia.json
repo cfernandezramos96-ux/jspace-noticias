@@ -1,0 +1,30 @@
+{
+ "titular": "El manga de Kaoru Hana wa Rin to Saku terminará en 2027",
+ "link": "https://animecorner.me/the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027/",
+ "formato": "post",
+ "franja": "anime",
+ "temas": [
+  "anime"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "vol1.jpg",
+   "encuadre": "50% 0%",
+   "posicion": "abajo",
+   "tema": "claro",
+   "sombra": 1,
+   "etiqueta": "Manga · Final en 2027",
+   "titulo": "El manga de **Kaoru Hana wa Rin to Saku** terminará en 2027",
+   "texto": "Saka Mikami lo anunció con una ilustración de agradecimiento."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "final.png"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

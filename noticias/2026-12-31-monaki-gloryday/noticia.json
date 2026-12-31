@@ -1,0 +1,17 @@
+{
+ "titular": "Monaki, mejor artista nuevo del Record Award, estrena sencillo el 1 de enero",
+ "link": "https://realsound.jp/2026/12/post-2627323.html",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "temas": ["jmusic"],
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "portada", "imagen": "m99.jpg", "encuadre": "50% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1.2,
+   "etiqueta": "Nuevo sencillo",
+   "titulo": "**Monaki**, mejor artista nuevo del Record Award, estrena sencillo",
+   "texto": "«Ai to Iu Na no GloryDay» llegará el 1 de enero en digital."},
+  {"tipo": "poster", "imagen": "m01.jpg"},
+  {"tipo": "dato", "antes": "Ciudades en su segunda gira", "dato": "10", "texto": "Doce funciones entre el 6 de mayo y el 30 de junio de 2027, con cierre en el Tokyo Garden Theater."},
+  {"tipo": "cierre"}
+ ]
+}
