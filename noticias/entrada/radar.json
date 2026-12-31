@@ -18,7 +18,8 @@
     "x2137851783368073713": "2026-12-29T13:04:12.110Z",
     "x2137745053066170735": "2026-12-29T13:04:12.110Z",
     "6b21eb3a86": "2026-12-29T13:04:12.110Z",
-    "e659293bc4": "2026-12-30T12:16:52.812Z"
+    "e659293bc4": "2026-12-30T12:16:52.812Z",
+    "ba3bc0f215": "2026-12-31T01:19:41.384Z"
   },
   "pendientes": {
     "x2137851783368073713": {
@@ -39,18 +40,18 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xSk53bUJZb2o4MGhfbEdUUFBQajJ5czAyMXhROHlDcXNxTVNjQUZGYTFOa0tYVlRvMW1TUFhhbzIzeno3THJranZhSTg?oc=5",
       "fuente": "Natalie",
       "fecha": "2026-12-30T12:16:52.812Z"
+    },
+    "ba3bc0f215": {
+      "titulo": "hide武道館トリビュートライブにLUNA SEA・J参加決定 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83S2c5dUhmLU1IWEJTTk1oY1V4MWwyNnBYRHhycWwyb1YwczViZGp6Z2haT3hoZjNpSXpnbmRMVnNWaXhxT2p6NkVBOFg?oc=5",
+      "fuente": "Natalie",
+      "fecha": "2026-12-31T01:19:41.384Z"
     }
   },
   "dia": "2026-12-30",
-  "avisos": 1,
+  "avisos": 2,
   "ano": {
     "vistos": {
-      "gn443c722b3b": "2026-12-16T23:16:11.399Z",
-      "gn2a309be8e0": "2026-12-16T23:16:11.399Z",
-      "gn77b5f0b6fa": "2026-12-16T23:16:11.399Z",
-      "gna303b44727": "2026-12-16T23:16:11.399Z",
-      "gn7af29a5c9e": "2026-12-16T23:16:11.399Z",
-      "gnd00519cac1": "2026-12-16T23:16:11.400Z",
       "tf7602": "2026-12-17T13:47:11.436Z",
       "tf7601": "2026-12-17T13:47:11.437Z",
       "tf7600": "2026-12-17T13:47:11.437Z",
@@ -240,13 +241,13 @@
     "avisos": 3
   },
   "x": {
-    "BABYMETAL_JAPAN": "2026-12-30T12:16:52.397Z",
-    "hachi_08": "2026-12-30T12:16:50.859Z",
-    "RADWIMPS": "2026-12-30T12:16:51.711Z",
-    "ONEOKROCK_japan": "2026-12-30T12:16:52.812Z",
-    "utadahikaru": "2026-12-30T12:16:52.107Z",
-    "YOASOBI_staff": "2026-12-30T12:16:51.135Z",
-    "KingGnu_JP": "2026-12-30T12:16:51.406Z"
+    "BABYMETAL_JAPAN": "2026-12-31T01:19:40.976Z",
+    "hachi_08": "2026-12-31T01:19:37.542Z",
+    "RADWIMPS": "2026-12-31T01:19:39.832Z",
+    "ONEOKROCK_japan": "2026-12-31T01:19:41.384Z",
+    "utadahikaru": "2026-12-31T01:19:40.395Z",
+    "YOASOBI_staff": "2026-12-31T01:19:38.317Z",
+    "KingGnu_JP": "2026-12-31T01:19:39.113Z"
   },
   "diaX": "2026-12-30",
   "avisosX": 0
