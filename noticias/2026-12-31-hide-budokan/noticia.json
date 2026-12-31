@@ -1,0 +1,23 @@
+{
+ "titular": "J de LUNA SEA se suma al tributo a hide en el Budokan",
+ "link": "https://www.hide-city.com/feature/specialsite_mday2027_SB",
+ "formato": "post",
+ "franja": "extra",
+ "tema": "jmusic",
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "hide.jpg",
+   "encuadre": "50% 20%",
+   "posicion": "abajo",
+   "sombra": 1,
+   "tema": "oscuro",
+   "etiqueta": "Tributo · 2 de mayo de 2027",
+   "titulo": "**J de LUNA SEA** se une al tributo a hide en el Budokan",
+   "texto": "Será el 2 de mayo, en el aniversario de su partida."
+  },
+  { "tipo": "poster", "imagen": "lineup.jpg" },
+  { "tipo": "cierre" }
+ ]
+}
