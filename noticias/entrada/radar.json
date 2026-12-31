@@ -46,7 +46,6 @@
   "avisos": 1,
   "ano": {
     "vistos": {
-      "gn0ca1dcb667": "2026-12-17T19:20:23.881Z",
       "gn15ddfec4a2": "2026-12-18T05:55:23.324Z",
       "gn0c65f44d7d": "2026-12-18T05:55:23.324Z",
       "gn295656243f": "2026-12-18T13:23:19.578Z",
@@ -158,33 +157,13 @@
       "gn98350439b6": "2026-12-31T09:52:23.769Z",
       "gnf545ed08a3": "2026-12-31T09:52:23.769Z",
       "gn8966da1c03": "2026-12-31T09:52:23.769Z",
-      "gn73ffa67d47": "2026-12-31T18:11:54.033Z"
+      "gn73ffa67d47": "2026-12-31T18:11:54.033Z",
+      "tf7602": "2026-12-31T23:54:46.965Z",
+      "tf7601": "2026-12-31T23:54:46.966Z",
+      "tf7600": "2026-12-31T23:54:46.966Z",
+      "gn40ce45c032": "2026-12-31T23:54:46.966Z"
     },
     "pendientes": {
-      "tf7625": {
-        "titulo": "ＴＢＳ『ｎｅｗｓ２３』のエンディンテーマとして書き下ろした「23時」を\n2027年1月13日（水）に配信リリース決定！ジャケット写真を公開！",
-        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7625",
-        "fuente": "Toy's Factory (oficial)",
-        "fecha": "2026-12-28T19:27:09.237Z"
-      },
-      "gnc0fdbff56d": {
-        "titulo": "anoが新曲「23時」を配信リリース、TBS系報道番組「news23」EDテーマ - ナタリー",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tSlM0WkRFU0tDNFA0TGZoNzYxZ1NlNm9QUkF1S1VPVzFIVTB3SF96TzhHWXU5ajE3MFdKekl5ZGdkbDVOQTdtN2hyME4?oc=5",
-        "fuente": "ナタリー",
-        "fecha": "2026-12-28T19:27:09.506Z"
-      },
-      "gn3709d15aa3": {
-        "titulo": "ano、TBSニュース番組『news23』エンディンテーマ「23時」を2027年1月配信リリース - BARKS",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBHS2pCRUJPQ0Z6MndRYjZpSEpjYmZWLUpWZk5HRHhuZDNWRHdnMjRTWVhhTWtibGhSRFN3a0F1Rk1wb0k?oc=5",
-        "fuente": "BARKS",
-        "fecha": "2026-12-28T19:27:09.775Z"
-      },
-      "gn09f73a2071": {
-        "titulo": "ano、人々の心にそっと寄り添う『news23』EDテーマ「23時」配信リリース - Billboard JAPAN",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUNnRPcWs0T1Z2MG1qWGdJUHhWeTlZVWFNMEZJXzB0MzhyVkJtb2Y1UXNmYXNub3o2V2RWcktwNlNQd2I1ZmtKVzh2V0RmUDNJY29JbWlWbzNCMkZ4M3RHT1d3?oc=5",
-        "fuente": "Billboard JAPAN",
-        "fecha": "2026-12-28T19:27:10.051Z"
-      },
       "gn3500e71570": {
         "titulo": "ano、『news23』のEDテーマとして書き下ろした「23時」配信リリース決定 ジャケット写真公開 - CDJournal.com",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GRUQzMThoWkFWZU9UaTFJMmtpVFRfQTRaZVA5eGlVTnV1eUtzZUxuY2JCNnJKRDJFdjNobDFfZjA3cVJEbTBrY1hyYl9Nd3NCa1VV?oc=5",
@@ -251,16 +230,40 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ERG1YanZKYVVyc0t5SktRWE83RHc3anF0Mjk5SHlOWE1iWExUcXk3dEhnV1hNbGV0MkJya3pfZzJZX2dTR0huMk82eXcyNWVZVkJoWG5vbjNRd19kR0ZKS013b2VqVjRqRGdZSUYwTjl3dTF1czctTGgyQmc?oc=5",
         "fuente": "ライブドアニュース",
         "fecha": "2026-12-31T18:11:54.034Z"
+      },
+      "tf7602": {
+        "titulo": "2027年2月24日（水）発売のLive Blu-ray 「ano HALL TOUR 2026 DUAL DINER」のTrailerを公開！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7602",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-31T23:54:46.966Z"
+      },
+      "tf7601": {
+        "titulo": "2027年2月24日（水）発売、Live Blu-ray「ano HALL TOUR 2026 DUAL DINER」の店舗別購入者特典が決定",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7601",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-31T23:54:47.342Z"
+      },
+      "tf7600": {
+        "titulo": "自身初のホールツアー「ano HALL TOUR 2026 DUAL DINER」の\n東京ガーデンシアターで行われた追加公演の映像化 & 音源化が決定！2027年2月24日に発売！",
+        "link": "https://www.toysfactory.co.jp/artist/ano/news/detail/7600",
+        "fuente": "Toy's Factory (oficial)",
+        "fecha": "2026-12-31T23:54:47.862Z"
+      },
+      "gn40ce45c032": {
+        "titulo": "あのちゃん、前髪を散髪 ヘアキャップかぶった写真を公開 ツアー実施も紹介 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ka0ozdTFUTkY5a3FWUmI4azJyR0JMZWFwYWoxZ3lwTFQtNENUc0JXQjRCaXk3X0ZQQ3QycGpxY3pLN3c1WHBMUU1XWkxnQkVfMms2WHh4bUVVYlJ4?oc=5",
+        "fuente": "山陽新聞",
+        "fecha": "2026-12-31T23:54:48.064Z"
       }
     },
     "dia": "2026-12-31",
-    "avisos": 6
+    "avisos": 10
   },
   "x": {
     "BABYMETAL_JAPAN": "2026-12-31T01:19:40.976Z",
     "hachi_08": "2026-12-31T01:19:37.542Z",
     "RADWIMPS": "2026-12-31T01:19:39.832Z",
-    "ONEOKROCK_japan": "2026-12-31T18:11:51.708Z",
+    "ONEOKROCK_japan": "2026-12-31T23:54:44.928Z",
     "utadahikaru": "2026-12-31T01:19:40.395Z",
     "YOASOBI_staff": "2026-12-31T09:52:15.241Z",
     "KingGnu_JP": "2026-12-31T01:19:39.113Z"
