@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:30:10.519Z",
+  "actualizado": "2026-12-31T17:32:40.822Z",
   "posts": [
     {
       "externo": true,
@@ -4076,15 +4076,20 @@
       "carpeta": "noticias/2026-12-31-monaki-gloryday",
       "titular": "Monaki, mejor artista nuevo del Record Award, estrena sencillo el 1 de enero",
       "franja": "jmusic",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2026-12-31T17:30:00.000Z",
+      "hora": "2026-12-31T17:31:53.415Z",
       "programado": "2026-12-31T17:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-31-monaki-gloryday/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhnxRwsjffF/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1929502405498556",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-31-kaoru-final",
