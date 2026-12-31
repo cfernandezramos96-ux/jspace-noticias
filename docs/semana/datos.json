@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T23:39:44.817Z",
+  "actualizado": "2026-12-31T23:41:07.913Z",
   "posts": [
     {
       "externo": true,
@@ -4114,6 +4114,34 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2026-12-31-feliz-2027",
+      "titular": "Feliz año nuevo 2027 de JSpace",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2027-01-01T05:00:00.000Z",
+      "programado": "2027-01-01T05:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-31-feliz-2027/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2026-12-31-hide-budokan",
+      "titular": "J de LUNA SEA se suma al tributo a hide en el Budokan",
+      "franja": "extra",
+      "estado": "pendiente",
+      "temas": [
+        "jmusic"
+      ],
+      "hora": "2027-01-01T20:00:00.000Z",
+      "programado": "2027-01-01T20:00:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2026-12-31-hide-budokan/slide-01.jpg",
+      "video": false
     }
   ]
 }
