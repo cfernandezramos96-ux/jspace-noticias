@@ -1,0 +1,12 @@
+{
+ "titular": "Feliz año nuevo 2027 de JSpace",
+ "link": "",
+ "formato": "post",
+ "franja": "extra",
+ "temas": ["jmusic"],
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "dato", "antes": "Feliz año nuevo", "dato": "2027", "texto": "Gracias por acompañarnos con **anime, manga y J-music** todo el año. Vamos por más."},
+  {"tipo": "cierre"}
+ ]
+}
