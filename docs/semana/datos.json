@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T23:46:17.132Z",
+  "actualizado": "2027-01-01T23:48:27.137Z",
   "posts": [
     {
       "externo": true,
@@ -4176,15 +4176,20 @@
       "carpeta": "noticias/2027-01-01-mushoku-c2",
       "titular": "Mushoku Tensei 3 estrenará su segunda parte en julio de 2027",
       "franja": "anime",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "anime"
       ],
-      "hora": "2027-01-01T23:30:00.000Z",
+      "hora": "2027-01-01T23:47:50.683Z",
       "programado": "2027-01-01T23:30:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2027-01-01-mushoku-c2/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhrBGI_l8iI/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1931095372005926",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     }
   ]
 }
