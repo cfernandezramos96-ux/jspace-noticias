@@ -1,0 +1,11 @@
+{
+ "titular": "Nuevo vlog de あのちゅーる: ano hace mochi de Año Nuevo",
+ "link": "https://www.youtube.com/watch?v=ZZDXgj5_HWw",
+ "marca": "ano",
+ "slides": [
+  { "tipo": "noticia", "imagen": "miniatura-vlog.jpg", "encuadre": "50% 30%", "forma": "ancha", "tinte": false,
+    "etiqueta": ["NUEVO VLOG", "NOVO VLOG"],
+    "titulo": "MOCHI 2027", "subtitulo": "ANOCHURU · YOUTUBE",
+    "texto": ["Nuevo vlog en su canal: ano prepara mochi para recibir el 2027", "Novo vlog no canal: a ano prepara mochi para receber 2027"] }
+ ]
+}
