@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T23:42:08.060Z",
+  "actualizado": "2027-01-01T05:01:17.727Z",
   "posts": [
     {
       "externo": true,
@@ -4119,15 +4119,20 @@
       "carpeta": "noticias/2026-12-31-feliz-2027",
       "titular": "Feliz año nuevo 2027 de JSpace",
       "franja": "extra",
-      "estado": "aprobado",
+      "estado": "publicado",
       "temas": [
         "jmusic"
       ],
-      "hora": "2027-01-01T05:00:00.000Z",
+      "hora": "2027-01-01T05:00:23.571Z",
       "programado": "2027-01-01T05:00:00.000Z",
       "colaboradores": [],
       "portada": "noticias/2026-12-31-feliz-2027/slide-01.jpg",
-      "video": false
+      "video": false,
+      "ig": "https://www.instagram.com/p/DhpAE2cjqDY/",
+      "fb": "https://www.facebook.com/100053164456324/posts/1930163928765737",
+      "fb_tipo": null,
+      "reel_prueba": false,
+      "historia": false
     },
     {
       "carpeta": "noticias/2026-12-31-hide-budokan",
