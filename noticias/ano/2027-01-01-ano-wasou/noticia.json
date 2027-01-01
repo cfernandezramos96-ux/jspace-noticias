@@ -3,9 +3,9 @@
  "link": "https://encount.press/archives/1127644/",
  "marca": "ano",
  "slides": [
-  { "tipo": "noticia", "imagen": "ano-kimono.jpg", "forma": "vertical", "tinte": false,
+  { "tipo": "noticia", "imagen": "ano-kimono.jpg", "forma": "cuadrada", "tinte": false,
     "etiqueta": ["AÑO NUEVO", "ANO NOVO"],
     "titulo": "ANO EN KIMONO", "subtitulo": "SALUDO DE 2027",
-    "texto": ["Su equipo compartió su saludo de Año Nuevo: ano de rodillas en kimono", "Sua equipe compartilhou a saudação de Ano Novo: a ano de quimono"], "encuadre": "50% 50%" }
+    "texto": ["Su equipo compartió su saludo de Año Nuevo: ano de rodillas en kimono", "Sua equipe compartilhou a saudação de Ano Novo: a ano de quimono"], "encuadre": "50% 22%" }
  ]
 }
