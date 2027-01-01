@@ -1,0 +1,16 @@
+{
+ "titular": "Mushoku Tensei 3 estrenará su segunda parte en julio de 2027",
+ "link": "https://animecorner.me/mushoku-tensei-season-3-cour-2-reveals-july-2027-premiere-and-orsted-teaser-visual/",
+ "formato": "post",
+ "franja": "anime",
+ "temas": ["anime"],
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "portada", "imagen": "feat.png", "encuadre": "35% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1,
+   "etiqueta": "Temporada 3 · Parte 2",
+   "titulo": "**Mushoku Tensei** estrenará la parte 2 de su temporada 3 en julio",
+   "texto": "Un nuevo visual presenta a Orsted como rival de Rudeus."},
+  {"tipo": "poster", "imagen": "teaser.jpg"},
+  {"tipo": "cierre"}
+ ]
+}

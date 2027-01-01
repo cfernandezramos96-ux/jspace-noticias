@@ -1,0 +1,17 @@
+{
+ "titular": "TM NETWORK reeditará sus 31 sencillos en un box set de 36 discos",
+ "link": "https://www.thefirsttimes.jp/news/0000950209/",
+ "formato": "carrusel",
+ "franja": "jmusic",
+ "temas": ["jmusic"],
+ "reel_prueba": false,
+ "slides": [
+  {"tipo": "portada", "imagen": "t01.jpg", "encuadre": "66% 50%", "posicion": "abajo", "tema": "oscuro", "sombra": 1.7,
+   "etiqueta": "Box set · 2027",
+   "titulo": "**TM NETWORK** reeditará sus 31 sencillos en un box de 36 discos",
+   "texto": "«INTERSTELLAR OVERDRIVE» llegará el 3 de marzo de 2027."},
+  {"tipo": "poster", "imagen": "t05.jpg"},
+  {"tipo": "dato", "antes": "Sencillos reunidos, de 1984 a 1999", "dato": "31", "texto": "Desde «Kinyōbi no Lion» hasta «Happiness×3 Loneliness×3», con audio remasterizado y un Blu-ray de TM VISIONS."},
+  {"tipo": "cierre"}
+ ]
+}
