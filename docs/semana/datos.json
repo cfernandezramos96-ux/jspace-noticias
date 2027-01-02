@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T23:48:27.137Z",
+  "actualizado": "2027-01-02T13:13:48.631Z",
   "posts": [
     {
       "externo": true,
@@ -4190,6 +4190,35 @@
       "fb_tipo": null,
       "reel_prueba": false,
       "historia": false
+    },
+    {
+      "carpeta": "noticias/2027-01-02-indigo-impulse",
+      "titular": "Indigo Impulse presenta «promise», segundo ending de Everyone's Darling Has a Secret",
+      "franja": "jmusic",
+      "estado": "pendiente",
+      "temas": [
+        "anime",
+        "jmusic"
+      ],
+      "hora": "2027-01-02T17:30:00.000Z",
+      "programado": "2027-01-02T17:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2027-01-02-indigo-impulse/slide-01.jpg",
+      "video": false
+    },
+    {
+      "carpeta": "noticias/2027-01-02-gotoubun-10",
+      "titular": "Las quintillizas celebran 10 años con un juego nuevo y un evento en mayo",
+      "franja": "anime",
+      "estado": "pendiente",
+      "temas": [
+        "anime"
+      ],
+      "hora": "2027-01-02T23:30:00.000Z",
+      "programado": "2027-01-02T23:30:00.000Z",
+      "colaboradores": [],
+      "portada": "noticias/2027-01-02-gotoubun-10/slide-01.jpg",
+      "video": false
     }
   ]
 }
