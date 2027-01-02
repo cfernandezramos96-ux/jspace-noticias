@@ -1,0 +1,27 @@
+{
+ "titular": "Indigo Impulse presenta «promise», segundo ending de Everyone's Darling Has a Secret",
+ "link": "https://animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song/",
+ "formato": "post",
+ "franja": "jmusic",
+ "temas": [
+  "anime",
+  "jmusic"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "feat.jpg",
+   "encuadre": "50% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1.2,
+   "etiqueta": "Segundo ending",
+   "titulo": "**Indigo Impulse** presenta «promise», el segundo ending de un anime de idols",
+   "texto": "Everyone's Darling Has a Secret llegará en abril de 2027."
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

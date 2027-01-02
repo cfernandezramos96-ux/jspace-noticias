@@ -1,0 +1,34 @@
+{
+ "titular": "Las quintillizas celebran 10 años con un juego nuevo y un evento en mayo",
+ "link": "https://animecorner.me/the-quintessential-quintuplets-quintet-memorial-game-2027/",
+ "formato": "post",
+ "franja": "anime",
+ "temas": [
+  "anime"
+ ],
+ "reel_prueba": false,
+ "slides": [
+  {
+   "tipo": "portada",
+   "imagen": "otra.jpg",
+   "encuadre": "2% 50%",
+   "posicion": "abajo",
+   "tema": "oscuro",
+   "sombra": 1.3,
+   "etiqueta": "10.º aniversario",
+   "titulo": "**Las quintillizas** cumplen 10 años con juego nuevo y evento en mayo",
+   "texto": "«Quintet Memorial» llegará a PC, iOS y Android en 2027."
+  },
+  {
+   "tipo": "poster",
+   "imagen": "aniv.jpg"
+  },
+  {
+   "tipo": "poster",
+   "imagen": "evento.jpg"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
